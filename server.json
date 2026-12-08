@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.behavioraltherapytechniques/worksheets",
+  "title": "BehavioralTherapyTechniques.com Clinical Worksheet Finder",
+  "description": "Remote MCP server matching 171+ free printable CBT, DBT, ACT, ERP, and MI therapy worksheets, branded fillable clinical packs, and accredited US clinician CEU and exam-prep resources.",
+  "repository": {
+    "url": "https://github.com/founden-bot/behavioral-therapy-techniques-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://behavioraltherapytechniques.com/api/mcp"
+    }
+  ]
+}
