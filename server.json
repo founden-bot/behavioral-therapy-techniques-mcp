@@ -2,12 +2,20 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.behavioraltherapytechniques/worksheets",
   "title": "BehavioralTherapyTechniques.com Clinical Worksheet Finder",
-  "description": "Match 171+ CBT/DBT/ACT/ERP/MI therapy worksheets, fillable clinical packs, and US clinician CEUs.",
+  "description": "Match 171+ CBT/DBT/ACT/ERP/MI therapy worksheets, 12 clinical bundles, 12 packets, and CEUs.",
+  "websiteUrl": "https://behavioraltherapytechniques.com",
+  "icons": [
+    {
+      "src": "https://behavioraltherapytechniques.com/brand/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/founden-bot/behavioral-therapy-techniques-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.2.0",
   "remotes": [
     {
       "type": "streamable-http",
