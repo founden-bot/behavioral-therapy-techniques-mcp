@@ -1,0 +1,1151 @@
+{
+  "title": "2026-2027 Outpatient Mental Health Treatment Plan Goals & SMART Objectives Dataset",
+  "publisher": "BehavioralTherapyTechniques.com",
+  "license": "CC BY 4.0",
+  "updated": "2026-12-13",
+  "count": 16,
+  "source_url": "https://behavioraltherapytechniques.com/treatment-plans",
+  "practice_licenses_url": "https://behavioraltherapytechniques.com/for-practices",
+  "treatment_plans": [
+    {
+      "slug": "anxiety",
+      "name": "Anxiety",
+      "condition": "generalized-anxiety",
+      "population": "Adults with generalized anxiety (GAD)",
+      "problem": "Client reports excessive, hard-to-control worry about work, health and family on most days for more than six months, with muscle tension, restlessness, poor sleep and trouble concentrating. Client avoids decisions and seeks reassurance, which brings short relief and keeps the worry going.",
+      "goals": [
+        "Reduce the frequency, intensity and duration of worry so that it no longer interferes with daily life.",
+        "Respond to uncertainty and anxious thoughts with balanced thinking and problem-solving instead of avoidance and reassurance seeking.",
+        "Return to avoided activities and decisions at work and at home."
+      ],
+      "objectives": [
+        {
+          "text": "Client will describe, in their own words, how worry, avoidance and reassurance seeking keep anxiety going, by session 3.",
+          "intervention": "Explain the cycle of worry and avoidance using the client's own examples; give written information.",
+          "measure": "Client explains the cycle in session.",
+          "technique": "psychoeducation"
+        },
+        {
+          "text": "Client will record worry episodes (trigger, worry, anxiety 0 to 10, what they did) on at least 5 days a week for 2 weeks.",
+          "intervention": "Teach self-monitoring with a worry log; review the log at the start of each session.",
+          "measure": "Worry logs completed and reviewed.",
+          "technique": "self-monitoring"
+        },
+        {
+          "text": "Client will practice applied relaxation for 10 to 15 minutes daily and use a brief, cued version in at least 3 tense moments a week, rating tension before and after.",
+          "intervention": "Teach applied relaxation in stages, from progressive muscle relaxation to cue-controlled and rapid relaxation; rehearse in session.",
+          "measure": "Practice log with tension ratings before and after.",
+          "technique": "applied-relaxation"
+        },
+        {
+          "text": "Client will postpone worry to one scheduled 15 to 30 minute worry period on at least 5 of 7 days.",
+          "intervention": "Teach worry postponement; agree on a time and place for the worry period; troubleshoot in session.",
+          "measure": "Number of days the worry period was kept.",
+          "technique": "worry-postponement"
+        },
+        {
+          "text": "Client will identify at least 3 recurring anxious predictions and examine each on a thought record, writing a balanced alternative, within 6 weeks.",
+          "intervention": "Teach the thought record; use Socratic questioning to examine the evidence for and against each prediction.",
+          "measure": "Completed thought records; belief in each prediction rated 0 to 100% before and after.",
+          "technique": "thought-record"
+        },
+        {
+          "text": "Client will test at least 2 anxious predictions a month with behavioral experiments, writing down the predicted and the actual outcome.",
+          "intervention": "Plan experiments with the client that test a specific prediction; review what happened and what it means.",
+          "measure": "Experiment records with predicted and actual outcomes.",
+          "technique": "behavioral-experiment"
+        },
+        {
+          "text": "Client will use a structured problem-solving method on 1 real, current problem a week for 4 weeks.",
+          "intervention": "Teach the problem-solving steps (define, brainstorm, weigh, choose, try, review) and separate solvable problems from hypothetical worries.",
+          "measure": "Problem-solving worksheets completed.",
+          "technique": "problem-solving-therapy"
+        }
+      ],
+      "measures": [
+        {
+          "name": "GAD-7",
+          "use": "Anxiety severity, at intake and every 4 sessions (5, 10 and 15 mark mild, moderate and severe)."
+        },
+        {
+          "name": "Penn State Worry Questionnaire (PSWQ)",
+          "use": "How much the client worries, at intake and review."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/anxiety",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/anxiety.pdf"
+    },
+    {
+      "slug": "depression",
+      "name": "Depression",
+      "condition": "depression",
+      "population": "Adults with depression",
+      "problem": "Client reports low mood, loss of interest, low energy and poor sleep for the past three months, has withdrawn from friends and stopped most activities they used to enjoy, and describes self-critical thoughts such as \"I'm a failure\". Work attendance has dropped.",
+      "goals": [
+        "Reduce depressive symptoms and return to the client's usual level of functioning at work and at home.",
+        "Re-engage with rewarding, valued activities and relationships.",
+        "Recognize and respond to negative thinking and early signs of relapse."
+      ],
+      "objectives": [
+        {
+          "text": "Client will take part in a risk assessment at intake and when risk changes and, if any risk of suicide or self-harm is present, will complete a written safety plan with the clinician and keep a copy.",
+          "intervention": "Assess suicide and self-harm risk at intake and as clinically indicated; if risk is present, complete a collaborative safety plan (for example the Stanley-Brown Safety Planning Intervention) and give crisis line information.",
+          "measure": "Risk assessment documented; safety plan completed and reviewed when risk changes.",
+          "technique": null
+        },
+        {
+          "text": "Client will record activities and mood (0 to 10) hour by hour for 1 week.",
+          "intervention": "Teach activity monitoring; review the record together to find links between what the client does and how they feel.",
+          "measure": "Completed activity and mood record.",
+          "technique": "activity-monitoring"
+        },
+        {
+          "text": "Client will schedule and complete at least 3 pleasant or meaningful activities a week, increasing to 5 by week 6.",
+          "intervention": "Use behavioral activation: plan specific activities in advance, starting small, and review what was done and how it felt.",
+          "measure": "Planned versus completed activities on the weekly schedule.",
+          "technique": "activity-scheduling"
+        },
+        {
+          "text": "Client will break 1 avoided task a week into small steps and complete the first steps, rating how much they achieved.",
+          "intervention": "Break avoided tasks into graded steps; anticipate obstacles; review progress each session.",
+          "measure": "Steps completed with mastery ratings.",
+          "technique": "graded-task-assignment"
+        },
+        {
+          "text": "Client will identify at least 3 recurring negative thoughts and challenge each on a thought record, writing a more balanced alternative, within 8 weeks.",
+          "intervention": "Teach thought records and cognitive restructuring; examine the evidence for and against negative thoughts.",
+          "measure": "Completed thought records; belief ratings before and after.",
+          "technique": "thought-record"
+        },
+        {
+          "text": "Client will keep a regular wake time, meal times and bedtime on at least 5 days a week.",
+          "intervention": "Set daily anchors with the client; review sleep and routine each session.",
+          "measure": "Routine chart or sleep diary.",
+          "technique": "routine-regulation"
+        },
+        {
+          "text": "Client will write a relapse prevention plan that names early warning signs, triggers and the steps to take, before the end of treatment.",
+          "intervention": "Review what has helped; build a written plan for early warning signs and setbacks.",
+          "measure": "Written relapse prevention plan.",
+          "technique": "relapse-prevention"
+        }
+      ],
+      "measures": [
+        {
+          "name": "PHQ-9",
+          "use": "Depression severity, at intake and every 4 sessions (5, 10, 15 and 20 mark mild, moderate, moderately severe and severe). Its item 9 asks about thoughts of death or self-harm: follow up any answer above 0."
+        },
+        {
+          "name": "Activity schedule",
+          "use": "Planned and completed activities each week."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/depression",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/depression.pdf"
+    },
+    {
+      "slug": "panic-disorder",
+      "name": "Panic Disorder",
+      "condition": "panic-disorder",
+      "population": "Adults with panic disorder, with or without agoraphobia",
+      "problem": "Client reports unexpected panic attacks (racing heart, breathlessness, dizziness, fear of dying or losing control) two to three times a week for the past four months, after medical causes were ruled out. Client worries about the next attack, avoids driving on highways and crowded shops, and carries water and medication \"just in case\".",
+      "goals": [
+        "Eliminate or greatly reduce panic attacks and the fear of them.",
+        "Return to avoided places and activities without safety behaviors.",
+        "Understand bodily sensations of anxiety as uncomfortable but not dangerous."
+      ],
+      "objectives": [
+        {
+          "text": "Client will explain the panic cycle (sensation, catastrophic interpretation, more anxiety, more sensation) in their own words by session 2.",
+          "intervention": "Explain the fight-or-flight response and the panic cycle using the client's own attacks.",
+          "measure": "Client explains the cycle in session.",
+          "technique": "psychoeducation"
+        },
+        {
+          "text": "Client will record each panic attack (situation, sensations, thoughts, fear 0 to 10, what they did) for 4 weeks.",
+          "intervention": "Teach a panic record; identify the catastrophic misinterpretations behind each attack.",
+          "measure": "Panic records reviewed each session.",
+          "technique": "thought-record"
+        },
+        {
+          "text": "Client will rate belief in their main feared outcome (for example \"I will have a heart attack\") before and after examining it, aiming to lower it below 20%.",
+          "intervention": "Examine catastrophic interpretations with the evidence from past attacks; generate realistic explanations.",
+          "measure": "Belief ratings 0 to 100%.",
+          "technique": "decatastrophizing"
+        },
+        {
+          "text": "Client will practice interoceptive exercises that bring on feared sensations (for example spinning in a chair, breathing through a straw, running in place) daily for 3 weeks, recording fear before and after.",
+          "intervention": "Run interoceptive exposure in session first, then assign it as daily practice, after medical clearance where needed.",
+          "measure": "Interoceptive practice log.",
+          "technique": "interoceptive-exposure"
+        },
+        {
+          "text": "Client will build a ranked list of at least 8 avoided situations and enter at least 1 a week, starting low on the list, without safety behaviors.",
+          "intervention": "Build a fear hierarchy; plan and review in vivo exposure each session.",
+          "measure": "Exposure records; fear ratings; situations completed.",
+          "technique": "in-vivo-exposure"
+        },
+        {
+          "text": "Client will name their safety behaviors and drop at least 1 each week during exposures.",
+          "intervention": "Identify safety behaviors and explain how they keep the fear going; plan dropping them.",
+          "measure": "Safety behaviors listed and dropped.",
+          "technique": "safety-behavior-fading"
+        },
+        {
+          "text": "Client will write a relapse prevention plan for setbacks and unexpected attacks before the end of treatment.",
+          "intervention": "Review skills learned; plan for high-risk times and how to respond to an attack.",
+          "measure": "Written relapse prevention plan.",
+          "technique": "relapse-prevention"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Panic Disorder Severity Scale (PDSS)",
+          "use": "Panic severity, at intake and every 4 sessions."
+        },
+        {
+          "name": "Panic record",
+          "use": "How many attacks each week and how intense they were."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/panic-disorder",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/panic-disorder.pdf"
+    },
+    {
+      "slug": "social-anxiety",
+      "name": "Social Anxiety",
+      "condition": "social-anxiety",
+      "population": "Adults with social anxiety disorder",
+      "problem": "Client reports intense fear of being judged in meetings, at parties and when eating in front of others, avoids speaking up at work and has declined a promotion that involves presentations. Before social events client rehearses what to say, and afterwards replays what went wrong for hours.",
+      "goals": [
+        "Reduce fear and avoidance of social and performance situations.",
+        "Replace negative beliefs about how others see the client with more realistic ones.",
+        "Take part in work and social life in line with the client's values."
+      ],
+      "objectives": [
+        {
+          "text": "Client will draw, with the clinician, a personal map of what keeps their social anxiety going (thoughts, self-focus, safety behaviors, replaying) by session 3.",
+          "intervention": "Build an individualized formulation of the client's social anxiety from recent situations.",
+          "measure": "Written formulation shared with the client.",
+          "technique": "cbt-case-formulation"
+        },
+        {
+          "text": "Client will list their safety behaviors and test, in a conversation in session, how they feel and come across with and without them.",
+          "intervention": "Run a safety-behavior experiment in session; discuss how safety behaviors increase self-focus and make the client seem less engaged.",
+          "measure": "Ratings of anxiety and how they came across, with and without safety behaviors.",
+          "technique": "safety-behavior-fading"
+        },
+        {
+          "text": "Client will watch a video of themselves in a practice conversation and compare how they think they looked with what the video shows.",
+          "intervention": "Record a role-play; prepare the client to watch it as an observer; compare predictions with the recording.",
+          "measure": "Predicted versus observed ratings.",
+          "technique": "video-feedback"
+        },
+        {
+          "text": "Client will rank at least 10 feared social situations and complete at least 2 exposures a week, from the bottom of the list up.",
+          "intervention": "Build a fear hierarchy; plan exposures with a prediction to test; review each one.",
+          "measure": "Exposure records with predicted and actual outcomes.",
+          "technique": "in-vivo-exposure"
+        },
+        {
+          "text": "Client will examine at least 3 recurring beliefs about being judged on a thought record, writing a balanced alternative, within 8 weeks.",
+          "intervention": "Teach cognitive restructuring of social predictions and of post-event replaying.",
+          "measure": "Completed thought records; belief ratings before and after.",
+          "technique": "thought-record"
+        },
+        {
+          "text": "Client will test at least 1 feared prediction a week with a behavioral experiment (for example pausing in a conversation, asking a question in a meeting).",
+          "intervention": "Design experiments that test a specific prediction about others' reactions; review the outcome.",
+          "measure": "Experiment records.",
+          "technique": "behavioral-experiment"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Social Phobia Inventory (SPIN)",
+          "use": "Social anxiety severity, at intake and every 4 sessions."
+        },
+        {
+          "name": "Liebowitz Social Anxiety Scale (LSAS)",
+          "use": "Fear and avoidance across social and performance situations, at intake and review."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/social-anxiety",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/social-anxiety.pdf"
+    },
+    {
+      "slug": "ocd",
+      "name": "OCD",
+      "condition": "ocd",
+      "population": "Adults with obsessive-compulsive disorder",
+      "problem": "Client reports intrusive thoughts about contamination and harming others for about two hours a day, with washing and checking rituals that take another two hours, and asks their partner for reassurance many times a day. Client avoids public bathrooms and cooking with knives.",
+      "goals": [
+        "Reduce the time and distress taken up by obsessions and compulsions.",
+        "Face feared situations and thoughts without rituals, avoidance or reassurance.",
+        "Return to the activities and roles OCD has taken over."
+      ],
+      "objectives": [
+        {
+          "text": "Client will map their obsession and compulsion cycle (trigger, intrusive thought, meaning given to it, distress, ritual, relief) with the clinician by session 3.",
+          "intervention": "Build a formulation of the OCD cycle from recent examples; explain how rituals and avoidance keep it going.",
+          "measure": "Written formulation shared with the client.",
+          "technique": "cbt-case-formulation"
+        },
+        {
+          "text": "Client will build a ranked exposure list of at least 10 triggers, each rated 0 to 100 for distress, by session 4.",
+          "intervention": "Build the hierarchy together, covering situations, thoughts and avoided activities.",
+          "measure": "Completed hierarchy.",
+          "technique": "fear-hierarchy"
+        },
+        {
+          "text": "Client will complete exposure and response prevention daily, working up the list, and resist the ritual each time, recording distress at the start and end.",
+          "intervention": "Run ERP in session; plan daily ERP homework; agree on response prevention rules.",
+          "measure": "ERP records; items completed on the hierarchy.",
+          "technique": "exposure-and-response-prevention"
+        },
+        {
+          "text": "Client will write and repeatedly read or listen to a script of their feared outcome for at least 30 minutes, 5 days a week, for feared outcomes that cannot be faced in real life.",
+          "intervention": "Help write an imaginal exposure script; review the practice each session.",
+          "measure": "Practice log.",
+          "technique": "imaginal-exposure"
+        },
+        {
+          "text": "Client will reduce reassurance seeking by half within 4 weeks, with their partner agreeing on how to respond.",
+          "intervention": "Count reassurance seeking; plan a gradual reduction; involve the partner or family in reducing accommodation with the client's consent.",
+          "measure": "Daily count of reassurance seeking.",
+          "technique": "safety-behavior-fading"
+        },
+        {
+          "text": "Client will divide responsibility for a feared outcome on a responsibility pie and rate their own share before and after.",
+          "intervention": "Use the responsibility pie to examine inflated responsibility beliefs.",
+          "measure": "Ratings of personal responsibility before and after.",
+          "technique": "responsibility-pie"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Yale-Brown Obsessive Compulsive Scale (Y-BOCS)",
+          "use": "OCD severity, at intake and every 4 to 6 sessions."
+        },
+        {
+          "name": "ERP record",
+          "use": "Exposures completed and rituals resisted each week."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/ocd",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/ocd.pdf"
+    },
+    {
+      "slug": "ptsd",
+      "name": "PTSD",
+      "condition": "ptsd",
+      "population": "Adults with posttraumatic stress disorder",
+      "problem": "Client reports intrusive memories, nightmares and flashbacks of a car crash eight months ago, avoids driving and reminders of the crash, feels on edge and irritable, sleeps four to five hours a night, and blames themselves for the crash.",
+      "goals": [
+        "Reduce PTSD symptoms so they no longer interfere with daily life.",
+        "Process the traumatic memory and change unhelpful beliefs about it.",
+        "Return to avoided activities and relationships safely."
+      ],
+      "objectives": [
+        {
+          "text": "Client will take part in a risk assessment at intake and when risk changes and, if any risk of suicide or self-harm is present, will complete a written safety plan with the clinician and keep a copy.",
+          "intervention": "Assess suicide and self-harm risk at intake and as clinically indicated; if risk is present, complete a collaborative safety plan (for example the Stanley-Brown Safety Planning Intervention) and give crisis line information.",
+          "measure": "Risk assessment documented; safety plan completed and reviewed when risk changes.",
+          "technique": null
+        },
+        {
+          "text": "Client will complete a PTSD symptom measure at intake and every 4 sessions.",
+          "intervention": "Administer the PCL-5 (or the measure the setting uses) and review the scores with the client.",
+          "measure": "PCL-5 scores over time.",
+          "technique": null
+        },
+        {
+          "text": "Client will describe common reactions to trauma and the trauma-focused treatment options, and choose one with the clinician, by session 2.",
+          "intervention": "Explain PTSD and how avoidance maintains it; describe first-line trauma-focused therapies and decide together.",
+          "measure": "Treatment chosen and documented.",
+          "technique": "psychoeducation"
+        },
+        {
+          "text": "Client will attend weekly sessions of a trauma-focused therapy (for example cognitive processing therapy) and complete its between-session worksheets, identifying and challenging at least 3 stuck points.",
+          "intervention": "Deliver the trauma-focused protocol as designed, including its written work and worksheets.",
+          "measure": "Sessions attended; worksheets completed; stuck points examined.",
+          "technique": "cognitive-processing-therapy"
+        },
+        {
+          "text": "Client will approach at least 5 avoided but objectively safe situations from an in vivo list (for example driving on a quiet road), staying long enough to learn the feared outcome does not happen.",
+          "intervention": "Build an in vivo exposure list as part of prolonged exposure; plan and review each exposure.",
+          "measure": "Exposure records; situations completed.",
+          "technique": "prolonged-exposure"
+        },
+        {
+          "text": "Client will use a grounding skill when flashbacks or dissociation occur, rating distress before and after, at least 3 times in practice before using it on their own.",
+          "intervention": "Teach and rehearse grounding in session for intense distress or dissociation.",
+          "measure": "Practice record with distress ratings.",
+          "technique": "grounding-54321"
+        },
+        {
+          "text": "Client will rewrite a recurring nightmare and rehearse the new version for 10 to 20 minutes daily for 2 weeks.",
+          "intervention": "Deliver imagery rehearsal therapy for trauma-related nightmares.",
+          "measure": "Nightmare frequency in a sleep diary.",
+          "technique": "imagery-rehearsal-therapy"
+        }
+      ],
+      "measures": [
+        {
+          "name": "PTSD Checklist for DSM-5 (PCL-5)",
+          "use": "PTSD symptom severity, at intake and every 4 sessions."
+        },
+        {
+          "name": "Clinician-Administered PTSD Scale (CAPS-5)",
+          "use": "Diagnosis and severity, where the setting uses a structured interview."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/ptsd",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/ptsd.pdf"
+    },
+    {
+      "slug": "adhd",
+      "name": "ADHD",
+      "condition": "adhd",
+      "population": "School-age children with ADHD, with their parents and school",
+      "problem": "Parents report that their 9-year-old has trouble staying on task, leaves homework unfinished, interrupts and loses things daily at home and at school, and that mornings end in arguments. The teacher reports frequent off-task behavior and missing assignments.",
+      "goals": [
+        "Increase on-task behavior and task completion at home and at school.",
+        "Build predictable routines that the child can follow with less prompting.",
+        "Reduce family conflict through consistent, positive parenting strategies."
+      ],
+      "objectives": [
+        {
+          "text": "Parents will give specific praise for at least 5 target behaviors a day (for example \"you started your homework right away\") for 2 weeks.",
+          "intervention": "Teach parents labeled praise and attending; role-play in session.",
+          "measure": "Parent praise log.",
+          "technique": "positive-reinforcement"
+        },
+        {
+          "text": "Child will follow a visual morning routine with no more than 2 reminders on at least 4 of 5 school days.",
+          "intervention": "Build a visual routine chart with the family; agree on reminders and rewards.",
+          "measure": "Routine chart completed daily.",
+          "technique": "routine-regulation"
+        },
+        {
+          "text": "Child will earn points for target behaviors on a token system and exchange them for agreed rewards each week.",
+          "intervention": "Set up a token economy with clear target behaviors, point values and a reward menu; review and adjust weekly.",
+          "measure": "Points earned per day.",
+          "technique": "token-economy"
+        },
+        {
+          "text": "Child, parents and teacher will use a daily report card with 3 to 4 target behaviors, and the child will meet at least 70% of targets on 4 of 5 days.",
+          "intervention": "Agree on the targets and the home rewards with the teacher and parents; review the cards weekly.",
+          "measure": "Daily report card ratings.",
+          "technique": "behavioral-contract"
+        },
+        {
+          "text": "Child will check off each step of homework on a checklist and complete homework on at least 4 of 5 school nights.",
+          "intervention": "Teach self-monitoring with a simple checklist; parents prompt and praise its use.",
+          "measure": "Homework checklist and teacher report.",
+          "technique": "self-monitoring"
+        },
+        {
+          "text": "Parents will use the same calm, planned consequence for the agreed target misbehaviors at least 80% of the time.",
+          "intervention": "Teach a brief, calm time-out procedure (or another planned consequence) alongside praise; practice in session.",
+          "measure": "Parent behavior log.",
+          "technique": "time-out"
+        },
+        {
+          "text": "Family will coordinate care with the child's prescriber and school (for example a 504 plan or IEP review) where these apply.",
+          "intervention": "With consent, share progress with the prescriber and the school team.",
+          "measure": "Coordination documented.",
+          "technique": null
+        }
+      ],
+      "measures": [
+        {
+          "name": "Vanderbilt ADHD Diagnostic Rating Scales (parent and teacher)",
+          "use": "Symptoms and performance at home and school, at intake and every 6 to 8 weeks."
+        },
+        {
+          "name": "Daily report card",
+          "use": "Target behaviors at school each day."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/adhd",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/adhd.pdf"
+    },
+    {
+      "slug": "adult-adhd",
+      "name": "Adult ADHD",
+      "condition": "adhd",
+      "population": "Adults with ADHD in outpatient therapy, alongside medication",
+      "problem": "Client, 34, was diagnosed with ADHD as an adult and takes medication prescribed by their physician, but symptoms still get in the way: missed deadlines and bills, arriving late to work, tasks spread across several notebooks and apps, and large projects put off until the last minute. Client calls themselves \"lazy\" and \"a failure\" after each missed deadline, and stays up late, which leaves them tired in the morning.",
+      "goals": [
+        "Manage daily tasks, deadlines and appointments with one reliable planning system.",
+        "Start and finish important tasks with less procrastination and distraction.",
+        "Replace self-critical, avoidant thinking about tasks with balanced thinking, and keep routines that support attention and sleep."
+      ],
+      "objectives": [
+        {
+          "text": "Client will sign a release so the clinician can coordinate care with the prescriber, and will report medication effects, side effects and the symptoms that remain at each medication review.",
+          "intervention": "With written consent, share progress and the symptoms that remain with the prescriber at agreed intervals (for example every 3 months). Leave every medication decision to the prescriber.",
+          "measure": "Release on file; contacts with the prescriber documented.",
+          "technique": null
+        },
+        {
+          "text": "Client will set 2 or 3 specific, measurable treatment goals (for example pay every bill by its due date, arrive at work on time on 4 of 5 days) by session 2.",
+          "intervention": "Explain how ADHD shows in adult life, using the client's own examples, and how the skills in this plan work around it; turn the client's concerns into SMART goals.",
+          "measure": "Goals written in the plan and reviewed every 4 sessions.",
+          "technique": "smart-goal-setting"
+        },
+        {
+          "text": "Client will keep all appointments in one planner (paper or app) and all tasks on one task list, and check both at the same time each day, right after an existing habit (for example the first coffee), on at least 5 of 7 days for 4 weeks.",
+          "intervention": "Help the client choose one planner and one task list and move everything into them; anchor the daily check to a habit the client already has; review the planner at the start of each session.",
+          "measure": "Planner and task list reviewed in session; days the daily check was done.",
+          "technique": "habit-stacking"
+        },
+        {
+          "text": "Client will rate each task on the list A, B or C by priority and break each large A task into steps small enough to start in 15 minutes or less, completing at least 3 A-task steps a week for 4 weeks.",
+          "intervention": "Teach prioritizing (A tasks before B and C) and breaking large tasks into small, concrete steps; break down further any step that stalls.",
+          "measure": "Task list with priorities and completed steps.",
+          "technique": "graded-task-assignment"
+        },
+        {
+          "text": "Client will set up one work space with fewer distractions (phone in another room, notifications off, one task on the desk) and work in timed blocks matched to their attention span (for example 20 minutes) at least 4 times a week for 4 weeks, writing down distracting thoughts to deal with at the break.",
+          "intervention": "Estimate with the client how long they can stay on a boring task; set a timer for that length; teach distractibility delay (write the distraction down, return to the task, deal with the note at the break); change the work space to cut distractions.",
+          "measure": "Log of work blocks completed.",
+          "technique": "stimulus-control"
+        },
+        {
+          "text": "Client will write an if-then plan for when and where to start each of at least 2 avoided tasks a week (for example \"If it is 9 am Monday and my laptop is open, then I will open the report and write the first heading\"), recording whether they started on the cue, for 6 weeks.",
+          "intervention": "Teach implementation intentions; pick avoided tasks from the list; add a second if-then plan for the most likely obstacle; review which plans worked.",
+          "measure": "Tasks started on the planned cue.",
+          "technique": "implementation-intentions"
+        },
+        {
+          "text": "Client will notice at least 3 thoughts that lead to putting off or giving up on tasks (for example \"I'll do it when I feel like it\", \"it has to be perfect\", \"I'm lazy\") and write a balanced alternative to each on a thought record, within 8 weeks.",
+          "intervention": "Teach the thought record and the thinking traps common around tasks; examine the evidence for each thought; link the balanced thought to starting the task.",
+          "measure": "Completed thought records; belief ratings before and after.",
+          "technique": "thought-record"
+        },
+        {
+          "text": "Client will keep a set bedtime and wake time, within an hour, on at least 5 of 7 days, and follow a short morning checklist on at least 4 of 5 workdays, for 4 weeks.",
+          "intervention": "Set daily anchors and a wind-down (screens off at an agreed time); build a morning checklist kept where the client will see it; review sleep and the routine each session.",
+          "measure": "Routine chart or sleep diary.",
+          "technique": "routine-regulation"
+        },
+        {
+          "text": "Client will use the problem-solving steps on 1 recurring practical problem a week (for example late bills, lost keys) for 4 weeks, trying 1 solution and reviewing how it went.",
+          "intervention": "Teach structured problem solving with problems from the client's own list; favor solutions that set up a system once (for example automatic payments, one place for keys).",
+          "measure": "Problem-solving worksheets completed.",
+          "technique": "problem-solving-therapy"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Adult ADHD Self-Report Scale (ASRS v1.1)",
+          "use": "ADHD symptoms, at intake and at review. Its standard wording covers the past 6 months, so repeat it only every 3 to 6 months, or shorten the time frame (for example the past 2 weeks) and record that you did. It screens for and tracks symptoms; it does not make a diagnosis."
+        },
+        {
+          "name": "Weiss Functional Impairment Rating Scale, self-report (WFIRS-S)",
+          "use": "How ADHD affects family, work, life skills, self-concept and social life, at intake and review."
+        },
+        {
+          "name": "Planner and task list",
+          "use": "Tasks planned and completed each week, reviewed each session."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/adult-adhd",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/adult-adhd.pdf"
+    },
+    {
+      "slug": "anger-management",
+      "name": "Anger Management",
+      "condition": "anger",
+      "population": "Adults whose anger causes problems at home or at work",
+      "problem": "Client reports frequent angry outbursts at their partner and coworkers (shouting, slamming doors) two to three times a week, was given a written warning at work, and says they \"go from zero to a hundred\" without noticing it building.",
+      "goals": [
+        "Reduce the frequency and intensity of angry outbursts.",
+        "Recognize anger early and use skills to calm down before acting.",
+        "Express needs and disagreement assertively instead of aggressively."
+      ],
+      "objectives": [
+        {
+          "text": "Client will take part in a violence-risk assessment at intake and when risk changes and, if any risk to a partner, children or others is present, will agree on a written safety plan with the clinician.",
+          "intervention": "Assess risk of violence toward a partner, children and others at intake and as clinically indicated; if risk is present, make a safety plan and refer to the services the risk calls for.",
+          "measure": "Risk assessment documented; safety plan completed and reviewed when risk changes.",
+          "technique": null
+        },
+        {
+          "text": "Client will map at least 3 recent anger episodes link by link (trigger, thoughts, body signs, urge, action, consequences) by session 4.",
+          "intervention": "Do chain analyses of recent episodes in session; find the points where a skill could have changed the outcome.",
+          "measure": "Completed chain analyses.",
+          "technique": "behavioral-chain-analysis"
+        },
+        {
+          "text": "Client will list their personal early warning signs of anger (body, thoughts, behavior) and rate anger 0 to 10 when they notice them, daily for 2 weeks.",
+          "intervention": "Teach the client to notice and name anger early, using an anger scale.",
+          "measure": "Daily anger log.",
+          "technique": "affect-labeling"
+        },
+        {
+          "text": "Client will stop and step back before reacting when anger reaches 5 out of 10, using the STOP skill, at least 3 times a week.",
+          "intervention": "Teach and rehearse the STOP skill; agree on a plan to step away and come back.",
+          "measure": "Anger log of times the skill was used.",
+          "technique": "stop-skill"
+        },
+        {
+          "text": "Client will practice a cued relaxation technique daily and use it in at least 3 anger-provoking situations a week.",
+          "intervention": "Teach relaxation paired with a cue word; rehearse with imagined triggers in session.",
+          "measure": "Practice log with anger ratings before and after.",
+          "technique": "cue-controlled-relaxation"
+        },
+        {
+          "text": "Client will identify the hostile or unfair thoughts behind at least 3 anger episodes and write a more balanced way of seeing each, within 6 weeks.",
+          "intervention": "Teach cognitive reappraisal of anger-provoking thoughts (for example \"they did it on purpose\").",
+          "measure": "Thought records with anger ratings before and after.",
+          "technique": "cognitive-reappraisal"
+        },
+        {
+          "text": "Client will rehearse imagined anger triggers from mild to strong while using their coping skills, across at least 4 sessions.",
+          "intervention": "Deliver stress inoculation for anger: build coping statements and skills, then rehearse them with graded imagined and role-played provocations.",
+          "measure": "Anger ratings during rehearsal.",
+          "technique": "stress-inoculation-training"
+        },
+        {
+          "text": "Client will state a need or disagreement assertively (calmly, specifically, without blaming) at least twice a week.",
+          "intervention": "Teach assertive communication; role-play real situations from home and work.",
+          "measure": "Log of assertive statements and outcomes.",
+          "technique": "assertiveness-training"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Dimensions of Anger Reactions (DAR-5)",
+          "use": "A short measure of anger and its impact, at intake and every 4 sessions."
+        },
+        {
+          "name": "Anger log",
+          "use": "Number and intensity of outbursts each week."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/anger-management",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/anger-management.pdf"
+    },
+    {
+      "slug": "insomnia",
+      "name": "Insomnia",
+      "condition": "insomnia",
+      "population": "Adults with chronic insomnia",
+      "problem": "Client reports taking more than an hour to fall asleep and waking for an hour or more most nights for the past year, spends nine hours in bed to get about six hours of sleep, worries in bed about not sleeping, and feels tired and irritable during the day.",
+      "goals": [
+        "Improve sleep onset, sleep continuity and sleep efficiency.",
+        "Reduce worry and effort about sleep.",
+        "Improve daytime energy and functioning."
+      ],
+      "objectives": [
+        {
+          "text": "Client will keep a daily sleep diary for the whole of treatment, starting with 1 to 2 weeks before any changes.",
+          "intervention": "Teach the sleep diary; calculate time in bed, total sleep time and sleep efficiency each week.",
+          "measure": "Sleep diaries; sleep efficiency each week.",
+          "technique": "sleep-diary"
+        },
+        {
+          "text": "Client will go to bed only when sleepy, get up after about 20 minutes awake, and use the bed only for sleep and sex, on at least 6 of 7 nights.",
+          "intervention": "Teach stimulus control instructions; troubleshoot barriers each session.",
+          "measure": "Sleep diary.",
+          "technique": "stimulus-control-therapy"
+        },
+        {
+          "text": "Client will keep to an agreed sleep window (fixed rise time, bedtime set from the diary) and adjust it weekly with the clinician based on sleep efficiency.",
+          "intervention": "Set the initial sleep window from the diary (not below 5 hours); adjust it weekly; review daytime sleepiness and safety.",
+          "measure": "Sleep efficiency from the diary.",
+          "technique": "sleep-restriction-therapy"
+        },
+        {
+          "text": "Client will identify at least 3 unhelpful beliefs about sleep and examine each, writing a more balanced alternative, within 6 weeks.",
+          "intervention": "Examine beliefs and worries about sleep and its consequences.",
+          "measure": "Thought records; belief ratings.",
+          "technique": "cognitive-therapy-insomnia"
+        },
+        {
+          "text": "Client will write down worries and next steps early in the evening, not in bed, on at least 5 nights a week.",
+          "intervention": "Teach the constructive worry exercise as part of a wind-down routine.",
+          "measure": "Practice log.",
+          "technique": "constructive-worry"
+        },
+        {
+          "text": "Client will practice a relaxation exercise as part of a 30 to 60 minute wind-down routine before bed on at least 5 nights a week.",
+          "intervention": "Teach progressive muscle relaxation; plan the wind-down routine.",
+          "measure": "Practice log.",
+          "technique": "progressive-muscle-relaxation"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Insomnia Severity Index (ISI)",
+          "use": "Insomnia severity, at intake, mid-treatment and the end."
+        },
+        {
+          "name": "Sleep diary",
+          "use": "Sleep onset, time awake, total sleep and sleep efficiency each week."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/insomnia",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/insomnia.pdf"
+    },
+    {
+      "slug": "substance-use",
+      "name": "Substance Use",
+      "condition": "substance-use",
+      "population": "Adults with a substance use disorder in outpatient care",
+      "problem": "Client reports using cannabis and alcohol daily for the past two years, mostly in the evenings with friends and when stressed, has missed work several times, has tried to cut down twice without success, and wants to stop using cannabis and drink no more than twice a week.",
+      "goals": [
+        "Reach and keep the client's goal for use (abstinence or the reduced use agreed in the plan).",
+        "Cope with cravings and high-risk situations without using.",
+        "Build a rewarding life that does not revolve around use."
+      ],
+      "objectives": [
+        {
+          "text": "Client will take part in a risk assessment at intake and when risk changes and, if any risk of suicide or self-harm is present, will complete a written safety plan with the clinician and keep a copy.",
+          "intervention": "Assess suicide and self-harm risk at intake and as clinically indicated; if risk is present, complete a collaborative safety plan (for example the Stanley-Brown Safety Planning Intervention) and give crisis line information.",
+          "measure": "Risk assessment documented; safety plan completed and reviewed when risk changes.",
+          "technique": null
+        },
+        {
+          "text": "Client will weigh the pros and cons of using and of changing, and state their own goal for use, by session 2.",
+          "intervention": "Use motivational interviewing and a decisional balance to explore the client's reasons for change.",
+          "measure": "Goal for use written in the plan.",
+          "technique": "pros-and-cons"
+        },
+        {
+          "text": "Client will map their triggers (people, places, feelings, times) and the short- and long-term consequences of use for at least 3 recent episodes.",
+          "intervention": "Do a functional analysis of use with the client.",
+          "measure": "Completed functional analyses.",
+          "technique": "functional-analysis"
+        },
+        {
+          "text": "Client will notice cravings and let them pass without using, using urge surfing at least 3 times a week, rating craving before and after.",
+          "intervention": "Teach and rehearse urge surfing in session.",
+          "measure": "Craving log.",
+          "technique": "urge-surfing"
+        },
+        {
+          "text": "Client will practice refusing offers of alcohol or drugs in role-plays and use the skill in real situations, recording each one.",
+          "intervention": "Teach refusal skills; role-play the client's real high-risk situations.",
+          "measure": "Log of offers and responses.",
+          "technique": "refusal-skills-training"
+        },
+        {
+          "text": "Client will schedule at least 3 rewarding activities a week that do not involve use, at the times they used to use.",
+          "intervention": "Plan alternative rewarding activities and sober social contact, as in the community reinforcement approach.",
+          "measure": "Activity schedule.",
+          "technique": "pleasant-events-scheduling"
+        },
+        {
+          "text": "Client will write a relapse prevention plan for their 3 highest-risk situations and for what to do after a lapse.",
+          "intervention": "Identify high-risk situations; plan coping responses; prepare for lapses without abandoning the goal.",
+          "measure": "Written relapse prevention plan.",
+          "technique": "relapse-prevention"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Timeline Followback",
+          "use": "Days of use and amount used, reviewed each session."
+        },
+        {
+          "name": "AUDIT and DAST-10",
+          "use": "Alcohol and drug use problems, at intake and review."
+        },
+        {
+          "name": "Urine drug screens",
+          "use": "Where the program uses them, for example with contingency management."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/substance-use",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/substance-use.pdf"
+    },
+    {
+      "slug": "grief",
+      "name": "Grief",
+      "condition": "grief",
+      "population": "Adults whose grief stays intense and disabling",
+      "problem": "Client's mother died 14 months ago. Client reports intense longing and sorrow every day, has kept her room untouched, avoids places and photos that remind them of her, has withdrawn from friends and says life feels meaningless without her.",
+      "goals": [
+        "Reduce the intensity of grief so the client can function in daily life while keeping a bond with the person who died.",
+        "Re-engage with valued activities and relationships.",
+        "Accept the reality of the loss and build a meaningful future."
+      ],
+      "objectives": [
+        {
+          "text": "Client will take part in a risk assessment at intake and when risk changes and, if any risk of suicide or self-harm is present, will complete a written safety plan with the clinician and keep a copy.",
+          "intervention": "Assess suicide and self-harm risk at intake and as clinically indicated; if risk is present, complete a collaborative safety plan (for example the Stanley-Brown Safety Planning Intervention) and give crisis line information.",
+          "measure": "Risk assessment documented; safety plan completed and reviewed when risk changes.",
+          "technique": null
+        },
+        {
+          "text": "Client will record daily activities and mood for 1 week to see where grief is narrowing their life.",
+          "intervention": "Teach activity monitoring; review the record together without judgment.",
+          "measure": "Completed activity and mood record.",
+          "technique": "activity-monitoring"
+        },
+        {
+          "text": "Client will name what matters most to them now in at least 3 areas of life (for example family, work, friendship) by session 4.",
+          "intervention": "Explore values, including those the person who died shared or encouraged.",
+          "measure": "Written values list.",
+          "technique": "values-based-activation"
+        },
+        {
+          "text": "Client will schedule and complete at least 3 valued or pleasant activities a week, including 1 with another person.",
+          "intervention": "Plan activities in line with the client's values; review what was done and how it felt.",
+          "measure": "Planned versus completed activities.",
+          "technique": "activity-scheduling"
+        },
+        {
+          "text": "Client will practice accepting the reality of the loss when painful reminders come up, using radical acceptance at least 3 times a week.",
+          "intervention": "Teach radical acceptance as acknowledging what has happened, not approving of it; practice with reminders in session.",
+          "measure": "Practice log.",
+          "technique": "radical-acceptance"
+        },
+        {
+          "text": "Client will gradually approach at least 3 avoided reminders of the person (for example photos, places) at a pace agreed with the clinician.",
+          "intervention": "Plan gradual, compassionate contact with avoided reminders and talk about what comes up.",
+          "measure": "Reminders approached and the client's ratings of distress.",
+          "technique": null
+        }
+      ],
+      "measures": [
+        {
+          "name": "Prolonged Grief Disorder-13-Revised (PG-13-R)",
+          "use": "Prolonged grief symptoms, at intake and every 4 to 6 sessions."
+        },
+        {
+          "name": "PHQ-9",
+          "use": "Depression alongside grief, at intake and review."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/grief",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/grief.pdf"
+    },
+    {
+      "slug": "self-esteem",
+      "name": "Self-Esteem",
+      "condition": "low-self-esteem",
+      "population": "Adults with low self-esteem",
+      "problem": "Client describes themselves as \"not good enough\" and \"stupid\", discounts compliments and successes, avoids applying for jobs and speaking up for fear of failure, and is harshly self-critical after small mistakes.",
+      "goals": [
+        "Develop a more balanced, realistic view of self.",
+        "Treat themselves with the kindness they would offer a friend.",
+        "Take on challenges and express needs instead of avoiding them."
+      ],
+      "objectives": [
+        {
+          "text": "Client will name their core negative belief about themselves and the rules they live by because of it, by session 4.",
+          "intervention": "Use the downward arrow on recent self-critical thoughts to identify the core belief.",
+          "measure": "Core belief and rules written down; belief rated 0 to 100%.",
+          "technique": "downward-arrow"
+        },
+        {
+          "text": "Client will identify at least 3 self-critical thoughts a week and examine each on a thought record, writing a balanced alternative.",
+          "intervention": "Teach thought records; examine the evidence and thinking traps behind self-critical thoughts.",
+          "measure": "Completed thought records.",
+          "technique": "thought-record"
+        },
+        {
+          "text": "Client will write down at least 1 piece of evidence a day that does not fit the core belief, for 6 weeks.",
+          "intervention": "Set up a positive data log; review it each session and link it to a new, balanced belief.",
+          "measure": "Positive data log; belief ratings over time.",
+          "technique": "positive-data-log"
+        },
+        {
+          "text": "Client will respond to a mistake as they would to a friend at least 3 times a week, writing down what they said to themselves.",
+          "intervention": "Use the double-standard technique and self-compassion exercises in session.",
+          "measure": "Practice log.",
+          "technique": "double-standard-technique"
+        },
+        {
+          "text": "Client will practice self-compassion for 10 minutes on at least 5 days a week.",
+          "intervention": "Teach compassion-focused exercises (for example a compassionate letter or soothing rhythm breathing).",
+          "measure": "Practice log; self-criticism ratings.",
+          "technique": "compassion-focused-therapy"
+        },
+        {
+          "text": "Client will make at least 1 assertive request or say no to at least 1 request a week, and record what happened.",
+          "intervention": "Teach and role-play assertive requests and refusals.",
+          "measure": "Log of assertive acts and outcomes.",
+          "technique": "assertiveness-training"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Rosenberg Self-Esteem Scale",
+          "use": "Global self-esteem, at intake and every 4 to 6 sessions."
+        },
+        {
+          "name": "Belief rating",
+          "use": "How strongly the client believes the core negative belief and the new one, 0 to 100%."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/self-esteem",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/self-esteem.pdf"
+    },
+    {
+      "slug": "dbt",
+      "name": "DBT",
+      "condition": "borderline-personality",
+      "population": "Adults with borderline personality disorder in a comprehensive DBT program",
+      "problem": "Client reports intense emotions that rise fast and take a long time to settle, self-harm by cutting two to three times a month when overwhelmed, and an overdose eight months ago that needed emergency care. Relationships are intense and unstable, with frequent breakups, and client drinks heavily after conflict. Client has missed work repeatedly and dropped out of two earlier therapies.",
+      "goals": [
+        "Stop suicidal and self-harm behavior, replacing it with skillful ways of getting through a crisis.",
+        "Reduce the behaviors that interfere with therapy and with the client's quality of life.",
+        "Use skills from all four DBT modules (mindfulness, distress tolerance, emotion regulation and interpersonal effectiveness) to build a life the client experiences as worth living."
+      ],
+      "objectives": [
+        {
+          "text": "Client will take part in a risk assessment at intake and when risk changes and, if any risk of suicide or self-harm is present, will complete a written safety plan with the clinician and keep a copy.",
+          "intervention": "Assess suicide and self-harm risk at intake and as clinically indicated; if risk is present, complete a collaborative safety plan (for example the Stanley-Brown Safety Planning Intervention) and give crisis line information.",
+          "measure": "Risk assessment documented; safety plan completed and reviewed when risk changes.",
+          "technique": null
+        },
+        {
+          "text": "Client will agree, by session 4, to a DBT treatment agreement: weekly individual therapy, a weekly skills group and between-session phone coaching for an agreed period (for example 12 months), with stopping suicidal and self-harm behavior as the first target.",
+          "intervention": "Orient the client to the four parts of comprehensive DBT and the stage 1 target hierarchy; use DBT commitment strategies (for example weighing the pros and cons of committing, foot in the door); write the agreement together.",
+          "measure": "Treatment agreement documented.",
+          "technique": null
+        },
+        {
+          "text": "Client will complete a behavioral chain analysis of every episode of self-harm or suicidal behavior in the next individual session, naming at least 1 link where a skill could have broken the chain, with episodes on the diary card falling to none (for example none for 3 months in a row).",
+          "intervention": "Put life-threatening behavior first on the session agenda whenever it appears on the diary card; do the chain analysis and a solution analysis together, without judgment, and plan a skill for each link that could break the chain.",
+          "measure": "Chain analyses completed; self-harm and suicidal behavior counted on the diary card each week.",
+          "technique": "behavioral-chain-analysis"
+        },
+        {
+          "text": "Client will complete a diary card every day and bring it to every individual session, and will attend at least 90% of individual and skills group sessions in each 3 months.",
+          "intervention": "Treat a missed session, a missing diary card or late arrival as therapy-interfering behavior: chain-analyze it in the next session and solve the problem together. Review the program's attendance rule (in standard DBT, a client who misses 4 weeks in a row of either individual therapy or skills group ends the agreed treatment period; programs differ on whether and when the client can return).",
+          "measure": "Diary cards brought to session; attendance record.",
+          "technique": "behavioral-chain-analysis"
+        },
+        {
+          "text": "Client will name, by session 6, up to 3 behaviors that most get in the way of a life worth living (for example drinking after conflict, missed work, crisis spending), track them on the diary card and reduce each to no more than 1 episode a month (an example level to set with the client) within 12 weeks.",
+          "intervention": "Target quality-of-life-interfering behaviors in sessions where no higher target is on the diary card; for each, use chain analysis and DBT problem solving (a goal within reach, many solutions, pros and cons, small steps).",
+          "measure": "Weekly frequency of each behavior on the diary card.",
+          "technique": "dbt-problem-solving"
+        },
+        {
+          "text": "Client will practice a core mindfulness skill (for example wise mind, or observing and describing) for at least 5 minutes on at least 5 days a week for 8 weeks, recording it on the diary card.",
+          "intervention": "Teach the core mindfulness skills in skills group; in individual therapy, practice wise mind with decisions the client is facing and troubleshoot daily practice.",
+          "measure": "Mindfulness practice recorded on the diary card.",
+          "technique": "wise-mind"
+        },
+        {
+          "text": "Client will write a pros and cons list for acting on and resisting urges to self-harm by session 6, keep it on their phone or a card, and use it or another crisis survival skill whenever urges reach 3 out of 5, recording each use on the diary card.",
+          "intervention": "Teach the crisis survival skills in skills group (for example STOP, pros and cons, distraction and self-soothing); build the pros and cons list in individual therapy; use phone coaching to help the client apply a skill before acting on an urge.",
+          "measure": "Skills used when urges were 3 or more, from the diary card; coaching calls made before, not after, acting on an urge.",
+          "technique": "pros-and-cons"
+        },
+        {
+          "text": "Client will use check the facts and, when an emotion does not fit the facts or acting on it would make things worse, opposite action at least 3 times a week for 8 weeks, rating the emotion 0 to 100 before and after.",
+          "intervention": "Teach the emotion regulation skills in skills group (naming emotions, check the facts, opposite action, problem solving and the PLEASE skills that lower vulnerability); rehearse opposite action in individual sessions with the client's own triggers.",
+          "measure": "Emotion regulation worksheets; skills recorded on the diary card with ratings before and after.",
+          "technique": "opposite-action"
+        },
+        {
+          "text": "Client will use DEAR MAN, with GIVE where the relationship matters most, for at least 1 request or refusal a week for 8 weeks, writing down the objective beforehand and what happened afterwards.",
+          "intervention": "Teach the interpersonal effectiveness skills in skills group; in individual therapy, rehearse real requests and refusals in role-play and plan how the client will keep their self-respect (FAST).",
+          "measure": "Interpersonal effectiveness worksheets; skills recorded on the diary card.",
+          "technique": "dear-man"
+        }
+      ],
+      "measures": [
+        {
+          "name": "DBT diary card",
+          "use": "Urges and actions for self-harm and suicide, other target behaviors, emotions (0 to 5) and skills used each day, reviewed at the start of every individual session."
+        },
+        {
+          "name": "Borderline Symptom List 23 (BSL-23)",
+          "use": "Severity of borderline symptoms, at intake and every 2 to 3 months."
+        },
+        {
+          "name": "Difficulties in Emotion Regulation Scale (DERS)",
+          "use": "Emotion regulation difficulties, at intake and at the end of each skills cycle."
+        },
+        {
+          "name": "Columbia-Suicide Severity Rating Scale (C-SSRS)",
+          "use": "Suicidal thoughts and behavior, at intake and when risk changes, where the setting uses it."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/dbt",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/dbt.pdf"
+    },
+    {
+      "slug": "bipolar-disorder",
+      "name": "Bipolar Disorder",
+      "condition": "bipolar-disorder",
+      "population": "Adults with bipolar disorder, alongside medication managed by a prescriber",
+      "problem": "Client was diagnosed with bipolar I disorder two years ago after a manic episode that led to a hospital stay, and takes a mood stabilizer prescribed by a psychiatrist. Client has had two depressive episodes since, has stopped medication twice when feeling well, sleeps irregularly because of shift work and late weekends, and wants to keep their job and avoid another hospital stay.",
+      "goals": [
+        "Stay well for longer, with fewer and shorter mood episodes and no hospital stays, alongside the medication the prescriber manages.",
+        "Recognize early warning signs of mania and of depression and act on them early, with a written relapse plan.",
+        "Keep a regular daily rhythm and stable sleep, and keep up work and relationships."
+      ],
+      "objectives": [
+        {
+          "text": "Client will take part in a risk assessment at intake and when risk changes and, if any risk of suicide or self-harm is present, will complete a written safety plan with the clinician and keep a copy.",
+          "intervention": "Assess suicide and self-harm risk at intake and as clinically indicated; if risk is present, complete a collaborative safety plan (for example the Stanley-Brown Safety Planning Intervention) and give crisis line information.",
+          "measure": "Risk assessment documented; safety plan completed and reviewed when risk changes.",
+          "technique": null
+        },
+        {
+          "text": "Client will sign a release so the clinician can coordinate care with the prescriber, and will attend every scheduled medication review.",
+          "intervention": "With written consent, share the mood chart, early warning signs and any risk with the prescriber at agreed intervals (for example every 3 months), and the same day when signs of mania, psychosis or suicide risk appear. Leave every medication decision to the prescriber.",
+          "measure": "Release on file; contacts with the prescriber documented.",
+          "technique": null
+        },
+        {
+          "text": "Client will explain in their own words, by session 4, what bipolar disorder is, how medication and a regular routine protect against new episodes, and what raises the risk of one (for example sleep loss, alcohol or drugs, stopping medication).",
+          "intervention": "Give structured psychoeducation about bipolar disorder with written material, linking each point to the client's own past episodes.",
+          "measure": "Client explains it in session.",
+          "technique": "psychoeducation"
+        },
+        {
+          "text": "Client will take medication as prescribed on at least 90% of days for 3 months, as recorded on the mood chart, and raise side effects or doubts with the prescriber instead of stopping on their own.",
+          "intervention": "Explore the client's views on medication, including doubts and side effects, without pressure; plan reminders (for example a pill organizer and a dose tied to breakfast); never advise changing a dose.",
+          "measure": "Doses taken, from the mood chart; concerns raised with the prescriber.",
+          "technique": "psychoeducation"
+        },
+        {
+          "text": "Client will record mood (for example from -5, very low, to +5, very high), hours of sleep, medication taken and notable events on a daily mood chart on at least 6 of 7 days for 12 weeks, and bring it to every session.",
+          "intervention": "Introduce a daily mood chart; review it at the start of each session to spot changes in mood and sleep early.",
+          "measure": "Completed mood charts.",
+          "technique": null
+        },
+        {
+          "text": "Client will keep their wake time, first contact with another person, meals and bedtime within about an hour of the set times on at least 5 of 7 days, weekends included, for 8 weeks.",
+          "intervention": "Use social rhythm work, as in interpersonal and social rhythm therapy: set times for the daily anchors, plan for disruptions (shift changes, travel, late nights) and review the rhythm record each session.",
+          "measure": "Social rhythm record (for example the Social Rhythm Metric).",
+          "technique": "routine-regulation"
+        },
+        {
+          "text": "Client will choose 2 PLEASE targets that most affect their mood (for example no alcohol or cannabis, a regular bedtime and wake time that leave enough hours for sleep) and keep them on at least 5 of 7 days for 8 weeks.",
+          "intervention": "Teach the PLEASE skills; explain how alcohol, drugs and lost sleep can set off an episode; start with the target that matters most and review it weekly.",
+          "measure": "PLEASE targets kept, from the mood chart.",
+          "technique": "please-skills"
+        },
+        {
+          "text": "Client will identify at least 3 personal early warning signs of mania and 3 of depression from past episodes, and write a relapse plan (the signs, the steps to take, who to call, the prescriber's contact details) by session 10.",
+          "intervention": "Map past episodes on a timeline to find their early signs and triggers; write the plan with the client, including steps for rising mood (protect sleep, cut stimulation, put off big decisions and spending, call the prescriber the same day); rehearse it.",
+          "measure": "Written relapse plan, shared with the prescriber and a support person with consent.",
+          "technique": "relapse-prevention"
+        },
+        {
+          "text": "Client will choose at least 1 family member or support person who, with the client's written consent, will join at least 2 sessions to learn about bipolar disorder, the early warning signs and their part in the relapse plan.",
+          "intervention": "Offer family psychoeducation and practice in communication and problem solving, as in family-focused therapy; agree with the client what the support person does when they notice warning signs.",
+          "measure": "Sessions with the support person attended; their part in the relapse plan written down.",
+          "technique": "psychoeducation"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Daily mood chart",
+          "use": "Mood, sleep, medication and events each day, reviewed every session and shared with the prescriber with consent."
+        },
+        {
+          "name": "PHQ-9",
+          "use": "Depressive symptoms, at intake and every 4 sessions. It was built for depression in general, not bipolar depression, and cannot show mixed or rising mood, so read it with the mood chart and the mania scale. Its item 9 asks about thoughts of death or self-harm: follow up any answer above 0."
+        },
+        {
+          "name": "Altman Self-Rating Mania Scale (ASRM)",
+          "use": "Manic symptoms over the past week, at intake, at each review and whenever mood rises. Self-ratings can under-report when insight is low, so read it with the mood chart and a support person's view."
+        },
+        {
+          "name": "Young Mania Rating Scale (YMRS)",
+          "use": "Clinician-rated severity of mania, where the setting uses it."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/bipolar-disorder",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/bipolar-disorder.pdf"
+    },
+    {
+      "slug": "couples-therapy",
+      "name": "Couples Therapy",
+      "condition": "relationship-conflict",
+      "population": "A couple seen together (both partners in joint sessions), each partner screened individually at intake",
+      "problem": "Partners in a relationship of eight years report arguing several times a week about chores, money and time with family. Arguments escalate to shouting until one partner leaves the house, followed by days of silence. Both say they feel unheard and lonely and want to stay together and argue less. Individual screening of each partner found no violence, coercive control or fear of the other partner.",
+      "goals": [
+        "Reduce how often arguments happen and how far they escalate.",
+        "Talk about hard topics and solve problems together, using speaker and listener skills.",
+        "Increase caring time together and accept the differences that are unlikely to change."
+      ],
+      "objectives": [
+        {
+          "text": "Client (each partner) will complete an individual screening for intimate partner violence, threats, coercive control and fear of the other partner, apart from the other partner, at intake and again if concerns arise.",
+          "intervention": "See each partner alone for part of the intake and ask directly about physical and sexual violence, threats, control and fear. If there is ongoing violence, coercive control or fear of a partner, do not begin or continue joint sessions: offer individual help, safety planning and a referral to domestic violence services.",
+          "measure": "Individual screening documented for each partner; decision on the format documented.",
+          "technique": null
+        },
+        {
+          "text": "Client (each partner) will describe the couple's main conflict cycle (for example one presses to talk, the other withdraws) and their own part in it, without blame, by session 4.",
+          "intervention": "From a recent argument, help each partner write their position, circle the either-or words, write what is true in the other's view and join the two in a both-and sentence; map how each one's actions prompt the other's, without blame.",
+          "measure": "Written formulation shared with both partners.",
+          "technique": "walking-the-middle-path"
+        },
+        {
+          "text": "Client (each partner) will hold at least 1 structured talk of 15 to 20 minutes a week, taking turns as speaker (I statements, one topic) and listener (summarizing before replying), starting with low-conflict topics, for 6 weeks.",
+          "intervention": "Teach speaker and listener skills; coach the couple through practice talks in session, with feedback, before assigning them at home.",
+          "measure": "Talks completed; each partner's 0 to 10 rating of feeling heard.",
+          "technique": "communication-skills-training"
+        },
+        {
+          "text": "Client (each partner) will validate the other's feelings at least once in each structured talk before giving their own view, with each partner rating feeling understood 0 to 10 afterwards.",
+          "intervention": "Teach validation as understanding, not agreement; model it and coach each partner in session when the other shares something hard.",
+          "measure": "Each partner's rating of feeling understood after each talk.",
+          "technique": "validating-others"
+        },
+        {
+          "text": "Client (each partner) will call an agreed time-out when either one's anger reaches 7 out of 10: give the signal, spend at least 20 minutes apart calming down, and return to the topic at a set time, in at least 80% of arguments that escalate.",
+          "intervention": "Agree on the signal, where each partner goes and when they come back; practice calming down during the break rather than rehearsing the argument; review each time-out in session.",
+          "measure": "Log of escalating arguments and time-outs taken.",
+          "technique": "communication-skills-training"
+        },
+        {
+          "text": "Client (each partner) will turn at least 1 complaint a week into a specific, positive request (\"Would you ... on ...?\") instead of criticizing the other partner's character, for 6 weeks.",
+          "intervention": "Teach the difference between a complaint, a criticism and a request; role-play turning recent complaints into requests.",
+          "measure": "Requests made and the response, logged by each partner.",
+          "technique": "assertiveness-training"
+        },
+        {
+          "text": "Client (each partner) will name 3 specific caring actions the other partner would like (for example a phone-free dinner, taking over one chore) and do at least 2 a week for 4 weeks.",
+          "intervention": "Use behavior exchange: each partner lists caring actions the other values and writes down which they will do, as a written good-faith agreement (each partner does their part whatever the other does; it is not a tit-for-tat exchange), and both sign it; review weekly.",
+          "measure": "Caring actions recorded; each partner's weekly 0 to 10 rating of the relationship.",
+          "technique": "behavioral-contract"
+        },
+        {
+          "text": "Client (each partner) will rehearse a talk about 1 hard topic (for example money) in session, using the speaker and listener skills, before holding it at home, and report back at the next session.",
+          "intervention": "Set up the talk as a role-play in session, coach both partners, run it again with changes, then plan when and where to hold it at home.",
+          "measure": "Talk held at home and reviewed in session.",
+          "technique": "behavioral-rehearsal"
+        },
+        {
+          "text": "Client (each partner) will name at least 1 lasting difference between them (for example in tidiness, or in how social each one is) and describe it with understanding rather than blame, by session 10.",
+          "intervention": "Use acceptance work, as in integrative behavioral couple therapy: talk about the difference as something the couple faces together, look for what is valid in each view, and agree which parts to accept and which to change (walking the middle path is a DBT skill used here as practice for this acceptance work; the skill itself has not been tested in couples).",
+          "measure": "Each partner's description of the difference in session; arguments about it in the log.",
+          "technique": "walking-the-middle-path"
+        }
+      ],
+      "measures": [
+        {
+          "name": "Couples Satisfaction Index (CSI)",
+          "use": "Each partner's relationship satisfaction, at intake and every 4 to 6 sessions."
+        },
+        {
+          "name": "Revised Dyadic Adjustment Scale (RDAS)",
+          "use": "Each partner's view of consensus, satisfaction and cohesion in the relationship, at intake and review."
+        },
+        {
+          "name": "Argument and time-out log",
+          "use": "How often arguments escalate and how often time-outs are used, each week."
+        }
+      ],
+      "url": "https://behavioraltherapytechniques.com/treatment-plans/couples-therapy",
+      "pdf_url": "https://behavioraltherapytechniques.com/treatment-plans/couples-therapy.pdf"
+    }
+  ]
+}
