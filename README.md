@@ -86,3 +86,15 @@ Built for outpatient therapists, psychologists, clinical social workers (LCSW), 
 ## License & Clinical Notice
 
 Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Attribution: BehavioralTherapyTechniques.com. Educational clinical reference only; not a substitute for professional medical or clinical judgment.
+
+
+## Permanent Open-Web Mirrors & Citation (DOI)
+
+- **CERN Zenodo (Permanent DataCite DOI, all 10 PDFs + 4 datasets):** https://doi.org/10.5281/zenodo.25140379 (Record: https://zenodo.org/records/25140379)
+- **GitHub Release v2026.1:** https://github.com/founden-bot/behavioral-therapy-techniques-mcp/releases/tag/v2026.1
+- **Internet Archive Standalone Clinical Reference PDFs:**
+  - [Cognitive Behavioral Therapy (CBT) Clinical Techniques & Treatment-Plan Reference (2026-2027)](https://archive.org/details/btt-2026-2027-cbt-clinical-techniques-and-treatment-plan-reference)
+  - [Dialectical Behavior Therapy (DBT) Skills, Distress Tolerance & Treatment-Plan Reference (2026-2027)](https://archive.org/details/btt-2026-2027-dbt-skills-distress-tolerance-and-treatment-plan-reference)
+  - [Acceptance & Commitment Therapy (ACT) Hexaflex, Values & Defusion Clinical Reference (2026-2027)](https://archive.org/details/btt-2026-2027-act-hexaflex-values-and-defusion-clinical-reference)
+  - [Exposure Therapy, ERP for OCD, Panic & Fear Hierarchy Clinical Reference (2026-2027)](https://archive.org/details/btt-2026-2027-exposure-therapy-anxiety-ocd-and-fear-hierarchy-reference)
+  - [Behavioral Activation, Depression & Mood Tracking Clinical Reference (2026-2027)](https://archive.org/details/btt-2026-2027-behavioral-activation-depression-and-mood-tracking-reference)
