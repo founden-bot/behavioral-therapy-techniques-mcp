@@ -1,5 +1,12 @@
 # BehavioralTherapyTechniques.com MCP Server
 
+## Year-End 2026 Clinician Workflow, Supervision & Audit-Proof Documentation Pack (`v2027.2`)
+
+- **Live Pack (GitHub Pages):** [Year-End 2026 Clinician Workflow, Supervision & Audit-Proof Documentation Pack](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/year-end-2026-clinician-workflow-supervision-pack.html)
+- **Machine-Readable Supervision Rubric (CC BY 4.0):** [`data/2026-2027-clinical-supervision-documentation-rubric.json`](data/2026-2027-clinical-supervision-documentation-rubric.json) | [`data/2026-2027-clinical-supervision-documentation-rubric.csv`](data/2026-2027-clinical-supervision-documentation-rubric.csv)
+- **Live Clinical Workflow Hubs:** [Audit-Proof Progress Notes](https://behavioraltherapytechniques.com/audit-proof-progress-notes) | [EHR & Worksheet Workflows](https://behavioraltherapytechniques.com/ehr-worksheet-workflows) | [Group Practice & Supervision Playbook](https://behavioraltherapytechniques.com/group-practice-clinical-workflows) | [AI SOAP/DAP Note Drafter](https://behavioraltherapytechniques.com/tools/clinical-note-drafter) | [December 31 CEU Deadlines](https://behavioraltherapytechniques.com/ceu-deadlines)
+- **Solo Pro ($99/yr) & Clinic Team 5-Seat ($249/yr) 7-Day Free Trial (instant 2026 receipts, W-9 & Net-30 POs):** [BehavioralTherapyTechniques.com/membership](https://behavioraltherapytechniques.com/membership)
+
 Remote Streamable HTTP Model Context Protocol (MCP) server for therapists, counselors, school psychologists, and clinical AI assistants.
 
 - **Remote MCP Endpoint:** `https://behavioraltherapytechniques.com/api/mcp` (Streamable HTTP, JSON-RPC 2.0, unauthenticated read-only)
