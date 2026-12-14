@@ -1,0 +1,241 @@
+{
+  "dataset": "2027-group-therapy-curricula-index",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "BehavioralTherapyTechniques.com",
+  "count": 29,
+  "records": [
+    {
+      "workbook": "dbt",
+      "name": "DBT Skills Group Curriculum",
+      "members": "adults learning DBT skills together, in a clinic, an intensive outpatient program or a community group",
+      "minutes": 90,
+      "sessions_count": 10,
+      "url": "https://behavioraltherapytechniques.com/groups/dbt"
+    },
+    {
+      "workbook": "relapse-prevention",
+      "name": "Relapse Prevention Group Curriculum",
+      "members": "adults in early recovery from alcohol or drugs, whether staying stopped or cutting down, in an outpatient, intensive outpatient or recovery group",
+      "minutes": 90,
+      "sessions_count": 9,
+      "url": "https://behavioraltherapytechniques.com/groups/relapse-prevention"
+    },
+    {
+      "workbook": "anger-management",
+      "name": "Anger Management Group Curriculum for Adults",
+      "members": "adults whose anger is causing trouble at home, at work or on the road, whether they chose to come or were referred by a court, an employer or a counselor, in a clinic, a counseling program or a community setting",
+      "minutes": 90,
+      "sessions_count": 10,
+      "url": "https://behavioraltherapytechniques.com/groups/anger-management"
+    },
+    {
+      "workbook": "anxiety",
+      "name": "Anxiety Group Curriculum for Adults",
+      "members": "adults whose anxiety, worry or fears get in the way of daily life, in a clinic, a counseling center or a community program",
+      "minutes": 90,
+      "sessions_count": 9,
+      "url": "https://behavioraltherapytechniques.com/groups/anxiety"
+    },
+    {
+      "workbook": "cbt",
+      "name": "CBT Group Curriculum",
+      "members": "adults with low mood, anxiety or worry learning CBT skills together, in an outpatient clinic, an intensive outpatient program or a community mental health service",
+      "minutes": 90,
+      "sessions_count": 9,
+      "url": "https://behavioraltherapytechniques.com/groups/cbt"
+    },
+    {
+      "workbook": "behavioral-activation",
+      "name": "Behavioral Activation Group Curriculum for Depression",
+      "members": "adults with low mood or depression learning behavioral activation together, in a clinic, an intensive outpatient program or a community group",
+      "minutes": 90,
+      "sessions_count": 9,
+      "url": "https://behavioraltherapytechniques.com/groups/behavioral-activation"
+    },
+    {
+      "workbook": "insomnia",
+      "name": "CBT for Insomnia (CBT-I) Group Curriculum",
+      "members": "adults with long-standing insomnia working through CBT-I together, in a clinic, a sleep service, primary care or a community program",
+      "minutes": 90,
+      "sessions_count": 6,
+      "url": "https://behavioraltherapytechniques.com/groups/insomnia"
+    },
+    {
+      "workbook": "mindfulness",
+      "name": "Mindfulness Group Curriculum",
+      "members": "adults learning mindfulness together for stress and everyday wellbeing, in a clinic, a counseling center or a community program",
+      "minutes": 90,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/mindfulness"
+    },
+    {
+      "workbook": "emotion-regulation",
+      "name": "Emotion Regulation Group Curriculum",
+      "members": "adults who want more say over intense emotions (anger, anxiety, low mood, or feelings that hit hard and fast), in a clinic, an intensive outpatient program or a community group",
+      "minutes": 90,
+      "sessions_count": 10,
+      "url": "https://behavioraltherapytechniques.com/groups/emotion-regulation"
+    },
+    {
+      "workbook": "distress-tolerance",
+      "name": "Distress Tolerance Group Curriculum",
+      "members": "adults learning DBT's distress tolerance skills (getting through a crisis without making it worse, and accepting what cannot be changed) in an outpatient clinic, an intensive outpatient program or a community program, the way a DBT skills group runs its distress tolerance module",
+      "minutes": 90,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/distress-tolerance"
+    },
+    {
+      "workbook": "act",
+      "name": "ACT Group Curriculum",
+      "members": "adults with anxiety, low mood, stress or long-term health problems learning acceptance and commitment therapy together, in an outpatient clinic or a community program",
+      "minutes": 90,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/act"
+    },
+    {
+      "workbook": "stress-management",
+      "name": "Stress Management Group Curriculum",
+      "members": "adults whose stress gets in the way at work, at home or in their health, in a clinic, a community program, an employee assistance program or a workplace wellbeing group",
+      "minutes": 90,
+      "sessions_count": 10,
+      "url": "https://behavioraltherapytechniques.com/groups/stress-management"
+    },
+    {
+      "workbook": "coping-skills",
+      "name": "Coping Skills Group Curriculum",
+      "members": "adults building a toolbox of coping skills for stress, strong feelings, worry, low days and cravings, in an outpatient, intensive outpatient, partial hospital, residential or recovery program",
+      "minutes": 90,
+      "sessions_count": 11,
+      "url": "https://behavioraltherapytechniques.com/groups/coping-skills"
+    },
+    {
+      "workbook": "grief",
+      "name": "Grief Group Curriculum",
+      "members": "adults grieving a death, meeting in a bereavement support group at a counseling practice, a hospice or a community program",
+      "minutes": 90,
+      "sessions_count": 9,
+      "url": "https://behavioraltherapytechniques.com/groups/grief"
+    },
+    {
+      "workbook": "interpersonal-effectiveness",
+      "name": "Interpersonal Effectiveness Group Curriculum",
+      "members": "adults learning DBT's interpersonal effectiveness skills (asking for what they want, saying no, and keeping both their relationships and their self-respect) in an outpatient clinic, an intensive outpatient program or a community program, the way a DBT skills group runs its interpersonal effectiveness module",
+      "minutes": 90,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/interpersonal-effectiveness"
+    },
+    {
+      "workbook": "assertiveness",
+      "name": "Assertiveness Training Group Curriculum",
+      "members": "adults who find it hard to speak up, ask for what they need or say no, or whose speaking up comes out harsher than they mean, in an outpatient clinic, a counseling service or a community program",
+      "minutes": 90,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/assertiveness"
+    },
+    {
+      "workbook": "self-esteem",
+      "name": "Self-Esteem Group Curriculum",
+      "members": "adults with low self-esteem who are hard on themselves and want a fairer view of who they are, in an outpatient clinic, a community mental health program or a counseling service",
+      "minutes": 90,
+      "sessions_count": 10,
+      "url": "https://behavioraltherapytechniques.com/groups/self-esteem"
+    },
+    {
+      "workbook": "social-anxiety",
+      "name": "Social Anxiety Group Curriculum",
+      "members": "adults whose fear of being judged, embarrassed or watched holds them back at work, in their studies or with other people, in an outpatient clinic, a counseling center or a community mental health service",
+      "minutes": 90,
+      "sessions_count": 9,
+      "url": "https://behavioraltherapytechniques.com/groups/social-anxiety"
+    },
+    {
+      "workbook": "dbt-for-teens",
+      "name": "DBT Skills Group Curriculum for Teens",
+      "members": "teens learning DBT skills together, in a school counseling group or a skills group at a clinic",
+      "minutes": 50,
+      "sessions_count": 10,
+      "url": "https://behavioraltherapytechniques.com/groups/dbt-for-teens"
+    },
+    {
+      "workbook": "cbt-for-teens",
+      "name": "CBT Group Curriculum for Teens",
+      "members": "teens learning CBT skills for worry, low mood or stress together, in a school counseling group or a group at a clinic",
+      "minutes": 50,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/cbt-for-teens"
+    },
+    {
+      "workbook": "anger-management-for-teens",
+      "name": "Anger Management Group Curriculum for Teens",
+      "members": "teens whose anger flares fast or gets them into trouble, in a school counseling group or a clinic",
+      "minutes": 45,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/anger-management-for-teens"
+    },
+    {
+      "workbook": "social-skills-for-teens",
+      "name": "Social Skills Group Curriculum for Teens",
+      "members": "teens who want to make and keep friends, speak up for themselves and handle pressure, in a school counseling group or a group at a clinic",
+      "minutes": 45,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/social-skills-for-teens"
+    },
+    {
+      "workbook": "self-esteem-for-teens",
+      "name": "Self-Esteem Group Curriculum for Teens",
+      "members": "teens who are hard on themselves and want a fairer view of who they are, in a school counseling group or a group at a clinic",
+      "minutes": 45,
+      "sessions_count": 9,
+      "url": "https://behavioraltherapytechniques.com/groups/self-esteem-for-teens"
+    },
+    {
+      "workbook": "social-anxiety-for-teens",
+      "name": "Social Anxiety Group Curriculum for Teens",
+      "members": "teens whose fear of being judged, embarrassed or watched holds them back in class, with friends or online, in a school counseling group or a group at a clinic",
+      "minutes": 45,
+      "sessions_count": 10,
+      "url": "https://behavioraltherapytechniques.com/groups/social-anxiety-for-teens"
+    },
+    {
+      "workbook": "grief-for-teens",
+      "name": "Grief Group Curriculum for Teens",
+      "members": "teens grieving the death of someone close to them, such as a parent, grandparent, sibling or friend, in a school counseling group, a clinic or a hospice program",
+      "minutes": 45,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/grief-for-teens"
+    },
+    {
+      "workbook": "social-skills-for-kids",
+      "name": "Social Skills Group Curriculum for Kids",
+      "members": "children of about 7 to 12 learning to make friends and get along, in a small group at school or in a clinic",
+      "minutes": 30,
+      "sessions_count": 6,
+      "url": "https://behavioraltherapytechniques.com/groups/social-skills-for-kids"
+    },
+    {
+      "workbook": "anxiety-for-kids",
+      "name": "Anxiety Group Curriculum for Kids",
+      "members": "children of about 7 to 12 whose worries and fears get in their way, in a small group at school or in a clinic",
+      "minutes": 40,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/anxiety-for-kids"
+    },
+    {
+      "workbook": "coping-skills-for-kids",
+      "name": "Coping Skills Group Curriculum for Kids",
+      "members": "children of about 7 to 12 learning to handle big feelings and hard days, in a small group at school or in a clinic",
+      "minutes": 40,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/coping-skills-for-kids"
+    },
+    {
+      "workbook": "anger-management-for-kids",
+      "name": "Anger Management Group Curriculum for Kids",
+      "members": "children of about 7 to 12 whose anger flares fast or gets them into trouble, in a small group at school or in a clinic",
+      "minutes": 40,
+      "sessions_count": 8,
+      "url": "https://behavioraltherapytechniques.com/groups/anger-management-for-kids"
+    }
+  ]
+}

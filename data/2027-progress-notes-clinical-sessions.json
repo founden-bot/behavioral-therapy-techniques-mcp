@@ -1,0 +1,99 @@
+{
+  "dataset": "2027-progress-notes-clinical-sessions",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "BehavioralTherapyTechniques.com",
+  "count": 9,
+  "records": [
+    {
+      "slug": "cbt-generalized-anxiety",
+      "title": "CBT for generalized anxiety",
+      "approach": "CBT",
+      "condition": "generalized-anxiety",
+      "goal": "Session addressed treatment plan goal 1: reduce the frequency, intensity and duration of worry so that it no longer interferes with daily life.",
+      "soap_url": "https://behavioraltherapytechniques.com/progress-notes/soap-notes",
+      "dap_url": "https://behavioraltherapytechniques.com/progress-notes/dap-notes",
+      "birp_url": "https://behavioraltherapytechniques.com/progress-notes/birp-notes"
+    },
+    {
+      "slug": "behavioral-activation-depression",
+      "title": "Behavioral activation for depression",
+      "approach": "Behavioral activation",
+      "condition": "depression",
+      "goal": "Session addressed treatment plan goal 2: re-engage with rewarding, valued activities and relationships.",
+      "soap_url": "https://behavioraltherapytechniques.com/progress-notes/soap-notes",
+      "dap_url": "https://behavioraltherapytechniques.com/progress-notes/dap-notes",
+      "birp_url": "https://behavioraltherapytechniques.com/progress-notes/birp-notes"
+    },
+    {
+      "slug": "interoceptive-exposure-panic",
+      "title": "Interoceptive exposure for panic disorder",
+      "approach": "CBT",
+      "condition": "panic-disorder",
+      "goal": "Session addressed treatment plan goal 3: understand bodily sensations of anxiety as uncomfortable but not dangerous.",
+      "soap_url": "https://behavioraltherapytechniques.com/progress-notes/soap-notes",
+      "dap_url": "https://behavioraltherapytechniques.com/progress-notes/dap-notes",
+      "birp_url": "https://behavioraltherapytechniques.com/progress-notes/birp-notes"
+    },
+    {
+      "slug": "behavioral-experiment-social-anxiety",
+      "title": "Behavioral experiment for social anxiety",
+      "approach": "CBT",
+      "condition": "social-anxiety",
+      "goal": "Session addressed treatment plan goal 2: replace negative beliefs about how others see the client with more realistic ones.",
+      "soap_url": "https://behavioraltherapytechniques.com/progress-notes/soap-notes",
+      "dap_url": "https://behavioraltherapytechniques.com/progress-notes/dap-notes",
+      "birp_url": "https://behavioraltherapytechniques.com/progress-notes/birp-notes"
+    },
+    {
+      "slug": "dbt-individual-session",
+      "title": "DBT individual therapy session",
+      "approach": "DBT",
+      "condition": "borderline-personality",
+      "goal": "Session addressed the quality-of-life target on the client's diary card: replace drinking and throwing things after conflict with her partner with emotion regulation skills.",
+      "soap_url": "https://behavioraltherapytechniques.com/progress-notes/soap-notes",
+      "dap_url": "https://behavioraltherapytechniques.com/progress-notes/dap-notes",
+      "birp_url": "https://behavioraltherapytechniques.com/progress-notes/birp-notes"
+    },
+    {
+      "slug": "cbt-i-insomnia",
+      "title": "CBT for insomnia (CBT-I)",
+      "approach": "CBT-I",
+      "condition": "insomnia",
+      "goal": "Session addressed treatment plan goal 1: improve sleep onset, sleep continuity and sleep efficiency.",
+      "soap_url": "https://behavioraltherapytechniques.com/progress-notes/soap-notes",
+      "dap_url": "https://behavioraltherapytechniques.com/progress-notes/dap-notes",
+      "birp_url": "https://behavioraltherapytechniques.com/progress-notes/birp-notes"
+    },
+    {
+      "slug": "erp-ocd",
+      "title": "Exposure and response prevention for OCD",
+      "approach": "ERP",
+      "condition": "ocd",
+      "goal": "Session addressed treatment plan goal 2: face feared situations and thoughts without rituals, avoidance or reassurance.",
+      "soap_url": "https://behavioraltherapytechniques.com/progress-notes/soap-notes",
+      "dap_url": "https://behavioraltherapytechniques.com/progress-notes/dap-notes",
+      "birp_url": "https://behavioraltherapytechniques.com/progress-notes/birp-notes"
+    },
+    {
+      "slug": "school-counseling-teen-anger",
+      "title": "School counseling session for a teen's anger",
+      "approach": "CBT",
+      "condition": "anger",
+      "goal": "Session addressed counseling goal 2: recognize anger early and use skills to calm down before acting.",
+      "soap_url": "https://behavioraltherapytechniques.com/progress-notes/soap-notes",
+      "dap_url": "https://behavioraltherapytechniques.com/progress-notes/dap-notes",
+      "birp_url": "https://behavioraltherapytechniques.com/progress-notes/birp-notes"
+    },
+    {
+      "slug": "act-chronic-pain",
+      "title": "ACT for chronic pain",
+      "approach": "ACT",
+      "condition": "chronic-pain",
+      "goal": "Session addressed treatment goal 1: return to valued activities, such as her evening walks, while living with pain rather than organizing life around it.",
+      "soap_url": "https://behavioraltherapytechniques.com/progress-notes/soap-notes",
+      "dap_url": "https://behavioraltherapytechniques.com/progress-notes/dap-notes",
+      "birp_url": "https://behavioraltherapytechniques.com/progress-notes/birp-notes"
+    }
+  ]
+}

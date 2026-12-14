@@ -1,0 +1,1273 @@
+{
+  "dataset": "2027-clinical-workbooks-catalog",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "BehavioralTherapyTechniques.com",
+  "count": 158,
+  "records": [
+    {
+      "slug": "dbt",
+      "name": "DBT Skills Workbook",
+      "approach": "dbt",
+      "audience": "anyone learning DBT skills, on their own or alongside a skills group or therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/dbt"
+    },
+    {
+      "slug": "cbt",
+      "name": "CBT Workbook",
+      "approach": "cbt",
+      "audience": "anyone working through cognitive behavioral therapy, on their own or between sessions",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/cbt"
+    },
+    {
+      "slug": "cognitive-restructuring",
+      "name": "Cognitive Restructuring Workbook",
+      "approach": "cognitive-restructuring",
+      "audience": "anyone learning to catch and test unhelpful thoughts, on their own or in CBT",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/cognitive-restructuring"
+    },
+    {
+      "slug": "act",
+      "name": "ACT Workbook",
+      "approach": "act",
+      "audience": "anyone learning acceptance and commitment therapy, on their own or alongside a therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/act"
+    },
+    {
+      "slug": "emotion-regulation",
+      "name": "Emotion Regulation Workbook",
+      "approach": "emotion-regulation",
+      "audience": "anyone who wants more say over intense emotions, on their own or alongside a therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/emotion-regulation"
+    },
+    {
+      "slug": "behavioral-activation",
+      "name": "Behavioral Activation Workbook",
+      "approach": "behavioral-activation",
+      "audience": "anyone climbing out of low mood or depression by changing what they do, alone or with a therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/behavioral-activation"
+    },
+    {
+      "slug": "exposure-therapy",
+      "name": "Exposure Therapy Workbook",
+      "approach": "exposure",
+      "audience": "anyone facing a fear step by step, ideally with a therapist guiding the plan",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/exposure-therapy"
+    },
+    {
+      "slug": "mindfulness",
+      "name": "Mindfulness Workbook",
+      "approach": "mindfulness",
+      "audience": "anyone starting or deepening a mindfulness practice",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/mindfulness"
+    },
+    {
+      "slug": "relaxation",
+      "name": "Relaxation Skills Workbook",
+      "approach": "relaxation",
+      "audience": "anyone learning to calm stress and anxiety in the body",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/relaxation"
+    },
+    {
+      "slug": "insomnia",
+      "name": "CBT for Insomnia Workbook",
+      "approach": "sleep",
+      "audience": "adults with insomnia working through CBT-I, on their own or with a sleep clinician",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/insomnia"
+    },
+    {
+      "slug": "habit-change",
+      "name": "Habit Change Workbook",
+      "approach": "habit-behavior-change",
+      "audience": "anyone building a new habit or breaking an unwanted one",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/habit-change"
+    },
+    {
+      "slug": "behavior-modification",
+      "name": "Behavior Modification Workbook",
+      "approach": "operant",
+      "audience": "parents, teachers, coaches and students of applied behavior analysis",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/behavior-modification"
+    },
+    {
+      "slug": "social-skills",
+      "name": "Social Skills Workbook",
+      "approach": "social-skills",
+      "audience": "anyone building social confidence, and the clinicians and coaches who teach these skills",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/social-skills"
+    },
+    {
+      "slug": "positive-psychology",
+      "name": "Positive Psychology Workbook",
+      "approach": "positive-psychology",
+      "audience": "anyone building gratitude, hope and kindness into everyday life, on their own or alongside a therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/positive-psychology"
+    },
+    {
+      "slug": "rebt",
+      "name": "REBT Workbook",
+      "approach": "rebt",
+      "audience": "anyone who wants to change the rigid demands behind anxiety, anger, shame and low mood, on their own or alongside a therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/rebt"
+    },
+    {
+      "slug": "anxiety",
+      "name": "Anxiety Workbook",
+      "approach": "",
+      "audience": "anyone dealing with anxiety and worry, on their own or alongside a therapist",
+      "parts_count": 6,
+      "url": "https://behavioraltherapytechniques.com/workbooks/anxiety"
+    },
+    {
+      "slug": "depression",
+      "name": "Depression Workbook",
+      "approach": "",
+      "audience": "anyone working their way out of low mood or depression, on their own or alongside a therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/depression"
+    },
+    {
+      "slug": "anger-management",
+      "name": "Anger Management Workbook",
+      "approach": "",
+      "audience": "anyone who wants more say over their anger, on their own or in an anger management program",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/anger-management"
+    },
+    {
+      "slug": "ocd",
+      "name": "OCD Workbook",
+      "approach": "",
+      "audience": "adults working on OCD, ideally alongside a therapist who treats it",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/ocd"
+    },
+    {
+      "slug": "self-esteem",
+      "name": "Self-Esteem Workbook",
+      "approach": "",
+      "audience": "anyone who is hard on themselves and wants a fairer view of who they are",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-esteem"
+    },
+    {
+      "slug": "social-anxiety",
+      "name": "Social Anxiety Workbook",
+      "approach": "",
+      "audience": "anyone held back by the fear of being judged, on their own or alongside a therapist",
+      "parts_count": 6,
+      "url": "https://behavioraltherapytechniques.com/workbooks/social-anxiety"
+    },
+    {
+      "slug": "panic-attacks",
+      "name": "Panic Attack Workbook",
+      "approach": "",
+      "audience": "anyone who has panic attacks or lives in fear of the next one, on their own or alongside a therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/panic-attacks"
+    },
+    {
+      "slug": "stress-management",
+      "name": "Stress Management Workbook",
+      "approach": "",
+      "audience": "anyone under strain at work, at home or in life who wants practical ways to cope",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/stress-management"
+    },
+    {
+      "slug": "grief",
+      "name": "Grief Workbook",
+      "approach": "",
+      "audience": "anyone grieving a death or another loss who wants support with the hardest parts",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/grief"
+    },
+    {
+      "slug": "perfectionism",
+      "name": "Perfectionism Workbook",
+      "approach": "",
+      "audience": "anyone whose high standards have started to cost more than they give",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/perfectionism"
+    },
+    {
+      "slug": "procrastination",
+      "name": "Procrastination Workbook",
+      "approach": "",
+      "audience": "anyone who keeps putting off what matters and wants to get started",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/procrastination"
+    },
+    {
+      "slug": "relapse-prevention",
+      "name": "Relapse Prevention Workbook",
+      "approach": "",
+      "audience": "anyone cutting down or staying stopped from alcohol or drugs, and the counselors who support them",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/relapse-prevention"
+    },
+    {
+      "slug": "chronic-pain",
+      "name": "Chronic Pain Workbook",
+      "approach": "",
+      "audience": "adults living with long-term pain, alongside their medical care",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/chronic-pain"
+    },
+    {
+      "slug": "health-anxiety",
+      "name": "Health Anxiety Workbook",
+      "approach": "",
+      "audience": "anyone caught in worry about illness, body checking or reassurance seeking, alongside their medical care",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/health-anxiety"
+    },
+    {
+      "slug": "adhd",
+      "name": "ADHD Workbook",
+      "approach": "",
+      "audience": "adults with ADHD who want practical ways to plan, get started and stay on track, alongside their treatment",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/adhd"
+    },
+    {
+      "slug": "distress-tolerance",
+      "name": "Distress Tolerance Workbook",
+      "approach": "",
+      "audience": "anyone learning DBT's skills for getting through a crisis and accepting what cannot be changed, on their own or alongside a skills group or therapist",
+      "parts_count": 2,
+      "url": "https://behavioraltherapytechniques.com/workbooks/distress-tolerance"
+    },
+    {
+      "slug": "coping-skills",
+      "name": "Coping Skills Workbook",
+      "approach": "",
+      "audience": "anyone building coping skills for hard moments, on their own or alongside a therapist, counselor or group",
+      "parts_count": 13,
+      "url": "https://behavioraltherapytechniques.com/workbooks/coping-skills"
+    },
+    {
+      "slug": "assertiveness",
+      "name": "Assertiveness Workbook",
+      "approach": "",
+      "audience": "anyone who finds it hard to speak up, ask for what they need or say no, or who speaks up too harshly, on their own or with a therapist, counselor or group",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/assertiveness"
+    },
+    {
+      "slug": "interpersonal-effectiveness",
+      "name": "Interpersonal Effectiveness Workbook",
+      "approach": "",
+      "audience": "anyone learning DBT's skills for asking for what they want, saying no, and keeping both their relationships and their self-respect, on their own or alongside a skills group or therapist",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/interpersonal-effectiveness"
+    },
+    {
+      "slug": "boundaries",
+      "name": "Boundaries Workbook",
+      "approach": "",
+      "audience": "anyone who finds it hard to say no, gives more than they want to, or feels walked over at home, at work or with friends, on their own or with a therapist, counselor or group",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/boundaries"
+    },
+    {
+      "slug": "self-care",
+      "name": "Self-Care Workbook",
+      "approach": "",
+      "audience": "anyone who wants to look after themselves better through stress, busy weeks or recovery, on their own or with a therapist, counselor or group",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-care"
+    },
+    {
+      "slug": "problem-solving",
+      "name": "Problem Solving Workbook",
+      "approach": "",
+      "audience": "anyone stuck on a problem or a hard decision, on their own or with a therapist, counselor or group",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/problem-solving"
+    },
+    {
+      "slug": "self-control",
+      "name": "Self-Control Workbook",
+      "approach": "",
+      "audience": "anyone who acts on impulse and regrets it, or wants to stick to what they decided, on their own or with a therapist, counselor or group",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-control"
+    },
+    {
+      "slug": "goal-setting",
+      "name": "Goal Setting Workbook",
+      "approach": "",
+      "audience": "anyone who wants to set goals they actually reach, at work, at home or for their health, on their own or with a therapist, coach, counselor or group",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/goal-setting"
+    },
+    {
+      "slug": "self-compassion",
+      "name": "Self-Compassion Workbook",
+      "approach": "",
+      "audience": "anyone who is hard on themselves, struggles with an inner critic or finds it easier to be kind to others than to themselves, on their own or with a therapist, counselor or group",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-compassion"
+    },
+    {
+      "slug": "conflict-resolution",
+      "name": "Conflict Resolution Workbook",
+      "approach": "",
+      "audience": "anyone working through arguments and disagreements with a partner, family, friends or coworkers, on their own or with a therapist or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/conflict-resolution"
+    },
+    {
+      "slug": "dbt-for-teens",
+      "name": "DBT Skills Workbook for Teens",
+      "approach": "dbt",
+      "audience": "teens learning DBT skills, on their own, in a school or skills group, or with a counselor or therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/dbt-for-teens"
+    },
+    {
+      "slug": "anxiety-for-teens",
+      "name": "Anxiety Workbook for Teens",
+      "approach": "",
+      "audience": "teens whose worry or nerves get in the way of school, friends or sleep, on their own or with a parent, counselor or therapist",
+      "parts_count": 6,
+      "url": "https://behavioraltherapytechniques.com/workbooks/anxiety-for-teens"
+    },
+    {
+      "slug": "depression-for-teens",
+      "name": "Depression Workbook for Teens",
+      "approach": "",
+      "audience": "teens who feel low, flat or stuck, on their own or alongside a parent, counselor, therapist or doctor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/depression-for-teens"
+    },
+    {
+      "slug": "anger-management-for-teens",
+      "name": "Anger Management Workbook for Teens",
+      "approach": "",
+      "audience": "teens whose anger flares fast or lands them in trouble, on their own or with a parent, counselor or therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/anger-management-for-teens"
+    },
+    {
+      "slug": "cbt-for-teens",
+      "name": "CBT Workbook for Teens",
+      "approach": "cbt",
+      "audience": "teens learning CBT skills for worry, low mood or stress, on their own or with a parent, school counselor or therapist",
+      "parts_count": 6,
+      "url": "https://behavioraltherapytechniques.com/workbooks/cbt-for-teens"
+    },
+    {
+      "slug": "social-skills-for-teens",
+      "name": "Social Skills Workbook for Teens",
+      "approach": "social-skills",
+      "audience": "teens who want to make and keep friends, speak up and handle pressure, on their own, in a social skills group or with a counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/social-skills-for-teens"
+    },
+    {
+      "slug": "self-esteem-for-teens",
+      "name": "Self-Esteem Workbook for Teens",
+      "approach": "",
+      "audience": "teens who are hard on themselves and want a fairer view of who they are, on their own or with a parent, counselor or therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-esteem-for-teens"
+    },
+    {
+      "slug": "stress-management-for-teens",
+      "name": "Stress Management Workbook for Teens",
+      "approach": "",
+      "audience": "teens under pressure from school, tests, sports, family or friends who want practical ways to cope",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/stress-management-for-teens"
+    },
+    {
+      "slug": "social-anxiety-for-teens",
+      "name": "Social Anxiety Workbook for Teens",
+      "approach": "",
+      "audience": "teens held back by the fear of being judged in class, online or with friends, on their own or with a parent, counselor or therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/social-anxiety-for-teens"
+    },
+    {
+      "slug": "emotion-regulation-for-teens",
+      "name": "Emotion Regulation Workbook for Teens",
+      "approach": "emotion-regulation",
+      "audience": "teens who want more say over big emotions, on their own or with a parent, school counselor or therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/emotion-regulation-for-teens"
+    },
+    {
+      "slug": "ocd-for-teens",
+      "name": "OCD Workbook for Teens",
+      "approach": "",
+      "audience": "teens working on OCD with a therapist, and the parents and counselors supporting them",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/ocd-for-teens"
+    },
+    {
+      "slug": "adhd-for-teens",
+      "name": "ADHD Workbook for Teens",
+      "approach": "",
+      "audience": "teens with ADHD who want practical ways to plan, get homework started and stay on track, on their own or with a parent, counselor or therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/adhd-for-teens"
+    },
+    {
+      "slug": "distress-tolerance-for-teens",
+      "name": "Distress Tolerance Workbook for Teens",
+      "approach": "",
+      "audience": "teens learning DBT's skills for getting through a crisis, on their own, in a school or skills group, or with a counselor or therapist",
+      "parts_count": 2,
+      "url": "https://behavioraltherapytechniques.com/workbooks/distress-tolerance-for-teens"
+    },
+    {
+      "slug": "coping-skills-for-teens",
+      "name": "Coping Skills Workbook for Teens",
+      "approach": "",
+      "audience": "teens building coping skills for hard moments, on their own, at school, or with a counselor or therapist",
+      "parts_count": 13,
+      "url": "https://behavioraltherapytechniques.com/workbooks/coping-skills-for-teens"
+    },
+    {
+      "slug": "assertiveness-for-teens",
+      "name": "Assertiveness Workbook for Teens",
+      "approach": "",
+      "audience": "teens who find it hard to speak up, ask for what they need or say no to pressure, or who speak up too harshly, on their own, in class or a group, or with a counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/assertiveness-for-teens"
+    },
+    {
+      "slug": "interpersonal-effectiveness-for-teens",
+      "name": "Interpersonal Effectiveness Workbook for Teens",
+      "approach": "",
+      "audience": "teens learning DBT's skills for asking for what they want, saying no to pressure and getting along with friends and family, on their own, in a school or skills group, or with a counselor or therapist",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/interpersonal-effectiveness-for-teens"
+    },
+    {
+      "slug": "act-for-teens",
+      "name": "ACT Workbook for Teens",
+      "approach": "act",
+      "audience": "teens who want to handle hard thoughts and feelings and do more of what matters to them, on their own or with a parent, school counselor or therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/act-for-teens"
+    },
+    {
+      "slug": "mindfulness-for-teens",
+      "name": "Mindfulness Workbook for Teens",
+      "approach": "mindfulness",
+      "audience": "teens who want to start a mindfulness practice for stress, worry or a busy mind, on their own or with a parent, teacher, school counselor or therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/mindfulness-for-teens"
+    },
+    {
+      "slug": "perfectionism-for-teens",
+      "name": "Perfectionism Workbook for Teens",
+      "approach": "",
+      "audience": "teens whose high standards for schoolwork, sports, music or anything else have started to cost more than they give, on their own or with a parent, school counselor or therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/perfectionism-for-teens"
+    },
+    {
+      "slug": "grief-for-teens",
+      "name": "Grief Workbook for Teens",
+      "approach": "",
+      "audience": "teens grieving the death of someone they love, who want support with the hardest parts, on their own or with a family member, school counselor or therapist",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/grief-for-teens"
+    },
+    {
+      "slug": "conflict-resolution-for-teens",
+      "name": "Conflict Resolution Workbook for Teens",
+      "approach": "",
+      "audience": "teens dealing with arguments with friends, family or someone they are dating, on their own, in class or a group, or with a counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/conflict-resolution-for-teens"
+    },
+    {
+      "slug": "boundaries-for-teens",
+      "name": "Boundaries Workbook for Teens",
+      "approach": "",
+      "audience": "teens who find it hard to say no to friends, family or pressure, or who feel taken for granted, on their own, in class or a group, or with a counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/boundaries-for-teens"
+    },
+    {
+      "slug": "self-care-for-teens",
+      "name": "Self-Care Workbook for Teens",
+      "approach": "",
+      "audience": "teens who want to look after themselves through stress, school and busy weeks, on their own, in class or a group, or with a counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-care-for-teens"
+    },
+    {
+      "slug": "problem-solving-for-teens",
+      "name": "Problem Solving Workbook for Teens",
+      "approach": "",
+      "audience": "teens working through problems and decisions with school, friends and family, on their own, in class or a group, or with a counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/problem-solving-for-teens"
+    },
+    {
+      "slug": "self-control-for-teens",
+      "name": "Self-Control Workbook for Teens",
+      "approach": "",
+      "audience": "teens who act on impulse and regret it, or want to stick to their own plans, on their own, in class or a group, or with a counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-control-for-teens"
+    },
+    {
+      "slug": "goal-setting-for-teens",
+      "name": "Goal Setting Workbook for Teens",
+      "approach": "",
+      "audience": "teens setting goals for school, sports, hobbies or themselves, on their own, in class or a group, or with a counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/goal-setting-for-teens"
+    },
+    {
+      "slug": "self-compassion-for-teens",
+      "name": "Self-Compassion Workbook for Teens",
+      "approach": "",
+      "audience": "teens who are hard on themselves about school, looks, friends or mistakes, on their own, in class or a group, or with a counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-compassion-for-teens"
+    },
+    {
+      "slug": "dbt-for-kids",
+      "name": "DBT Skills Workbook for Kids",
+      "approach": "dbt",
+      "audience": "kids about 7 to 12 learning DBT skills for big feelings, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/dbt-for-kids"
+    },
+    {
+      "slug": "cbt-for-kids",
+      "name": "CBT Workbook for Kids",
+      "approach": "cbt",
+      "audience": "kids about 7 to 12 learning CBT skills with a parent, teacher or counselor",
+      "parts_count": 7,
+      "url": "https://behavioraltherapytechniques.com/workbooks/cbt-for-kids"
+    },
+    {
+      "slug": "anxiety-for-kids",
+      "name": "Anxiety Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to handle worries and fears, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/anxiety-for-kids"
+    },
+    {
+      "slug": "anger-management-for-kids",
+      "name": "Anger Management Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to handle anger, with a parent, teacher or counselor, and the grown-ups helping them",
+      "parts_count": 6,
+      "url": "https://behavioraltherapytechniques.com/workbooks/anger-management-for-kids"
+    },
+    {
+      "slug": "self-esteem-for-kids",
+      "name": "Self-Esteem Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to be kinder to themselves, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-esteem-for-kids"
+    },
+    {
+      "slug": "social-skills-for-kids",
+      "name": "Social Skills Workbook for Kids",
+      "approach": "social-skills",
+      "audience": "kids about 7 to 12 learning to make friends and get along, with a parent, teacher or counselor, and the grown-ups coaching them",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/social-skills-for-kids"
+    },
+    {
+      "slug": "adhd-for-kids",
+      "name": "ADHD Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 with ADHD learning to plan, get started and finish things, with a parent, teacher or counselor, and the grown-ups helping them",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/adhd-for-kids"
+    },
+    {
+      "slug": "coping-skills-for-kids",
+      "name": "Coping Skills Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning coping skills for big feelings and hard days, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/coping-skills-for-kids"
+    },
+    {
+      "slug": "emotion-regulation-for-kids",
+      "name": "Emotion Regulation Workbook for Kids",
+      "approach": "emotion-regulation",
+      "audience": "kids about 7 to 12 learning to handle big feelings and calm themselves (self-regulation), with a parent, teacher or counselor",
+      "parts_count": 6,
+      "url": "https://behavioraltherapytechniques.com/workbooks/emotion-regulation-for-kids"
+    },
+    {
+      "slug": "mindfulness-for-kids",
+      "name": "Mindfulness Workbook for Kids",
+      "approach": "mindfulness",
+      "audience": "kids about 7 to 12 learning to notice what is happening right now and settle a busy mind, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/mindfulness-for-kids"
+    },
+    {
+      "slug": "ocd-for-kids",
+      "name": "OCD Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to boss back OCD, with a parent and, best of all, a therapist who treats OCD",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/ocd-for-kids"
+    },
+    {
+      "slug": "social-anxiety-for-kids",
+      "name": "Social Anxiety Workbook for Kids",
+      "approach": "",
+      "audience": "shy or socially anxious kids about 7 to 12, with a parent, teacher or counselor, and the grown-ups coaching them",
+      "parts_count": 6,
+      "url": "https://behavioraltherapytechniques.com/workbooks/social-anxiety-for-kids"
+    },
+    {
+      "slug": "depression-for-kids",
+      "name": "Depression Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 who feel sad, down or grumpy a lot, with a parent, teacher or counselor, and the grown-ups helping them",
+      "parts_count": 7,
+      "url": "https://behavioraltherapytechniques.com/workbooks/depression-for-kids"
+    },
+    {
+      "slug": "self-care-for-kids",
+      "name": "Self-Care Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to look after their body and feelings every day, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-care-for-kids"
+    },
+    {
+      "slug": "problem-solving-for-kids",
+      "name": "Problem Solving Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to solve problems step by step, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/problem-solving-for-kids"
+    },
+    {
+      "slug": "self-control-for-kids",
+      "name": "Self-Control Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to stop and think before they act (impulse control), with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-control-for-kids"
+    },
+    {
+      "slug": "goal-setting-for-kids",
+      "name": "Goal Setting Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to set a goal and take small steps toward it, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/goal-setting-for-kids"
+    },
+    {
+      "slug": "stress-management-for-kids",
+      "name": "Stress Management Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to handle stress from school, family and busy days, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/stress-management-for-kids"
+    },
+    {
+      "slug": "assertiveness-for-kids",
+      "name": "Assertiveness Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to speak up, ask for what they need and say no clearly and kindly, whether they usually go quiet or come on too strong, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/assertiveness-for-kids"
+    },
+    {
+      "slug": "conflict-resolution-for-kids",
+      "name": "Conflict Resolution Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to work out disagreements with friends, brothers and sisters, and classmates, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/conflict-resolution-for-kids"
+    },
+    {
+      "slug": "procrastination-for-teens",
+      "name": "Procrastination Workbook for Teens",
+      "approach": "",
+      "audience": "teens who keep putting off homework, studying, chores or plans and want to get started, on their own, in class or a group, or with a counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/procrastination-for-teens"
+    },
+    {
+      "slug": "panic-attacks-for-teens",
+      "name": "Panic Attack Workbook for Teens",
+      "approach": "",
+      "audience": "teens who have panic attacks or worry about having the next one, on their own or with a parent, school counselor, therapist or doctor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/panic-attacks-for-teens"
+    },
+    {
+      "slug": "distress-tolerance-for-kids",
+      "name": "Distress Tolerance Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to get through hard moments and accept what they cannot change, with a parent, teacher or counselor",
+      "parts_count": 2,
+      "url": "https://behavioraltherapytechniques.com/workbooks/distress-tolerance-for-kids"
+    },
+    {
+      "slug": "behavioral-activation-for-teens",
+      "name": "Behavioral Activation Workbook for Teens",
+      "approach": "behavioral-activation",
+      "audience": "teens who feel low, flat or stuck and want to get going again, on their own or with a parent, school counselor or therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/behavioral-activation-for-teens"
+    },
+    {
+      "slug": "insomnia-for-teens",
+      "name": "CBT for Insomnia Workbook for Teens",
+      "approach": "sleep",
+      "audience": "teens who have trouble falling asleep or staying asleep, on their own or with a parent, school counselor or doctor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/insomnia-for-teens"
+    },
+    {
+      "slug": "relaxation-for-kids",
+      "name": "Relaxation Skills Workbook for Kids",
+      "approach": "relaxation",
+      "audience": "kids about 7 to 12 learning to calm their body and mind when they feel worried, upset or stressed, with a parent, teacher or counselor",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/relaxation-for-kids"
+    },
+    {
+      "slug": "relaxation-for-teens",
+      "name": "Relaxation Skills Workbook for Teens",
+      "approach": "relaxation",
+      "audience": "teens who want practical ways to calm stress and anxiety in the body, on their own or with a parent, school counselor or therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/relaxation-for-teens"
+    },
+    {
+      "slug": "act-for-kids",
+      "name": "ACT Workbook for Kids",
+      "approach": "act",
+      "audience": "kids about 7 to 12 learning to handle hard thoughts and feelings and do more of what matters to them, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/act-for-kids"
+    },
+    {
+      "slug": "cognitive-restructuring-for-teens",
+      "name": "Cognitive Restructuring Workbook for Teens",
+      "approach": "cognitive-restructuring",
+      "audience": "teens who want to catch and test the thoughts that drag them down or wind them up, on their own or with a parent, school counselor or therapist",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/cognitive-restructuring-for-teens"
+    },
+    {
+      "slug": "exposure-therapy-for-teens",
+      "name": "Exposure Therapy Workbook for Teens",
+      "approach": "exposure",
+      "audience": "teens ready to face a fear one step at a time, ideally with a parent, school counselor or therapist helping plan the steps",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/exposure-therapy-for-teens"
+    },
+    {
+      "slug": "habit-change-for-teens",
+      "name": "Habit Change Workbook for Teens",
+      "approach": "habit-behavior-change",
+      "audience": "teens building a new habit or breaking one they want to stop, on their own or with a parent, school counselor or doctor",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/habit-change-for-teens"
+    },
+    {
+      "slug": "health-anxiety-for-teens",
+      "name": "Health Anxiety Workbook for Teens",
+      "approach": "",
+      "audience": "teens caught in worry about being ill, checking their body or looking for reassurance, on their own or with a parent, school counselor, therapist or doctor",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/health-anxiety-for-teens"
+    },
+    {
+      "slug": "chronic-pain-for-teens",
+      "name": "Chronic Pain Workbook for Teens",
+      "approach": "",
+      "audience": "teens living with pain that has lasted for months, alongside their medical care, on their own or with a parent, school counselor, therapist or doctor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/chronic-pain-for-teens"
+    },
+    {
+      "slug": "boundaries-for-kids",
+      "name": "Boundaries Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to say no, ask for what they need and stand up for themselves while staying kind, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/boundaries-for-kids"
+    },
+    {
+      "slug": "self-compassion-for-kids",
+      "name": "Self-Compassion Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 who are hard on themselves about mistakes, school or friends, learning to be a kind friend to themselves, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-compassion-for-kids"
+    },
+    {
+      "slug": "exposure-therapy-for-kids",
+      "name": "Exposure Therapy Workbook for Kids",
+      "approach": "exposure",
+      "audience": "kids about 7 to 12 learning to face a fear one small step at a time, with a parent, teacher or counselor",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/exposure-therapy-for-kids"
+    },
+    {
+      "slug": "habit-change-for-kids",
+      "name": "Habit Change Workbook for Kids",
+      "approach": "habit-behavior-change",
+      "audience": "kids about 7 to 12 learning to build a new habit or break one they want to stop, with a parent, teacher or counselor",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/habit-change-for-kids"
+    },
+    {
+      "slug": "behavioral-activation-for-kids",
+      "name": "Behavioral Activation Workbook for Kids",
+      "approach": "behavioral-activation",
+      "audience": "kids about 7 to 12 who feel sad, bored or stuck and want to get back to doing things that feel good, with a parent, teacher or counselor",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/behavioral-activation-for-kids"
+    },
+    {
+      "slug": "perfectionism-for-kids",
+      "name": "Perfectionism Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 who worry a lot about mistakes or feel things have to be perfect, learning that good enough is okay, with a parent, teacher or counselor",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/perfectionism-for-kids"
+    },
+    {
+      "slug": "positive-psychology-for-kids",
+      "name": "Positive Psychology Workbook for Kids",
+      "approach": "positive-psychology",
+      "audience": "kids about 7 to 12 learning to notice good things, say thank you, be kind and use their strengths, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/positive-psychology-for-kids"
+    },
+    {
+      "slug": "positive-psychology-for-teens",
+      "name": "Positive Psychology Workbook for Teens",
+      "approach": "positive-psychology",
+      "audience": "teens who want to build gratitude, hope and kindness into everyday life, on their own or with a parent, school counselor or therapist",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/positive-psychology-for-teens"
+    },
+    {
+      "slug": "rebt-for-teens",
+      "name": "REBT Workbook for Teens",
+      "approach": "rebt",
+      "audience": "teens who want to change the rigid musts behind worry, anger, shame and low mood, on their own or with a parent, school counselor or therapist",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/rebt-for-teens"
+    },
+    {
+      "slug": "insomnia-for-kids",
+      "name": "CBT for Insomnia Workbook for Kids",
+      "approach": "sleep",
+      "audience": "kids about 7 to 12 who have trouble falling asleep or staying asleep, with a parent, teacher or counselor, and the grown-ups who help at bedtime",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/insomnia-for-kids"
+    },
+    {
+      "slug": "cognitive-restructuring-for-kids",
+      "name": "Cognitive Restructuring Workbook for Kids",
+      "approach": "cognitive-restructuring",
+      "audience": "kids about 7 to 12 learning to catch the thoughts that make them feel worried, sad or grumpy and check whether they are really true, with a parent, teacher or counselor",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/cognitive-restructuring-for-kids"
+    },
+    {
+      "slug": "panic-attacks-for-kids",
+      "name": "Panic Attack Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 who have panic attacks or worry about having another one, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/panic-attacks-for-kids"
+    },
+    {
+      "slug": "health-anxiety-for-kids",
+      "name": "Health Anxiety Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 who worry a lot about being sick, keep checking their body or keep asking if they are okay, with a parent, teacher or counselor",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/health-anxiety-for-kids"
+    },
+    {
+      "slug": "chronic-pain-for-kids",
+      "name": "Chronic Pain Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 living with pain that has lasted for months, alongside their medical care, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/chronic-pain-for-kids"
+    },
+    {
+      "slug": "procrastination-for-kids",
+      "name": "Procrastination Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 who keep putting off homework, chores or practice and want to get started, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/procrastination-for-kids"
+    },
+    {
+      "slug": "interpersonal-effectiveness-for-kids",
+      "name": "Interpersonal Effectiveness Workbook for Kids",
+      "approach": "",
+      "audience": "kids about 7 to 12 learning to ask for what they want, say no and keep their friendships, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/interpersonal-effectiveness-for-kids"
+    },
+    {
+      "slug": "rebt-for-kids",
+      "name": "REBT Workbook for Kids",
+      "approach": "rebt",
+      "audience": "kids about 7 to 12 learning to catch the must and should thoughts that make them upset or angry and swap them for calmer ones, with a parent, teacher or counselor",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/rebt-for-kids"
+    },
+    {
+      "slug": "dbt-in-spanish",
+      "name": "Cuaderno de habilidades DBT",
+      "approach": "dbt",
+      "audience": "cualquier persona que esté aprendiendo las habilidades de la terapia dialéctica conductual (DBT), por su cuenta o junto con un grupo de habilidades o un terapeuta",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/dbt-in-spanish"
+    },
+    {
+      "slug": "cbt-in-spanish",
+      "name": "Cuaderno de terapia cognitivo-conductual (TCC)",
+      "approach": "cbt",
+      "audience": "cualquier persona que esté haciendo terapia cognitivo-conductual (TCC), por su cuenta o entre sesiones",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/cbt-in-spanish"
+    },
+    {
+      "slug": "distress-tolerance-in-spanish",
+      "name": "Cuaderno de tolerancia al malestar",
+      "approach": "",
+      "audience": "cualquier persona que esté aprendiendo las habilidades de la DBT para atravesar una crisis y aceptar lo que no se puede cambiar, por su cuenta o junto con un grupo de habilidades o un terapeuta",
+      "parts_count": 2,
+      "url": "https://behavioraltherapytechniques.com/workbooks/distress-tolerance-in-spanish"
+    },
+    {
+      "slug": "anxiety-in-spanish",
+      "name": "Cuaderno para la ansiedad",
+      "approach": "",
+      "audience": "cualquier persona que esté lidiando con la ansiedad y la preocupación, por su cuenta o junto con un terapeuta",
+      "parts_count": 6,
+      "url": "https://behavioraltherapytechniques.com/workbooks/anxiety-in-spanish"
+    },
+    {
+      "slug": "anger-management-in-spanish",
+      "name": "Cuaderno de manejo de la ira",
+      "approach": "",
+      "audience": "cualquier persona que quiera tener más control sobre su ira, por su cuenta o en un programa de manejo de la ira",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/anger-management-in-spanish"
+    },
+    {
+      "slug": "coping-skills-in-spanish",
+      "name": "Cuaderno de habilidades de afrontamiento",
+      "approach": "",
+      "audience": "cualquier persona que esté desarrollando habilidades de afrontamiento para los momentos difíciles, por su cuenta o junto con un terapeuta, un consejero o un grupo",
+      "parts_count": 13,
+      "url": "https://behavioraltherapytechniques.com/workbooks/coping-skills-in-spanish"
+    },
+    {
+      "slug": "relapse-prevention-in-spanish",
+      "name": "Cuaderno de prevención de recaídas",
+      "approach": "",
+      "audience": "cualquier persona que esté reduciendo el consumo de alcohol o drogas o que se mantenga sin consumir, y los consejeros que la acompañan",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/relapse-prevention-in-spanish"
+    },
+    {
+      "slug": "emotion-regulation-in-spanish",
+      "name": "Cuaderno de regulación emocional",
+      "approach": "emotion-regulation",
+      "audience": "cualquier persona que quiera tener más influencia sobre sus emociones intensas, por su cuenta o junto con un terapeuta",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/emotion-regulation-in-spanish"
+    },
+    {
+      "slug": "panic-attacks-in-spanish",
+      "name": "Cuaderno para los ataques de pánico",
+      "approach": "",
+      "audience": "cualquier persona que tenga ataques de pánico o que viva con miedo al próximo, por su cuenta o junto con un terapeuta",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/panic-attacks-in-spanish"
+    },
+    {
+      "slug": "assertiveness-in-spanish",
+      "name": "Cuaderno de asertividad",
+      "approach": "",
+      "audience": "cualquier persona a la que le cueste expresarse, pedir lo que necesita o decir que no, o que lo haga con demasiada dureza, por su cuenta o con un terapeuta, un consejero o un grupo",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/assertiveness-in-spanish"
+    },
+    {
+      "slug": "interpersonal-effectiveness-in-spanish",
+      "name": "Cuaderno de efectividad interpersonal",
+      "approach": "",
+      "audience": "cualquier persona que esté aprendiendo las habilidades de la DBT para pedir lo que quiere, decir que no y cuidar a la vez sus relaciones y su respeto propio, por su cuenta o junto con un grupo de habilidades o un terapeuta",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/interpersonal-effectiveness-in-spanish"
+    },
+    {
+      "slug": "social-anxiety-in-spanish",
+      "name": "Cuaderno para la ansiedad social",
+      "approach": "",
+      "audience": "cualquier persona a la que el miedo a ser juzgada le impida avanzar, por su cuenta o junto con un terapeuta",
+      "parts_count": 6,
+      "url": "https://behavioraltherapytechniques.com/workbooks/social-anxiety-in-spanish"
+    },
+    {
+      "slug": "conflict-resolution-in-spanish",
+      "name": "Cuaderno de resolución de conflictos",
+      "approach": "",
+      "audience": "cualquier persona que quiera manejar mejor las discusiones y los desacuerdos con su pareja, su familia, sus amigos o sus compañeros de trabajo, por su cuenta o con un terapeuta o un consejero",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/conflict-resolution-in-spanish"
+    },
+    {
+      "slug": "boundaries-in-spanish",
+      "name": "Cuaderno de límites sanos",
+      "approach": "",
+      "audience": "cualquier persona a la que le cueste decir que no, que dé más de lo que quiere o que sienta que los demás pasan por encima de ella en casa, en el trabajo o con amigos, por su cuenta o con un terapeuta, un consejero o un grupo",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/boundaries-in-spanish"
+    },
+    {
+      "slug": "depression-in-spanish",
+      "name": "Cuaderno para la depresión",
+      "approach": "",
+      "audience": "cualquier persona que esté trabajando para salir del ánimo bajo o de la depresión, por su cuenta o junto con un terapeuta",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/depression-in-spanish"
+    },
+    {
+      "slug": "self-esteem-in-spanish",
+      "name": "Cuaderno de autoestima",
+      "approach": "",
+      "audience": "cualquier persona que sea dura consigo misma y quiera una visión más justa de quién es",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-esteem-in-spanish"
+    },
+    {
+      "slug": "ocd-in-spanish",
+      "name": "Cuaderno para el TOC",
+      "approach": "",
+      "audience": "adultos que trabajan en su TOC, idealmente con un terapeuta que trate el TOC",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/ocd-in-spanish"
+    },
+    {
+      "slug": "grief-in-spanish",
+      "name": "Cuaderno para el duelo",
+      "approach": "",
+      "audience": "cualquier persona en duelo por una muerte u otra pérdida que quiera apoyo con las partes más difíciles",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/grief-in-spanish"
+    },
+    {
+      "slug": "health-anxiety-in-spanish",
+      "name": "Cuaderno para la ansiedad por la salud",
+      "approach": "",
+      "audience": "cualquier persona atrapada en la preocupación por las enfermedades, en revisar su cuerpo o en buscar que la tranquilicen, junto con su atención médica",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/health-anxiety-in-spanish"
+    },
+    {
+      "slug": "perfectionism-in-spanish",
+      "name": "Cuaderno para el perfeccionismo",
+      "approach": "",
+      "audience": "cualquier persona cuyas altas exigencias hayan empezado a costarle más de lo que le dan",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/perfectionism-in-spanish"
+    },
+    {
+      "slug": "self-control-in-spanish",
+      "name": "Cuaderno de autocontrol",
+      "approach": "",
+      "audience": "cualquier persona que actúe por impulso y luego se arrepienta, o que quiera cumplir lo que decidió, por su cuenta o con un terapeuta, un consejero o un grupo",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-control-in-spanish"
+    },
+    {
+      "slug": "problem-solving-in-spanish",
+      "name": "Cuaderno de resolución de problemas",
+      "approach": "",
+      "audience": "cualquier persona atascada en un problema o en una decisión difícil, por su cuenta o con un terapeuta, un consejero o un grupo",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/problem-solving-in-spanish"
+    },
+    {
+      "slug": "cognitive-restructuring-in-spanish",
+      "name": "Cuaderno de reestructuración cognitiva",
+      "approach": "cognitive-restructuring",
+      "audience": "cualquier persona que esté aprendiendo a detectar y poner a prueba los pensamientos que no ayudan, por su cuenta o en TCC",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/cognitive-restructuring-in-spanish"
+    },
+    {
+      "slug": "exposure-therapy-in-spanish",
+      "name": "Cuaderno de terapia de exposición",
+      "approach": "exposure",
+      "audience": "cualquier persona que esté enfrentando un miedo paso a paso, idealmente con un terapeuta que guíe el plan",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/exposure-therapy-in-spanish"
+    },
+    {
+      "slug": "self-compassion-in-spanish",
+      "name": "Cuaderno de autocompasión",
+      "approach": "",
+      "audience": "cualquier persona que sea dura consigo misma, que luche con un crítico interno o a la que le resulte más fácil ser amable con los demás que consigo misma, por su cuenta o con un terapeuta, un consejero o un grupo",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-compassion-in-spanish"
+    },
+    {
+      "slug": "behavioral-activation-in-spanish",
+      "name": "Cuaderno de activación conductual",
+      "approach": "behavioral-activation",
+      "audience": "cualquier persona que esté saliendo del ánimo bajo o de la depresión cambiando lo que hace, por su cuenta o junto con un terapeuta",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/behavioral-activation-in-spanish"
+    },
+    {
+      "slug": "stress-management-in-spanish",
+      "name": "Cuaderno de manejo del estrés",
+      "approach": "",
+      "audience": "cualquier persona bajo presión en el trabajo, en casa o en la vida que quiera formas prácticas de afrontarla",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/stress-management-in-spanish"
+    },
+    {
+      "slug": "goal-setting-in-spanish",
+      "name": "Cuaderno para fijar metas",
+      "approach": "",
+      "audience": "cualquier persona que quiera fijarse metas que de verdad alcance, en el trabajo, en casa o para su salud, por su cuenta o con un terapeuta, un coach, un consejero o un grupo",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/goal-setting-in-spanish"
+    },
+    {
+      "slug": "adhd-in-spanish",
+      "name": "Cuaderno para el TDAH",
+      "approach": "",
+      "audience": "adultos con TDAH que quieren formas prácticas de planear, empezar y mantener el rumbo, junto con su tratamiento",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/adhd-in-spanish"
+    },
+    {
+      "slug": "procrastination-in-spanish",
+      "name": "Cuaderno para la procrastinación",
+      "approach": "",
+      "audience": "cualquier persona que siga posponiendo lo que importa y quiera empezar",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/procrastination-in-spanish"
+    },
+    {
+      "slug": "self-care-in-spanish",
+      "name": "Cuaderno de autocuidado",
+      "approach": "",
+      "audience": "cualquier persona que quiera cuidarse mejor en épocas de estrés, en semanas muy ocupadas o en una recuperación, por su cuenta o con un terapeuta, un consejero o un grupo",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/self-care-in-spanish"
+    },
+    {
+      "slug": "habit-change-in-spanish",
+      "name": "Cuaderno para cambiar hábitos",
+      "approach": "habit-behavior-change",
+      "audience": "cualquier persona que esté creando un hábito nuevo o dejando uno no deseado",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/habit-change-in-spanish"
+    },
+    {
+      "slug": "relaxation-in-spanish",
+      "name": "Cuaderno de habilidades de relajación",
+      "approach": "relaxation",
+      "audience": "cualquier persona que esté aprendiendo a calmar el estrés y la ansiedad en el cuerpo",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/relaxation-in-spanish"
+    },
+    {
+      "slug": "social-skills-in-spanish",
+      "name": "Cuaderno de habilidades sociales",
+      "approach": "social-skills",
+      "audience": "cualquier persona que esté ganando confianza en el trato con los demás, y los profesionales clínicos y coaches que enseñan estas habilidades",
+      "parts_count": 3,
+      "url": "https://behavioraltherapytechniques.com/workbooks/social-skills-in-spanish"
+    },
+    {
+      "slug": "mindfulness-in-spanish",
+      "name": "Cuaderno de mindfulness (atención plena)",
+      "approach": "mindfulness",
+      "audience": "cualquier persona que esté empezando o profundizando una práctica de mindfulness",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/mindfulness-in-spanish"
+    },
+    {
+      "slug": "act-in-spanish",
+      "name": "Cuaderno de terapia de aceptación y compromiso (ACT)",
+      "approach": "act",
+      "audience": "cualquier persona que esté aprendiendo la terapia de aceptación y compromiso (ACT), por su cuenta o junto con un terapeuta",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/act-in-spanish"
+    },
+    {
+      "slug": "chronic-pain-in-spanish",
+      "name": "Cuaderno para el dolor crónico",
+      "approach": "",
+      "audience": "adultos que viven con dolor de larga duración, junto con su atención médica",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/chronic-pain-in-spanish"
+    },
+    {
+      "slug": "rebt-in-spanish",
+      "name": "Cuaderno de terapia racional emotiva conductual (TREC)",
+      "approach": "rebt",
+      "audience": "cualquier persona que quiera cambiar las exigencias rígidas detrás de la ansiedad, la ira, la vergüenza y el ánimo bajo, por su cuenta o junto con un terapeuta",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/rebt-in-spanish"
+    },
+    {
+      "slug": "positive-psychology-in-spanish",
+      "name": "Cuaderno de psicología positiva",
+      "approach": "positive-psychology",
+      "audience": "cualquier persona que esté sumando gratitud, esperanza y amabilidad a su día a día, por su cuenta o junto con un terapeuta",
+      "parts_count": 5,
+      "url": "https://behavioraltherapytechniques.com/workbooks/positive-psychology-in-spanish"
+    },
+    {
+      "slug": "insomnia-in-spanish",
+      "name": "Cuaderno de terapia cognitivo-conductual para el insomnio (TCC-I)",
+      "approach": "sleep",
+      "audience": "adultos con insomnio que están haciendo la TCC-I, por su cuenta o con un especialista en sueño",
+      "parts_count": 4,
+      "url": "https://behavioraltherapytechniques.com/workbooks/insomnia-in-spanish"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "dataset": "2027-therapy-forms-paperwork-catalog",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "BehavioralTherapyTechniques.com",
+  "count": 16,
+  "records": [
+    {
+      "slug": "intake-form",
+      "name": "Therapy Intake Form",
+      "completed_by": "client",
+      "summary": "A free, fillable adult therapy intake form clients complete before the first session: history, symptoms, goals and a safety screen.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/intake-form"
+    },
+    {
+      "slug": "child-intake-form",
+      "name": "Child and Adolescent Intake Form",
+      "completed_by": "parent",
+      "summary": "A free, fillable child and adolescent intake form a parent completes: custody, development, school, family, health, behavior and safety.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/child-intake-form"
+    },
+    {
+      "slug": "couples-intake-form",
+      "name": "Couples Therapy Intake Form",
+      "completed_by": "client",
+      "summary": "A free, fillable couples therapy intake form each partner completes on their own: the relationship, what brings you in, goals and a private safety screen.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/couples-intake-form"
+    },
+    {
+      "slug": "biopsychosocial-assessment",
+      "name": "Biopsychosocial Assessment Template",
+      "completed_by": "clinician",
+      "summary": "A free, fillable biopsychosocial assessment template for clinicians: history, risk, mental status, formulation, diagnosis and plan.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/biopsychosocial-assessment"
+    },
+    {
+      "slug": "mental-status-exam",
+      "name": "Mental Status Exam Template",
+      "completed_by": "clinician",
+      "summary": "A free, fillable mental status exam (MSE) template: appearance, behavior, speech, mood and affect, thought, perception, cognition, insight, judgment and risk.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/mental-status-exam"
+    },
+    {
+      "slug": "case-conceptualization",
+      "name": "Case Conceptualization Template",
+      "completed_by": "clinician",
+      "summary": "A free, fillable case conceptualization template for counselors and therapists: a 5 Ps formulation, a CBT conceptualization and the treatment plan it leads to.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/case-conceptualization"
+    },
+    {
+      "slug": "informed-consent",
+      "name": "Informed Consent for Therapy",
+      "completed_by": "client",
+      "summary": "A free informed consent for therapy template: services, confidentiality and its limits, records, fees, emergencies and client rights.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/informed-consent"
+    },
+    {
+      "slug": "telehealth-consent",
+      "name": "Telehealth Informed Consent",
+      "completed_by": "client",
+      "summary": "A free telehealth consent form for therapy: benefits and risks, privacy, location and emergency plan, dropped connections and recording.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/telehealth-consent"
+    },
+    {
+      "slug": "release-of-information",
+      "name": "Authorization to Release Information",
+      "completed_by": "client",
+      "summary": "A free release of information template for therapists, with every element a HIPAA authorization needs to share client records.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/release-of-information"
+    },
+    {
+      "slug": "good-faith-estimate",
+      "name": "Good Faith Estimate for Therapy",
+      "completed_by": "clinician",
+      "summary": "A free Good Faith Estimate template for therapists: the itemized charges, codes and notices the No Surprises Act asks for, for self-pay clients.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/good-faith-estimate"
+    },
+    {
+      "slug": "superbill",
+      "name": "Superbill for Therapy",
+      "completed_by": "clinician",
+      "summary": "A free superbill template for therapists: the provider, client, diagnosis and session codes a client needs to claim out-of-network reimbursement.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/superbill"
+    },
+    {
+      "slug": "cancellation-policy",
+      "name": "Therapy Cancellation Policy",
+      "completed_by": "client",
+      "summary": "A free therapy cancellation policy template: the notice clients give, the late cancellation and missed session fee, exceptions, and a signature.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/cancellation-policy"
+    },
+    {
+      "slug": "group-therapy-consent",
+      "name": "Group Therapy Consent Form",
+      "completed_by": "client",
+      "summary": "A free group therapy consent form template: what the group is, confidentiality and its limits, attendance, contact outside the group, fees and a signature.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/group-therapy-consent"
+    },
+    {
+      "slug": "minor-consent-form",
+      "name": "Parental Consent for Treatment of a Minor",
+      "completed_by": "parent",
+      "summary": "A free parental consent form for a minor's therapy: who can consent, what parents are told and what stays private, emergencies, and signatures.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/minor-consent-form"
+    },
+    {
+      "slug": "termination-letter",
+      "name": "Therapy Termination Letter",
+      "completed_by": "clinician",
+      "summary": "A free therapy termination letter template for ending treatment well: the reason, the last session, referrals, crisis resources and how to return.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/termination-letter"
+    },
+    {
+      "slug": "treatment-summary-letter",
+      "name": "Treatment Summary Letter",
+      "completed_by": "clinician",
+      "summary": "A free treatment summary letter template for therapists: dates and sessions, diagnosis, treatment, progress and recommendations, sent with a signed release.",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms/treatment-summary-letter"
+    }
+  ]
+}

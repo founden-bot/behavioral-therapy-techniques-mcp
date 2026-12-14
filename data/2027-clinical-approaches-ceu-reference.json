@@ -1,0 +1,121 @@
+{
+  "dataset": "2027-clinical-approaches-ceu-reference",
+  "published": "2026-12-14",
+  "license": "CC BY 4.0",
+  "publisher": "BehavioralTherapyTechniques.com",
+  "count": 16,
+  "records": [
+    {
+      "slug": "cbt",
+      "name": "Cognitive Behavioral Therapy",
+      "description": "Cognitive Behavioral Therapy is a structured, present-focused approach built on a simple model: thoughts, feelings, and behaviors are linked, so changing unhelpful thinking and behavior changes how a person feels. It is the most extensively studied form of psychotherapy and the reference standard against which other treatments are compared.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/cbt",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "cognitive-restructuring",
+      "name": "Cognitive Restructuring",
+      "description": "Cognitive restructuring is the family of techniques for catching automatic negative thoughts, examining the evidence for and against them, and building more accurate and balanced alternatives. It is the cognitive engine of CBT and a component of most modern talking therapies.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/cognitive-restructuring",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "exposure",
+      "name": "Exposure Therapy",
+      "description": "Exposure-based techniques treat anxiety and avoidance by helping a person face what they fear in a planned, repeated, and controlled way. Avoidance keeps fear alive; structured approach teaches the nervous system that the feared outcome does not happen, or is survivable, and the fear subsides.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/exposure",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "behavioral-activation",
+      "name": "Behavioral Activation",
+      "description": "Behavioral activation treats depression by systematically increasing contact with rewarding, meaningful, and mastery-building activities, interrupting the withdrawal-and-avoidance spiral that keeps low mood in place. It is a stand-alone, evidence-based treatment as well as a CBT component.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/behavioral-activation",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "dbt",
+      "name": "Dialectical Behavior Therapy",
+      "description": "Dialectical Behavior Therapy combines change-focused behavioral techniques with acceptance and mindfulness. Developed for people with intense, hard-to-regulate emotions and self-harm, it teaches four skill sets: mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/dbt",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "act",
+      "name": "Acceptance and Commitment Therapy",
+      "description": "Acceptance and Commitment Therapy helps people stop struggling with unwanted thoughts and feelings and instead act on their values. Rather than trying to eliminate distress, ACT builds psychological flexibility: the ability to stay present and act meaningfully even when it is hard.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/act",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "mindfulness",
+      "name": "Mindfulness-Based Techniques",
+      "description": "Mindfulness-based techniques cultivate deliberate, non-judgmental attention to the present moment. Standardized programs such as MBSR and MBCT have strong evidence for stress, relapse prevention in depression, and anxiety, and individual practices are used across nearly every modern therapy.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/mindfulness",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "relaxation",
+      "name": "Relaxation and Arousal Regulation",
+      "description": "Relaxation techniques directly reduce physiological arousal (racing heart, muscle tension, rapid breathing) that accompanies anxiety and stress. They are among the most accessible evidence-based tools and a common first skill taught in anxiety treatment.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/relaxation",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "operant",
+      "name": "Operant and Reinforcement Techniques",
+      "description": "Rooted in operant conditioning, these techniques change behavior by systematically arranging its consequences: reinforcing desired behavior, withdrawing reinforcement from unwanted behavior, and shaping new skills step by step. They are foundational to applied behavior analysis and to treatments for substance use.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/operant",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "emotion-regulation",
+      "name": "Emotion Regulation",
+      "description": "Emotion-regulation techniques help people identify emotions accurately, reduce vulnerability to overwhelming feelings, and change emotional responses that do not fit the facts. Drawn largely from DBT and process models of emotion, they are central to treating mood and personality-related difficulties.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/emotion-regulation",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "habit-behavior-change",
+      "name": "Habit and Behavior Change",
+      "description": "These techniques target the mechanics of habit: the cues that trigger behavior and the routines that follow. From habit reversal training for tics and body-focused repetitive behaviors to implementation intentions and stimulus control, they change behavior at the level of everyday context.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/habit-behavior-change",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "trauma-focused",
+      "name": "Trauma-Focused Techniques",
+      "description": "Trauma-focused techniques help people process traumatic experiences so the memories become less intrusive and less controlling. The leading approaches (prolonged exposure, cognitive processing therapy, trauma-focused CBT, and EMDR) have strong evidence for PTSD and are recommended by major clinical guidelines.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/trauma-focused",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "sleep",
+      "name": "Sleep and CBT-I",
+      "description": "Cognitive Behavioral Therapy for Insomnia (CBT-I) is the recommended first-line treatment for chronic insomnia, ahead of medication. Its techniques retrain the body's sleep drive and the mind's relationship to sleep, with effects that outlast sleeping pills.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/sleep",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "social-skills",
+      "name": "Social and Interpersonal Skills",
+      "description": "Social and interpersonal techniques teach the observable skills of effective communication: assertiveness, reading and sending social cues, problem-solving, and rehearsing difficult interactions. They are core components of treatment for social anxiety, depression, and serious mental illness.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/social-skills",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "positive-psychology",
+      "name": "Positive Psychology Interventions",
+      "description": "Positive psychology interventions are short, structured exercises that deliberately cultivate positive feelings, thoughts and actions, such as keeping a gratitude journal, writing about a best possible future or using a personal strength in a new way. Therapists often give them as homework beside CBT or ACT, and many people use them on their own.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/positive-psychology",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    },
+    {
+      "slug": "rebt",
+      "name": "Rational Emotive Behavior Therapy",
+      "description": "Rational emotive behavior therapy (REBT) is the cognitive behavioral therapy Albert Ellis began in 1955. It holds that people are upset less by events than by rigid beliefs about them (musts, 'it's awful', 'I can't stand it' and verdicts on whole people), and it teaches people to dispute those beliefs and replace them with flexible, realistic ones.",
+      "approach_url": "https://behavioraltherapytechniques.com/approaches/rebt",
+      "ceu_deadlines_url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    }
+  ]
+}

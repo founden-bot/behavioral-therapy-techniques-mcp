@@ -98,3 +98,50 @@ Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Attr
   - [Acceptance & Commitment Therapy (ACT) Hexaflex, Values & Defusion Clinical Reference (2026-2027)](https://archive.org/details/btt-2026-2027-act-hexaflex-values-and-defusion-clinical-reference)
   - [Exposure Therapy, ERP for OCD, Panic & Fear Hierarchy Clinical Reference (2026-2027)](https://archive.org/details/btt-2026-2027-exposure-therapy-anxiety-ocd-and-fear-hierarchy-reference)
   - [Behavioral Activation, Depression & Mood Tracking Clinical Reference (2026-2027)](https://archive.org/details/btt-2026-2027-behavioral-activation-depression-and-mood-tracking-reference)
+
+## 2027 Open-Access Clinical Datasets, DOIs & Archive Mirrors (Dec 2026 Expansion)
+
+### New Machine-Readable Clinical Datasets (v2027.1, CC BY 4.0)
+- `data/2027-clinical-workbooks-catalog.csv` & `.json`: 158 clinical workbooks across adult, teen, kids, and Spanish editions
+- `data/2027-therapy-forms-paperwork-catalog.csv` & `.json`: 16 fillable private-practice clinical therapy forms and paperwork templates
+- `data/2027-progress-notes-clinical-sessions.csv` & `.json`: SOAP, DAP, BIRP, and GIRP clinical progress-note session templates
+- `data/2027-group-therapy-curricula-index.csv` & `.json`: 29 structured multi-session group therapy curricula for outpatient and IOP/PHP programs
+- `data/2027-clinical-approaches-ceu-reference.csv` & `.json`: 16 evidence-based therapy approaches linked to 2027 US CEU renewal hubs
+
+### Standalone Clinical Reference Guides (GitHub Pages)
+- [Boundaries & Assertiveness Clinical Workbooks & DBT Scripts (2026-2027)](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/boundaries-assertiveness.html) ([Canonical Hub](https://behavioraltherapytechniques.com/workbooks/boundaries))
+- [CBT-I Insomnia, Stimulus Control & Sleep Hygiene Reference (2026-2027)](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/insomnia-cbti.html) ([Canonical Hub](https://behavioraltherapytechniques.com/workbooks/insomnia))
+- [Adolescent & Child CBT, DBT & Emotion Regulation Workbooks (2026-2027)](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/teen-kids-workbooks.html) ([Canonical Hub](https://behavioraltherapytechniques.com/worksheets/for-teens))
+- [Bilingual Spanish CBT & DBT Clinical Workbooks & Worksheets (2026-2027)](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/spanish-bilingual-therapy.html) ([Canonical Hub](https://behavioraltherapytechniques.com/worksheets/in-spanish))
+- [SOAP/DAP/BIRP Progress Notes & Private Practice Therapy Forms (2026-2027)](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/progress-notes-therapy-forms.html) ([Canonical Hub](https://behavioraltherapytechniques.com/progress-notes))
+- [Cognitive Distortions, Socratic Questioning & CBT Thought Records (2026-2027)](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/cognitive-distortions-socratic-questioning.html) ([Canonical Hub](https://behavioraltherapytechniques.com/cognitive-distortions))
+- [29 Structured Group Therapy Curricula: CBT, DBT & ACT (2026-2027)](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/group-therapy-curricula.html) ([Canonical Hub](https://behavioraltherapytechniques.com/groups))
+- [2027 US Behavioral Health CEU Deadlines & Modality Directory](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/2027-ceu-deadlines-documentation.html) ([Canonical Hub](https://behavioraltherapytechniques.com/ceu-deadlines))
+
+### Permanent CERN Zenodo DOIs (15 Net-New Datasets)
+1. **btt-2027-boundaries-assertiveness-workbook-packet** - DOI: https://doi.org/10.5281/zenodo.25194597 ([Zenodo Record](https://zenodo.org/records/25194597))
+2. **btt-2027-insomnia-cbti-sleep-hygiene-packet** - DOI: https://doi.org/10.5281/zenodo.25194664 ([Zenodo Record](https://zenodo.org/records/25194664))
+3. **btt-2027-cognitive-distortions-socratic-questioning-packet** - DOI: https://doi.org/10.5281/zenodo.25194712 ([Zenodo Record](https://zenodo.org/records/25194712))
+4. **btt-2027-teen-dbt-cbt-boundaries-clinical-packet** - DOI: https://doi.org/10.5281/zenodo.25194754 ([Zenodo Record](https://zenodo.org/records/25194754))
+5. **btt-2027-soap-dap-birp-progress-notes-reference** - DOI: https://doi.org/10.5281/zenodo.25194878 ([Zenodo Record](https://zenodo.org/records/25194878))
+6. **btt-2027-treatment-plans-smart-goals-dataset** - DOI: https://doi.org/10.5281/zenodo.25194914 ([Zenodo Record](https://zenodo.org/records/25194914))
+7. **btt-2027-private-practice-therapy-forms-paperwork** - DOI: https://doi.org/10.5281/zenodo.25194991 ([Zenodo Record](https://zenodo.org/records/25194991))
+8. **btt-2027-anger-management-self-esteem-workbook-packet** - DOI: https://doi.org/10.5281/zenodo.25195049 ([Zenodo Record](https://zenodo.org/records/25195049))
+9. **btt-2027-adhd-executive-functioning-clinical-packet** - DOI: https://doi.org/10.5281/zenodo.25195095 ([Zenodo Record](https://zenodo.org/records/25195095))
+10. **btt-2027-group-therapy-curricula-facilitation-packet** - DOI: https://doi.org/10.5281/zenodo.25195160 ([Zenodo Record](https://zenodo.org/records/25195160))
+11. **btt-2027-spanish-cbt-dbt-clinical-worksheets-packet** - DOI: https://doi.org/10.5281/zenodo.25195185 ([Zenodo Record](https://zenodo.org/records/25195185))
+12. **btt-2027-kids-cbt-dbt-self-control-emotion-packet** - DOI: https://doi.org/10.5281/zenodo.25195280 ([Zenodo Record](https://zenodo.org/records/25195280))
+13. **btt-2027-mindfulness-grounding-coping-skills-packet** - DOI: https://doi.org/10.5281/zenodo.25195284 ([Zenodo Record](https://zenodo.org/records/25195284))
+14. **btt-2027-screening-tools-phq9-gad7-measurement-reference** - DOI: https://doi.org/10.5281/zenodo.25195290 ([Zenodo Record](https://zenodo.org/records/25195290))
+15. **btt-2027-us-state-ceu-renewal-clinical-documentation-dataset** - DOI: https://doi.org/10.5281/zenodo.25195298 ([Zenodo Record](https://zenodo.org/records/25195298))
+
+### Permanent Internet Archive Clinical Packets (9 Net-New Items)
+1. **btt-2027-boundaries-assertiveness-workbook-packet** - [Internet Archive Item](https://archive.org/details/btt-2027-boundaries-assertiveness-workbook-packet)
+2. **btt-2027-insomnia-cbti-sleep-hygiene-packet** - [Internet Archive Item](https://archive.org/details/btt-2027-insomnia-cbti-sleep-hygiene-packet)
+3. **btt-2027-cognitive-distortions-socratic-questioning-packet** - [Internet Archive Item](https://archive.org/details/btt-2027-cognitive-distortions-socratic-questioning-packet)
+4. **btt-2027-teen-dbt-cbt-boundaries-clinical-packet** - [Internet Archive Item](https://archive.org/details/btt-2027-teen-dbt-cbt-boundaries-clinical-packet)
+5. **btt-2027-kids-cbt-dbt-self-control-emotion-packet** - [Internet Archive Item](https://archive.org/details/btt-2027-kids-cbt-dbt-self-control-emotion-packet)
+6. **btt-2027-soap-dap-birp-progress-notes-reference** - [Internet Archive Item](https://archive.org/details/btt-2027-soap-dap-birp-progress-notes-reference)
+7. **btt-2027-treatment-plans-smart-goals-dataset** - [Internet Archive Item](https://archive.org/details/btt-2027-treatment-plans-smart-goals-dataset)
+8. **btt-2027-private-practice-therapy-forms-paperwork** - [Internet Archive Item](https://archive.org/details/btt-2027-private-practice-therapy-forms-paperwork)
+9. **btt-2027-anger-management-self-esteem-workbook-packet** - [Internet Archive Item](https://archive.org/details/btt-2027-anger-management-self-esteem-workbook-packet)
