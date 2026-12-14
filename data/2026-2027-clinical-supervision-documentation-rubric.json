@@ -1,0 +1,95 @@
+{
+  "title": "2026-2027 Clinical Supervision, Audit-Proof Documentation & EHR Homework Rubric",
+  "publisher": "BehavioralTherapyTechniques.com (O-mega Enterprise, Inc.)",
+  "license": "CC BY 4.0",
+  "updated": "2026-12-14",
+  "source_urls": {
+    "clinician_membership": "https://behavioraltherapytechniques.com/membership",
+    "ai_note_drafter": "https://behavioraltherapytechniques.com/tools/clinical-note-drafter",
+    "ehr_workflows": "https://behavioraltherapytechniques.com/ehr-worksheet-workflows",
+    "audit_proof_notes": "https://behavioraltherapytechniques.com/audit-proof-progress-notes",
+    "group_practice_workflows": "https://behavioraltherapytechniques.com/group-practice-clinical-workflows",
+    "ceu_deadlines": "https://behavioraltherapytechniques.com/ceu-deadlines",
+    "private_practice_paperwork": "https://behavioraltherapytechniques.com/private-practice-paperwork"
+  },
+  "golden_thread_criteria": [
+    {
+      "stage": 1,
+      "name": "Intake & Functional Impairment",
+      "requirement": "Document presenting symptoms, onset, severity scores (PHQ-9, GAD-7), and daily functional impact across work, school, or relationships."
+    },
+    {
+      "stage": 2,
+      "name": "SMART Treatment Plan Objectives",
+      "requirement": "Translate diagnosis into specific, measurable, achievable, relevant, time-bound 90-day objectives tied to evidence-based modalities (CBT, DBT, ACT, ERP, BA)."
+    },
+    {
+      "stage": 3,
+      "name": "Session Intervention & Modality Naming",
+      "requirement": "Replace vague phrasing with named clinical interventions (e.g., Cognitive Restructuring via Thought Record, DBT TIPP paced breathing, Behavioral Activation scheduling, Interoceptive Exposure)."
+    },
+    {
+      "stage": 4,
+      "name": "Measurable Client Response & Safety",
+      "requirement": "Record in-session SUDS/rating shift, observable engagement, mental status (oriented x4), and explicit SI/HI risk screening on every note."
+    },
+    {
+      "stage": 5,
+      "name": "Between-Session Homework Handoff",
+      "requirement": "Assign a concrete fillable worksheet matching the session skill and document homework review at the opening of the following session."
+    },
+    {
+      "stage": 6,
+      "name": "CPT Time & Medical Necessity Alignment",
+      "requirement": "Document exact start/stop minutes and clinical rationale whenever billing extended 53+ minute psychotherapy (CPT 90837 vs. 90834)."
+    }
+  ],
+  "supervision_onboarding_checklist": [
+    {
+      "item": "Standardize clinic-branded intake, consent, telehealth consent, GFE, and superbill forms",
+      "url": "https://behavioraltherapytechniques.com/private-practice-paperwork"
+    },
+    {
+      "item": "Configure shared clinic header across all associate/intern seats (5-seat Clinic Team or 20-seat Practice Network)",
+      "url": "https://behavioraltherapytechniques.com/group-practice-clinical-workflows"
+    },
+    {
+      "item": "Use mobile client-shareable fillable links (de-identified initials/codes only) alongside BAA-covered EHR",
+      "url": "https://behavioraltherapytechniques.com/ehr-worksheet-workflows"
+    },
+    {
+      "item": "Audit 3 sample SOAP/DAP/BIRP notes per trainee monthly against the 6 payer clawback triggers",
+      "url": "https://behavioraltherapytechniques.com/audit-proof-progress-notes"
+    },
+    {
+      "item": "Track December 31 license-renewal ethics and live-webinar CEU deadlines across staff credentials",
+      "url": "https://behavioraltherapytechniques.com/ceu-deadlines"
+    }
+  ],
+  "membership_tiers_usd": [
+    {
+      "tier": "Solo Pro",
+      "seats": 1,
+      "yearly_usd": 99,
+      "monthly_usd": 12,
+      "trial_days": 7,
+      "url": "https://behavioraltherapytechniques.com/membership?tier=solo"
+    },
+    {
+      "tier": "Clinic Team",
+      "seats": 5,
+      "yearly_usd": 249,
+      "monthly_usd": 29,
+      "trial_days": 7,
+      "url": "https://behavioraltherapytechniques.com/membership?tier=team_5"
+    },
+    {
+      "tier": "Practice Network",
+      "seats": 20,
+      "yearly_usd": 499,
+      "monthly_usd": 59,
+      "trial_days": 7,
+      "url": "https://behavioraltherapytechniques.com/membership?tier=network_20"
+    }
+  ]
+}
