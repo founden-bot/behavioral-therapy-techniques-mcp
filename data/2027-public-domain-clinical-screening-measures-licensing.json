@@ -1,0 +1,88 @@
+{
+  "license": "CC BY 4.0",
+  "updated": "2026-12-19",
+  "source": "https://behavioraltherapytechniques.com/january-practice-readiness",
+  "rows": [
+    {
+      "measure": "PHQ-9",
+      "domain": "Depression",
+      "items": 9,
+      "publisher": "Pfizer Table 1 (Kroenke et al., J Gen Intern Med 2001)",
+      "commercial_clinic_reproduction": "Permission-free public domain",
+      "free_pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-9",
+      "spanish_url": "https://behavioraltherapytechniques.com/screening-tools/phq-9-in-spanish"
+    },
+    {
+      "measure": "GAD-7",
+      "domain": "Generalized Anxiety",
+      "items": 7,
+      "publisher": "Pfizer Table 1 (Spitzer et al., Arch Intern Med 2006)",
+      "commercial_clinic_reproduction": "Permission-free public domain",
+      "free_pdf_url": "https://behavioraltherapytechniques.com/screening-tools/gad-7",
+      "spanish_url": "https://behavioraltherapytechniques.com/screening-tools/gad-7-in-spanish"
+    },
+    {
+      "measure": "PHQ-4",
+      "domain": "Ultra-brief Anxiety & Depression",
+      "items": 4,
+      "publisher": "Pfizer Table 1 (Kroenke et al., Psychosomatics 2009)",
+      "commercial_clinic_reproduction": "Permission-free public domain",
+      "free_pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-4",
+      "spanish_url": "https://behavioraltherapytechniques.com/screening-tools/phq-4-in-spanish"
+    },
+    {
+      "measure": "PHQ-8",
+      "domain": "Depression (without Item 9)",
+      "items": 8,
+      "publisher": "Pfizer Table 1 (Kroenke et al., J Affect Disord 2009)",
+      "commercial_clinic_reproduction": "Permission-free public domain",
+      "free_pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-8",
+      "spanish_url": "https://behavioraltherapytechniques.com/screening-tools/phq-8-in-spanish"
+    },
+    {
+      "measure": "PHQ-2",
+      "domain": "Ultra-brief Depression Screen",
+      "items": 2,
+      "publisher": "Pfizer Table 1 (Kroenke et al., Med Care 2003)",
+      "commercial_clinic_reproduction": "Permission-free public domain",
+      "free_pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-2",
+      "spanish_url": "https://behavioraltherapytechniques.com/screening-tools/phq-2-in-spanish"
+    },
+    {
+      "measure": "GAD-2",
+      "domain": "Ultra-brief Anxiety Screen",
+      "items": 2,
+      "publisher": "Pfizer Table 1 (Kroenke et al., Ann Intern Med 2007)",
+      "commercial_clinic_reproduction": "Permission-free public domain",
+      "free_pdf_url": "https://behavioraltherapytechniques.com/screening-tools/gad-2",
+      "spanish_url": "https://behavioraltherapytechniques.com/screening-tools/gad-2-in-spanish"
+    },
+    {
+      "measure": "PHQ-15",
+      "domain": "Somatic Symptom Severity",
+      "items": 15,
+      "publisher": "Pfizer Table 1 (Kroenke et al., Psychosom Med 2002)",
+      "commercial_clinic_reproduction": "Permission-free public domain",
+      "free_pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-15",
+      "spanish_url": ""
+    },
+    {
+      "measure": "BDI-II / BAI",
+      "domain": "Depression / Anxiety",
+      "items": 21,
+      "publisher": "Pearson Clinical Assessments",
+      "commercial_clinic_reproduction": "Proprietary; per-administration license fee required",
+      "free_pdf_url": "https://behavioraltherapytechniques.com/january-practice-readiness",
+      "spanish_url": ""
+    },
+    {
+      "measure": "DASS-21 / AUDIT / WHO-5",
+      "domain": "Distress / Alcohol / Wellbeing",
+      "items": 21,
+      "publisher": "UNSW / WHO / Region Hovedstaden",
+      "commercial_clinic_reproduction": "Verify attribution or non-commercial restrictions before bundling",
+      "free_pdf_url": "https://behavioraltherapytechniques.com/january-practice-readiness",
+      "spanish_url": ""
+    }
+  ]
+}

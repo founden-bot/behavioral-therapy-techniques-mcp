@@ -10,21 +10,23 @@
 Remote Streamable HTTP Model Context Protocol (MCP) server for therapists, counselors, school psychologists, and clinical AI assistants.
 
 - **Remote MCP Endpoint:** `https://behavioraltherapytechniques.com/api/mcp` (Streamable HTTP, JSON-RPC 2.0, unauthenticated read-only)
-- **Official MCP Registry ID:** `com.behavioraltherapytechniques/worksheets` (`v1.2.0`)
+- **Official MCP Registry ID:** `com.behavioraltherapytechniques/worksheets` (`v1.3.0`)
 - **Discovery:** `https://behavioraltherapytechniques.com/.well-known/mcp.json` | `https://behavioraltherapytechniques.com/.well-known/agent-card.json`
 - **AI Reference Indexes:** `https://behavioraltherapytechniques.com/llms.txt` | `https://behavioraltherapytechniques.com/llms-full.txt`
 
-## Tools (5)
+## Tools (6)
 
 1. **`find_therapy_worksheet(modality, issue, format?, limit?)`**
    Match evidence-based free printable CBT, DBT, ACT, ERP, and MI therapy worksheets (direct PDFs and online guides) to a client presenting issue, plus matching clinical bundles, clinical packet hubs, branded fillable packs, and vetted clinician workflow tools.
-2. **`list_clinical_bundles(population?)`**
+2. **`find_clinician_paperwork_and_billing(need, topic?)`**
+   Look up 2027 psychotherapy CPT codes & telehealth modifiers (`/cpt-codes`), all 7 Pfizer Table 1 public-domain screening tools (PHQ-9, GAD-7, PHQ-4, PHQ-8, PHQ-2, GAD-2, PHQ-15 EN/ES), interactive 90-day SMART treatment plans (`/tools/treatment-plan-builder`), audit-proof SOAP/DAP/BIRP progress notes, private practice forms, EHR/group workflows, and Solo Pro ($99/yr) / Clinic Team 5-seat ($249/yr) / Practice Network 20-seat ($499/yr) memberships.
+3. **`list_clinical_bundles(population?)`**
    Browse all 12 clinical population & modality therapy bundles (`/bundles/*`: Adolescent Anxiety CBT, Adult ADHD Executive Function, Trauma/PTSD Stabilization, Couples DBT/EFT, OCD ERP Hierarchy, Relapse Prevention MI/CBT, School Counselor SEL, Group Therapy Curriculum, Grief & Bereavement, Burnout ACT, Depression Behavioral Activation, Anger Management CBT), each with a free instant editable PDF preview.
-3. **`list_clinical_packets(topic?)`**
+4. **`list_clinical_packets(topic?)`**
    Browse all 12 clinical printable therapy packet hubs (`/packets/*`: CBT Anxiety, DBT Distress Tolerance, ACT Values, ERP OCD, Teen CBT, Couples Communication, Trauma Grounding, ADHD Executive Function, Depression Behavioral Activation, Group Supervision & Intake, Telehealth Client Homework, SOAP/DAP/BIRP Note Templates).
-4. **`list_clinical_packs(focus?)`**
+5. **`list_clinical_packs(focus?)`**
    Browse commercial one-time branded Practice Packs ($49 Individual Practice Pack, $149 5-Clinician Practice Pack, $349 Unlimited Group Practice & Supervision Library at `/for-practices`), $29 specialty branded packs, $39 Practice Kit, $12 Complete Fillable Library, and Annual All-Access Clinician Membership.
-5. **`find_ceu_and_exam_prep(license?, need?)`**
+6. **`find_ceu_and_exam_prep(license?, need?)`**
    Locate accredited online CEU courses for US clinical license renewals (LCSW, LPC, LMFT, Psychologist, BCBA) and licensure exam-prep resources (ASWB, NCE, NCMHCE, EPPP, MFT, BCBA).
 
 ## Free Interactive Clinical Session Tools
@@ -57,6 +59,10 @@ curl -s -X POST https://behavioraltherapytechniques.com/api/mcp \
 
 
 ## 2026-2027 Open Clinical Reference Packs & Datasets
+### January 2027 Private & Group Practice Clinical Readiness Pack (v2027.3, CC BY 4.0)
+- **Interactive Guide:** [2027 Private & Group Practice Clinical Readiness Benchmark](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/2027-private-group-practice-clinical-readiness.html) | [Live Site Hub](https://behavioraltherapytechniques.com/january-practice-readiness)
+- **Open Datasets (CC BY 4.0):** [`data/2027-psychotherapy-cpt-codes-telehealth-modifiers.csv`](data/2027-psychotherapy-cpt-codes-telehealth-modifiers.csv) | [`data/2027-psychotherapy-cpt-codes-telehealth-modifiers.json`](data/2027-psychotherapy-cpt-codes-telehealth-modifiers.json) | [`data/2027-public-domain-clinical-screening-measures-licensing.csv`](data/2027-public-domain-clinical-screening-measures-licensing.csv) | [`data/2027-public-domain-clinical-screening-measures-licensing.json`](data/2027-public-domain-clinical-screening-measures-licensing.json)
+
 
 # 2026-2027 Clinical CBT, DBT & ACT Reference Packs and Taxonomy Dataset
 

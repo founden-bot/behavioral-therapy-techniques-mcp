@@ -1,0 +1,106 @@
+{
+  "license": "CC BY 4.0",
+  "updated": "2026-12-19",
+  "source": "https://behavioraltherapytechniques.com/cpt-codes",
+  "rows": [
+    {
+      "code": "90791",
+      "category": "Intake",
+      "service": "Psychiatric diagnostic evaluation (no medical services)",
+      "minutes": "Untimed (typical 45-60 min)",
+      "telehealth": "POS 10 (home) or POS 02 + Mod 95",
+      "interactive_complexity_90785": "Yes",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "90792",
+      "category": "Intake",
+      "service": "Psychiatric diagnostic evaluation with medical services",
+      "minutes": "Untimed (typical 45-60 min)",
+      "telehealth": "POS 10 or POS 02 + Mod 95",
+      "interactive_complexity_90785": "Yes",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "90832",
+      "category": "Individual",
+      "service": "Individual psychotherapy, 30 min",
+      "minutes": "16-37 min",
+      "telehealth": "POS 10/02 + Mod 95 (or Mod 93 audio-only)",
+      "interactive_complexity_90785": "Yes",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "90834",
+      "category": "Individual",
+      "service": "Individual psychotherapy, 45 min (baseline routine)",
+      "minutes": "38-52 min",
+      "telehealth": "POS 10/02 + Mod 95",
+      "interactive_complexity_90785": "Yes",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "90837",
+      "category": "Individual",
+      "service": "Individual psychotherapy, 60 min (extended; document medical necessity)",
+      "minutes": "53+ min",
+      "telehealth": "POS 10/02 + Mod 95",
+      "interactive_complexity_90785": "Yes",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "90846",
+      "category": "Family",
+      "service": "Family psychotherapy without patient present",
+      "minutes": "26+ min (typical 50 min)",
+      "telehealth": "POS 10/02 + Mod 95",
+      "interactive_complexity_90785": "No",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "90847",
+      "category": "Family",
+      "service": "Family or couples psychotherapy with patient present",
+      "minutes": "26+ min (typical 50 min)",
+      "telehealth": "POS 10/02 + Mod 95",
+      "interactive_complexity_90785": "No",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "90853",
+      "category": "Group",
+      "service": "Group psychotherapy (non-multifamily)",
+      "minutes": "Untimed (typical 45-90 min)",
+      "telehealth": "POS 10/02 + Mod 95",
+      "interactive_complexity_90785": "Yes",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "90839",
+      "category": "Crisis",
+      "service": "Psychotherapy for crisis, first 60 min",
+      "minutes": "30-74 min",
+      "telehealth": "POS 10/02 + Mod 95",
+      "interactive_complexity_90785": "No",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "+90840",
+      "category": "Crisis",
+      "service": "Psychotherapy for crisis, each additional 30 min",
+      "minutes": "15+ min past 74 min",
+      "telehealth": "Add-on to 90839",
+      "interactive_complexity_90785": "No",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    },
+    {
+      "code": "+90785",
+      "category": "Add-on",
+      "service": "Interactive complexity add-on",
+      "minutes": "Add-on (no extra time)",
+      "telehealth": "Eligible with 90791-90838, 90853",
+      "interactive_complexity_90785": "N/A",
+      "reference_url": "https://behavioraltherapytechniques.com/cpt-codes"
+    }
+  ]
+}

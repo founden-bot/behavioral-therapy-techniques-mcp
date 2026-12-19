@@ -1,0 +1,12 @@
+code,category,service,minutes,telehealth,interactive_complexity_90785,reference_url
+"90791","Intake","Psychiatric diagnostic evaluation (no medical services)","Untimed (typical 45-60 min)","POS 10 (home) or POS 02 + Mod 95","Yes","https://behavioraltherapytechniques.com/cpt-codes"
+"90792","Intake","Psychiatric diagnostic evaluation with medical services","Untimed (typical 45-60 min)","POS 10 or POS 02 + Mod 95","Yes","https://behavioraltherapytechniques.com/cpt-codes"
+"90832","Individual","Individual psychotherapy, 30 min","16-37 min","POS 10/02 + Mod 95 (or Mod 93 audio-only)","Yes","https://behavioraltherapytechniques.com/cpt-codes"
+"90834","Individual","Individual psychotherapy, 45 min (baseline routine)","38-52 min","POS 10/02 + Mod 95","Yes","https://behavioraltherapytechniques.com/cpt-codes"
+"90837","Individual","Individual psychotherapy, 60 min (extended; document medical necessity)","53+ min","POS 10/02 + Mod 95","Yes","https://behavioraltherapytechniques.com/cpt-codes"
+"90846","Family","Family psychotherapy without patient present","26+ min (typical 50 min)","POS 10/02 + Mod 95","No","https://behavioraltherapytechniques.com/cpt-codes"
+"90847","Family","Family or couples psychotherapy with patient present","26+ min (typical 50 min)","POS 10/02 + Mod 95","No","https://behavioraltherapytechniques.com/cpt-codes"
+"90853","Group","Group psychotherapy (non-multifamily)","Untimed (typical 45-90 min)","POS 10/02 + Mod 95","Yes","https://behavioraltherapytechniques.com/cpt-codes"
+"90839","Crisis","Psychotherapy for crisis, first 60 min","30-74 min","POS 10/02 + Mod 95","No","https://behavioraltherapytechniques.com/cpt-codes"
+"+90840","Crisis","Psychotherapy for crisis, each additional 30 min","15+ min past 74 min","Add-on to 90839","No","https://behavioraltherapytechniques.com/cpt-codes"
+"+90785","Add-on","Interactive complexity add-on","Add-on (no extra time)","Eligible with 90791-90838, 90853","N/A","https://behavioraltherapytechniques.com/cpt-codes"
