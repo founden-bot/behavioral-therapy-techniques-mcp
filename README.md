@@ -176,6 +176,7 @@ Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Attr
 - [CBT-I Sleep Efficiency & Sleep Window Calculator](https://behavioraltherapytechniques.com/tools/sleep-efficiency-calculator)
 - [PCL-5 PTSD Cluster & Reliable Change Scorer](https://behavioraltherapytechniques.com/tools/pcl5-ptsd-scorer)
 - [Spanish PHQ-9 & GAD-7 Bilingual Scorer (with English EHR Summary)](https://behavioraltherapytechniques.com/tools/spanish-phq9-gad7-scorer)
+- [PHQ-A Adolescent Depression Scorer (Ages 11-17) & Youth Safety Flags](https://behavioraltherapytechniques.com/tools/phq-a-adolescent-scorer)
 - [Session Fee, Sliding Scale & Insurance vs Private-Pay Calculator](https://behavioraltherapytechniques.com/therapist-spreadsheets/session-fee-calculator)
 
 ### Expanded Open-Access Clinical Libraries
