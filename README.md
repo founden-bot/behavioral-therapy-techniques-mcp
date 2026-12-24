@@ -158,3 +158,25 @@ Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Attr
 7. **btt-2027-treatment-plans-smart-goals-dataset** - [Internet Archive Item](https://archive.org/details/btt-2027-treatment-plans-smart-goals-dataset)
 8. **btt-2027-private-practice-therapy-forms-paperwork** - [Internet Archive Item](https://archive.org/details/btt-2027-private-practice-therapy-forms-paperwork)
 9. **btt-2027-anger-management-self-esteem-workbook-packet** - [Internet Archive Item](https://archive.org/details/btt-2027-anger-management-self-esteem-workbook-packet)
+
+## December 2026 Expansion: Clinical Documentation, 50 Spanish Forms, 50 Group Curricula & Interactive Practice Tools
+
+### New Permanent CERN Zenodo DOIs (December 24, 2026)
+1. **2026-2027 Clinical Documentation, SOAP/DAP/BIRP Progress Notes, CPT 90837 Medical Necessity & HIPAA 2027 Reference** - DOI: https://doi.org/10.5281/zenodo.25613906 ([Zenodo Record](https://zenodo.org/records/25613906)) | ([Internet Archive](https://archive.org/details/btt-2026-2027-clinical-documentation-progress-notes-cpt-hipaa-reference))
+2. **2026-2027 Spanish Behavioral Therapy Worksheets, Workbooks & Bilingual Clinical Forms Reference (Guia Clinica en Espanol)** - DOI: https://doi.org/10.5281/zenodo.25613916 ([Zenodo Record](https://zenodo.org/records/25613916)) | ([Internet Archive](https://archive.org/details/btt-2026-2027-spanish-behavioral-therapy-worksheets-forms-reference))
+3. **2026-2027 Child, Teen & School Counseling Behavioral Therapy Reference: CBT, DBT, ADHD, Anxiety & SEL Protocols** - DOI: https://doi.org/10.5281/zenodo.25613923 ([Zenodo Record](https://zenodo.org/records/25613923)) | ([Internet Archive](https://archive.org/details/btt-2026-2027-child-teen-school-counseling-behavioral-therapy-reference))
+
+### New Browser-Only Clinical Calculators & Builders (Zero PHI Stored)
+- [HIPAA 2027 & Private Practice Paperwork Readiness Checker](https://behavioraltherapytechniques.com/tools/hipaa-2027-readiness-checker)
+- [Out-of-Network Therapy Cost & Reimbursement Calculator](https://behavioraltherapytechniques.com/tools/out-of-network-cost-calculator)
+- [Progress Note Medical Necessity & CPT 90837 Audit Checker](https://behavioraltherapytechniques.com/tools/medical-necessity-checker)
+- [Clinical Supervision Note Builder (LCSW, LPC, LMFT, PsyD)](https://behavioraltherapytechniques.com/tools/supervision-note-builder)
+- [Therapist Letter Builder (8 Clinical Formats + ROI Guardrails)](https://behavioraltherapytechniques.com/tools/therapist-letter-builder)
+- [90-Day Treatment Plan Review Builder](https://behavioraltherapytechniques.com/tools/treatment-plan-review-builder)
+- [Session Fee, Sliding Scale & Insurance vs Private-Pay Calculator](https://behavioraltherapytechniques.com/therapist-spreadsheets/session-fee-calculator)
+
+### Expanded Open-Access Clinical Libraries
+- **50 Spanish Clinical & Intake Forms:** [behavioraltherapytechniques.com/therapy-forms-in-spanish](https://behavioraltherapytechniques.com/therapy-forms-in-spanish)
+- **50 Structured Group Therapy Curricula (Adult, Teen & Kids):** [behavioraltherapytechniques.com/groups](https://behavioraltherapytechniques.com/groups)
+- **40 Clinical Treatment Plans with SMART Goals:** [behavioraltherapytechniques.com/treatment-plans](https://behavioraltherapytechniques.com/treatment-plans)
+- **64 English Private Practice Clinical Forms:** [behavioraltherapytechniques.com/therapy-forms](https://behavioraltherapytechniques.com/therapy-forms)
