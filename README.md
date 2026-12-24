@@ -173,6 +173,7 @@ Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Attr
 - [Clinical Supervision Note Builder (LCSW, LPC, LMFT, PsyD)](https://behavioraltherapytechniques.com/tools/supervision-note-builder)
 - [Therapist Letter Builder (8 Clinical Formats + ROI Guardrails)](https://behavioraltherapytechniques.com/tools/therapist-letter-builder)
 - [90-Day Treatment Plan Review Builder](https://behavioraltherapytechniques.com/tools/treatment-plan-review-builder)
+- [CBT-I Sleep Efficiency & Sleep Window Calculator](https://behavioraltherapytechniques.com/tools/sleep-efficiency-calculator)
 - [Session Fee, Sliding Scale & Insurance vs Private-Pay Calculator](https://behavioraltherapytechniques.com/therapist-spreadsheets/session-fee-calculator)
 
 ### Expanded Open-Access Clinical Libraries
@@ -180,3 +181,7 @@ Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Attr
 - **50 Structured Group Therapy Curricula (Adult, Teen & Kids):** [behavioraltherapytechniques.com/groups](https://behavioraltherapytechniques.com/groups)
 - **40 Clinical Treatment Plans with SMART Goals:** [behavioraltherapytechniques.com/treatment-plans](https://behavioraltherapytechniques.com/treatment-plans)
 - **64 English Private Practice Clinical Forms:** [behavioraltherapytechniques.com/therapy-forms](https://behavioraltherapytechniques.com/therapy-forms)
+
+### Additional 2026-2027 Peer-Citable Clinical Desk References (Zenodo DOI & Internet Archive)
+- **ADHD, Executive Functioning & CBT-I Insomnia Clinical Reference:** [Zenodo DOI 10.5281/zenodo.25614523](https://zenodo.org/records/25614523) | [Internet Archive](https://archive.org/details/btt-2026-2027-adhd-executive-functioning-cbti-insomnia-reference)
+- **Boundaries, Social Skills & Anger Management Clinical Reference:** [Zenodo DOI 10.5281/zenodo.25614533](https://zenodo.org/records/25614533) | [Internet Archive](https://archive.org/details/btt-2026-2027-boundaries-social-skills-anger-management-reference)
