@@ -174,6 +174,8 @@ Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Attr
 - [Therapist Letter Builder (8 Clinical Formats + ROI Guardrails)](https://behavioraltherapytechniques.com/tools/therapist-letter-builder)
 - [90-Day Treatment Plan Review Builder](https://behavioraltherapytechniques.com/tools/treatment-plan-review-builder)
 - [CBT-I Sleep Efficiency & Sleep Window Calculator](https://behavioraltherapytechniques.com/tools/sleep-efficiency-calculator)
+- [PCL-5 PTSD Cluster & Reliable Change Scorer](https://behavioraltherapytechniques.com/tools/pcl5-ptsd-scorer)
+- [Spanish PHQ-9 & GAD-7 Bilingual Scorer (with English EHR Summary)](https://behavioraltherapytechniques.com/tools/spanish-phq9-gad7-scorer)
 - [Session Fee, Sliding Scale & Insurance vs Private-Pay Calculator](https://behavioraltherapytechniques.com/therapist-spreadsheets/session-fee-calculator)
 
 ### Expanded Open-Access Clinical Libraries
@@ -185,3 +187,4 @@ Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Attr
 ### Additional 2026-2027 Peer-Citable Clinical Desk References (Zenodo DOI & Internet Archive)
 - **ADHD, Executive Functioning & CBT-I Insomnia Clinical Reference:** [Zenodo DOI 10.5281/zenodo.25614523](https://zenodo.org/records/25614523) | [Internet Archive](https://archive.org/details/btt-2026-2027-adhd-executive-functioning-cbti-insomnia-reference)
 - **Boundaries, Social Skills & Anger Management Clinical Reference:** [Zenodo DOI 10.5281/zenodo.25614533](https://zenodo.org/records/25614533) | [Internet Archive](https://archive.org/details/btt-2026-2027-boundaries-social-skills-anger-management-reference)
+- **Trauma/EMDR, Couples Therapy (CPT 90847) & Substance Use (42 CFR Part 2) Reference:** [Zenodo DOI 10.5281/zenodo.25614812](https://zenodo.org/records/25614812) | [Internet Archive](https://archive.org/details/btt-2026-2027-trauma-emdr-couples-substance-use-clinical-reference)
