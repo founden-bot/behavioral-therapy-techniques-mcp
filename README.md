@@ -1,5 +1,13 @@
 # BehavioralTherapyTechniques.com MCP Server
 
+## Q1 2027 Clinical Licensure Exams, HIPAA AI Scribes & Practice Kit Release (`v2027.4`)
+
+- **Live Guide (GitHub Pages):** [2027 Clinical Licensure Exams, HIPAA AI Clinical Scribes & Practice Paperwork Guide](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/2027-licensure-exams-and-hipaa-ai-scribes.html)
+- **Machine-Readable Dataset (CC BY 4.0):** [`data/2027-clinical-licensure-exams-and-ai-scribes.json`](data/2027-clinical-licensure-exams-and-ai-scribes.json) | [`data/2027-clinical-licensure-exams-and-ai-scribes.csv`](data/2027-clinical-licensure-exams-and-ai-scribes.csv)
+- **7 Free Clinical Licensure Exam Practice Hubs (No Login):** [Master Exam Prep Matrix](https://behavioraltherapytechniques.com/exam-prep) | [ASWB LCSW/LMSW](https://behavioraltherapytechniques.com/aswb-practice) | [NCE & NCMHCE](https://behavioraltherapytechniques.com/nce-practice) | [BCBA 6th Ed](https://behavioraltherapytechniques.com/bcba-practice) | [EPPP Part 1](https://behavioraltherapytechniques.com/eppp-practice) | [AMFTRB MFT](https://behavioraltherapytechniques.com/mft-practice) | [ANCC PMHNP-BC](https://behavioraltherapytechniques.com/pmhnp-practice) | [RBT 3rd Ed](https://behavioraltherapytechniques.com/rbt-practice)
+- **HIPAA AI Clinical Scribes & CPT Trauma Guide:** [AI Clinical Scribes Comparison (HIPAA BAA vs. Zero-PHI)](https://behavioraltherapytechniques.com/ai-scribes-for-therapists) | [Session Recording Consent Form](https://behavioraltherapytechniques.com/therapy-forms/session-recording-consent-form) | [Natural vs. Manufactured Emotions in CPT](https://behavioraltherapytechniques.com/blog/natural-vs-manufactured-emotions-cpt-guide)
+- **Branded Fillable Paperwork & One-Time Practice Kits:** [Practice Kit ($39 Solo / $149 5-Clinician / $349 Whole Practice)](https://behavioraltherapytechniques.com/practice-kit) | [Complete Fillable Library ($12)](https://behavioraltherapytechniques.com/library) | [Spanish Fillable Workbooks](https://behavioraltherapytechniques.com/cuadernos-rellenables-en-espanol) | [Teen Workbooks](https://behavioraltherapytechniques.com/fillable-workbooks-for-teens) | [Kids Workbooks](https://behavioraltherapytechniques.com/fillable-workbooks-for-kids)
+
 ## Year-End 2026 Clinician Workflow, Supervision & Audit-Proof Documentation Pack (`v2027.2`)
 
 - **Live Pack (GitHub Pages):** [Year-End 2026 Clinician Workflow, Supervision & Audit-Proof Documentation Pack](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/year-end-2026-clinician-workflow-supervision-pack.html)
@@ -10,7 +18,7 @@
 Remote Streamable HTTP Model Context Protocol (MCP) server for therapists, counselors, school psychologists, and clinical AI assistants.
 
 - **Remote MCP Endpoint:** `https://behavioraltherapytechniques.com/api/mcp` (Streamable HTTP, JSON-RPC 2.0, unauthenticated read-only)
-- **Official MCP Registry ID:** `com.behavioraltherapytechniques/worksheets` (`v1.3.0`)
+- **Official MCP Registry ID:** `com.behavioraltherapytechniques/worksheets` (`v1.4.0`)
 - **Discovery:** `https://behavioraltherapytechniques.com/.well-known/mcp.json` | `https://behavioraltherapytechniques.com/.well-known/agent-card.json`
 - **AI Reference Indexes:** `https://behavioraltherapytechniques.com/llms.txt` | `https://behavioraltherapytechniques.com/llms-full.txt`
 
