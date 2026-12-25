@@ -1,0 +1,89 @@
+{
+  "title": "2027 Behavioral Health Licensure Exams, HIPAA AI Clinical Scribes & Fillable Paperwork Reference",
+  "version": "2027.4",
+  "published": "2026-12-25",
+  "license": "CC BY 4.0",
+  "publisher": "BehavioralTherapyTechniques.com",
+  "canonical_hub": "https://behavioraltherapytechniques.com/for-therapists",
+  "licensure_exam_hubs": [
+    {
+      "exam": "ASWB Clinical (LCSW) & Masters (LMSW)",
+      "board": "Association of Social Work Boards (August 2026 3-domain blueprint)",
+      "format": "122 scored/pretest items across 3 domains, timed practice exams",
+      "free_hub_url": "https://behavioraltherapytechniques.com/aswb-practice",
+      "printable_book_url": "https://behavioraltherapytechniques.com/aswb-practice/book"
+    },
+    {
+      "exam": "NCMHCE & NCE (LPC / LMHC / NCC)",
+      "board": "National Board for Certified Counselors (NBCC)",
+      "format": "Interactive NCMHCE clinical case narratives plus 200-question NCE exam",
+      "free_hub_url": "https://behavioraltherapytechniques.com/nce-practice",
+      "printable_book_url": "https://behavioraltherapytechniques.com/nce-practice/book"
+    },
+    {
+      "exam": "BCBA 6th Edition",
+      "board": "Behavior Analyst Certification Board (BACB 2025-2027 TCO)",
+      "format": "185-question 4-hour timed mock exam and 9-domain drills",
+      "free_hub_url": "https://behavioraltherapytechniques.com/bcba-practice",
+      "printable_book_url": "https://behavioraltherapytechniques.com/bcba-practice/book"
+    },
+    {
+      "exam": "EPPP Part 1 (Knowledge)",
+      "board": "Association of State and Provincial Psychology Boards (ASPPB)",
+      "format": "225-question timed exam and 8-domain drills",
+      "free_hub_url": "https://behavioraltherapytechniques.com/eppp-practice",
+      "printable_book_url": "https://behavioraltherapytechniques.com/eppp-practice/book"
+    },
+    {
+      "exam": "AMFTRB MFT National Exam",
+      "board": "Association of Marital and Family Therapy Regulatory Boards",
+      "format": "180-question timed exam and 6-domain systemic clinical drills",
+      "free_hub_url": "https://behavioraltherapytechniques.com/mft-practice",
+      "printable_book_url": "https://behavioraltherapytechniques.com/mft-practice/book"
+    },
+    {
+      "exam": "ANCC PMHNP-BC",
+      "board": "American Nurses Credentialing Center",
+      "format": "175-question timed psychiatric mental health NP exam and 5-domain drills",
+      "free_hub_url": "https://behavioraltherapytechniques.com/pmhnp-practice",
+      "printable_book_url": "https://behavioraltherapytechniques.com/pmhnp-practice/book"
+    },
+    {
+      "exam": "RBT 3rd Edition",
+      "board": "Behavior Analyst Certification Board (BACB)",
+      "format": "430 practice questions, 3 timed 85-question mocks, and hands-on skills labs",
+      "free_hub_url": "https://behavioraltherapytechniques.com/rbt-practice",
+      "printable_book_url": "https://behavioraltherapytechniques.com/rbt-practice/book"
+    }
+  ],
+  "ai_clinical_scribes_comparison": {
+    "comparison_hub_url": "https://behavioraltherapytechniques.com/ai-scribes-for-therapists",
+    "free_browser_drafter_url": "https://behavioraltherapytechniques.com/tools/clinical-note-drafter",
+    "recording_consent_form_url": "https://behavioraltherapytechniques.com/therapy-forms/session-recording-consent-form",
+    "hipaa_checker_url": "https://behavioraltherapytechniques.com/tools/hipaa-2027-readiness-checker",
+    "architectures": [
+      {
+        "model": "HIPAA-BAA Ambient AI Scribe",
+        "phi_requirement": "Signed HIPAA BAA and written client audio consent required",
+        "input": "Live session audio or post-session voice dictation",
+        "output_formats": "SOAP, DAP, BIRP, intake, treatment plan drafts"
+      },
+      {
+        "model": "Zero-PHI Shorthand Note Generator",
+        "phi_requirement": "No PHI entered; identifiers added only inside BAA-covered EHR",
+        "input": "De-identified post-session clinical bullet points (no audio)",
+        "output_formats": "SOAP, DAP, BIRP, GIRP, clinical summaries"
+      }
+    ]
+  },
+  "clinical_paperwork_and_guides_2027": {
+    "exam_prep_master_matrix": "https://behavioraltherapytechniques.com/exam-prep",
+    "practice_kit_solo_39_clinic_149_unlimited_349": "https://behavioraltherapytechniques.com/practice-kit",
+    "complete_fillable_library_12": "https://behavioraltherapytechniques.com/library",
+    "spanish_fillable_workbooks": "https://behavioraltherapytechniques.com/cuadernos-rellenables-en-espanol",
+    "teen_fillable_workbooks": "https://behavioraltherapytechniques.com/fillable-workbooks-for-teens",
+    "kids_fillable_workbooks": "https://behavioraltherapytechniques.com/fillable-workbooks-for-kids",
+    "cpt_emotions_guide": "https://behavioraltherapytechniques.com/blog/natural-vs-manufactured-emotions-cpt-guide",
+    "mcp_endpoint": "https://behavioraltherapytechniques.com/api/mcp"
+  }
+}
