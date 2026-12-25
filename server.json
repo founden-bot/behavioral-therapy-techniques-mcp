@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.behavioraltherapytechniques/worksheets",
   "title": "BehavioralTherapyTechniques.com Clinical Worksheet & Paperwork Finder",
-  "description": "Match 290+ CBT/DBT/ACT/ERP worksheets, 7 licensure exam hubs, HIPAA AI scribe comparisons, 2027 CPT codes, screeners, and SMART plans.",
+  "description": "Match 300+ therapy worksheets, 7 licensure exam hubs, HIPAA AI scribes, CPT codes & SMART plans.",
   "websiteUrl": "https://behavioraltherapytechniques.com",
   "icons": [
     {
