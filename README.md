@@ -2,6 +2,7 @@
 
 ## Q1 2027 Clinical Technique Reference Briefs, Worksheet Customizer & Best EHR Hub (`v2027.5`)
 
+- **Permanent Archival Mirrors (CC BY 4.0):** [CERN Zenodo DOI `10.5281/zenodo.25644945`](https://zenodo.org/records/25644945) | [Internet Archive Mirror](https://archive.org/details/btt-2027-clinical-technique-reference-briefs-customizer)
 - **32 Citation-Ready Clinical Reference Briefs:** [All 32 Briefs Hub](https://behavioraltherapytechniques.com/reference-briefs) | [GitHub Pages Mirror](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/clinical-technique-reference-briefs.html) | [CC BY 4.0 JSON Dataset](data/2027-clinical-technique-reference-briefs.json)
 - **Interactive Practice Handout Customizer:** [Customize CBT/DBT/ACT/ERP Client Worksheets with Practice Letterhead](https://behavioraltherapytechniques.com/worksheet-customizer)
 - **Clinician Software & BAA Comparisons:** [Best EHR for Therapists (2027)](https://behavioraltherapytechniques.com/best-ehr-for-therapists) | [HIPAA AI Clinical Scribes](https://behavioraltherapytechniques.com/ai-scribes-for-therapists)
