@@ -217,3 +217,12 @@ Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Attr
 - **Client Worksheet & Practice-Header Customizer (2 free branded fillable PDFs/month):** https://behavioraltherapytechniques.com/worksheet-customizer
 - **Open-Access CC BY 4.0 CSV Catalogs:** [`data/worksheets_and_techniques.csv`](data/worksheets_and_techniques.csv) (209 graded techniques / 171 free worksheets) and [`data/therapy_forms.csv`](data/therapy_forms.csv) (197 English & Spanish therapy forms)
 - **Internet Archive Q1 2027 Clinical Intake & School Counseling Pack (DR 94):** https://archive.org/details/btt-2027-q1-clinical-intake-worksheets-school-counseling-guide
+
+## Free CC BY 4.0 LMS Course Modules (.imscc) for Counseling, Psychology & School Teams (v2027.7)
+
+Import 6 open-licensed (CC BY 4.0) IMS Common Cartridge 1.1 (`.imscc`) modules directly into **Canvas**, **D2L Brightspace**, **Blackboard Learn**, **Moodle**, or **Schoology**, or copy interactive syllabus links for **Google Classroom** and **Microsoft Teams** (zero student paywall, zero PHI):
+
+- **Interactive LMS Hub & `.imscc` Downloads:** https://behavioraltherapytechniques.com/lms-resources
+- **GitHub Pages LMS Module Directory:** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/lms-courseware-modules.html
+- **Release v2027.7 (all 6 `.imscc` cartridges + educator PDF guide):** https://github.com/founden-bot/behavioral-therapy-techniques-mcp/releases/tag/v2027.7
+- **Modules included:** Clinical Documentation Lab (SOAP/DAP/BIRP/Group Notes, SMART Treatment Plans, Discharge Summaries), CBT Practicum, DBT 4-Module Skills Lab, K-12 School Counseling & PHQ-A Tier-2 Groups, ACT & Values / CBT-I Insomnia Group, and Clinical Supervision & 7 Licensure Exam Prep Hubs.
