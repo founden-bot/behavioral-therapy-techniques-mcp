@@ -239,3 +239,7 @@ Import 6 open-licensed (CC BY 4.0) IMS Common Cartridge 1.1 (`.imscc`) modules d
 - **Interactive Spanish Clinician Resource Finder (40 workbooks, 159 worksheets, 50 therapy forms, 12 validated screeners):** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/espanol/
 - **Downloadable 2027 Spanish Clinical Guide (PDF) & CSV/JSON Catalog:** [Release v2027.10-es](https://github.com/founden-bot/behavioral-therapy-techniques-mcp/releases/tag/v2027.10-es)
 - **Live Bilingual Hubs:** [Spanish Worksheets & Workbooks](https://behavioraltherapytechniques.com/worksheets/in-spanish) | [50 Spanish Therapy Forms](https://behavioraltherapytechniques.com/therapy-forms-in-spanish) | [Bilingual PHQ-9 & GAD-7 Scorer](https://behavioraltherapytechniques.com/tools/spanish-phq9-gad7-scorer)
+
+## Q1 2027 Group Practice & Clinical Director Kit
+
+- **Q1 2027 Group Practice & Clinical Director Kit (PDF, CSV, JSON):** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/group-practice/ (paired with [Practice & Team Licensing](https://behavioraltherapytechniques.com/for-practices) and [2027 Client Paperwork Checklist](https://behavioraltherapytechniques.com/new-year-client-paperwork))
