@@ -233,3 +233,9 @@ Import 6 open-licensed (CC BY 4.0) IMS Common Cartridge 1.1 (`.imscc`) modules d
 - **GitHub Pages LMS Module Directory:** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/lms-courseware-modules.html
 - **Release v2027.7 (all 6 `.imscc` cartridges + educator PDF guide):** https://github.com/founden-bot/behavioral-therapy-techniques-mcp/releases/tag/v2027.7
 - **Modules included:** Clinical Documentation Lab (SOAP/DAP/BIRP/Group Notes, SMART Treatment Plans, Discharge Summaries), CBT Practicum, DBT 4-Module Skills Lab, K-12 School Counseling & PHQ-A Tier-2 Groups, ACT & Values / CBT-I Insomnia Group, and Clinical Supervision & 7 Licensure Exam Prep Hubs.
+
+## Spanish Clinical Library (Español, 261 Free Resources)
+
+- **Interactive Spanish Clinician Resource Finder (40 workbooks, 159 worksheets, 50 therapy forms, 12 validated screeners):** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/espanol/
+- **Downloadable 2027 Spanish Clinical Guide (PDF) & CSV/JSON Catalog:** [Release v2027.10-es](https://github.com/founden-bot/behavioral-therapy-techniques-mcp/releases/tag/v2027.10-es)
+- **Live Bilingual Hubs:** [Spanish Worksheets & Workbooks](https://behavioraltherapytechniques.com/worksheets/in-spanish) | [50 Spanish Therapy Forms](https://behavioraltherapytechniques.com/therapy-forms-in-spanish) | [Bilingual PHQ-9 & GAD-7 Scorer](https://behavioraltherapytechniques.com/tools/spanish-phq9-gad7-scorer)
