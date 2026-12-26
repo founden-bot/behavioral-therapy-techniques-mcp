@@ -1,5 +1,12 @@
 # BehavioralTherapyTechniques.com MCP Server
 
+## Q1 2027 Return-to-Practice: Embeddable Zero-PHI Clinical Widgets & Subscription Comparison (`v2027.10`)
+
+- **Free Embeddable Zero-PHI Clinical Widgets:** [behavioraltherapytechniques.com/embed](https://behavioraltherapytechniques.com/embed?utm_source=github&utm_medium=open-reference&utm_campaign=q1-2027-embed) (copy-paste iframe embeds for therapy practice websites, school virtual calming rooms, and university counseling portals: Box Breathing 4-4-4-4 / 4-7-8 pacer, browser-only PHQ-9 & GAD-7 self-check with 988 crisis guidance, and 2-minute CBT/DBT/ACT coping skill picker).
+- **2027 Therapy Worksheet Subscriptions Compared:** [behavioraltherapytechniques.com/therapy-worksheet-subscriptions-compared](https://behavioraltherapytechniques.com/therapy-worksheet-subscriptions-compared?utm_source=github&utm_medium=open-reference&utm_campaign=q1-2027-compare) (verified 2027 pricing, client caps, download limits, and team seat comparison vs. Therapist Aid and Psychology Tools).
+- **Q1 Return-to-Practice Offers (Live Through Jan 31, 2027):** Solo Pro [$69 first year / $99/yr](https://behavioraltherapytechniques.com/membership?offer=q1-2027&utm_source=github&utm_medium=open-reference&utm_campaign=q1-2027-embed), Clinic Team 5-Seat [$249/yr](https://behavioraltherapytechniques.com/membership?tier=team_5&utm_source=github&utm_medium=open-reference&utm_campaign=q1-2027-embed), one-time Branded Practice Kit [$39](https://behavioraltherapytechniques.com/practice-kit?utm_source=github&utm_medium=open-reference&utm_campaign=q1-2027-embed), and Complete Fillable Library [$12](https://behavioraltherapytechniques.com/library?utm_source=github&utm_medium=open-reference&utm_campaign=q1-2027-embed).
+
+
 ## Q1 2027 Clinical Technique Reference Briefs, Worksheet Customizer & Best EHR Hub (`v2027.5`)
 
 - **Permanent Archival Mirrors (CC BY 4.0):** [CERN Zenodo DOI `10.5281/zenodo.25644945`](https://zenodo.org/records/25644945) | [Internet Archive Mirror](https://archive.org/details/btt-2027-clinical-technique-reference-briefs-customizer)
