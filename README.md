@@ -1,5 +1,12 @@
 # BehavioralTherapyTechniques.com MCP Server
 
+## Q1 2027 Clinical Technique Reference Briefs, Worksheet Customizer & Best EHR Hub (`v2027.5`)
+
+- **32 Citation-Ready Clinical Reference Briefs:** [All 32 Briefs Hub](https://behavioraltherapytechniques.com/reference-briefs) | [GitHub Pages Mirror](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/clinical-technique-reference-briefs.html) | [CC BY 4.0 JSON Dataset](data/2027-clinical-technique-reference-briefs.json)
+- **Interactive Practice Handout Customizer:** [Customize CBT/DBT/ACT/ERP Client Worksheets with Practice Letterhead](https://behavioraltherapytechniques.com/worksheet-customizer)
+- **Clinician Software & BAA Comparisons:** [Best EHR for Therapists (2027)](https://behavioraltherapytechniques.com/best-ehr-for-therapists) | [HIPAA AI Clinical Scribes](https://behavioraltherapytechniques.com/ai-scribes-for-therapists)
+- **New MCP Tool (`v1.5.0`):** `get_clinical_technique_brief` returns Europe PMC study counts, guideline endorsements, worked clinical examples, EHR intervention lines, and printable worksheet URLs over Streamable HTTP (`https://behavioraltherapytechniques.com/api/mcp`).
+
 ## Q1 2027 Clinical Licensure Exams, HIPAA AI Scribes & Practice Kit Release (`v2027.4`)
 
 - **Live Guide (GitHub Pages):** [2027 Clinical Licensure Exams, HIPAA AI Clinical Scribes & Practice Paperwork Guide](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/2027-licensure-exams-and-hipaa-ai-scribes.html)
