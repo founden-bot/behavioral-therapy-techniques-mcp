@@ -1,0 +1,1389 @@
+{
+  "schema_version": "2027.5",
+  "generated_at": "2026-12-26T01:41:04.751Z",
+  "publisher": "BehavioralTherapyTechniques.com (O-mega Enterprise, Inc.)",
+  "license": "CC BY 4.0",
+  "hub_url": "https://behavioraltherapytechniques.com/reference-briefs",
+  "customizer_url": "https://behavioraltherapytechniques.com/worksheet-customizer",
+  "ehr_comparison_url": "https://behavioraltherapytechniques.com/best-ehr-for-therapists",
+  "mcp_endpoint": "https://behavioraltherapytechniques.com/api/mcp",
+  "mcp_tool": "get_clinical_technique_brief",
+  "count": 32,
+  "briefs": [
+    {
+      "slug": "thought-record",
+      "name": "Thought Records",
+      "modality": "Cognitive Behavioral Therapy",
+      "modality_abbrev": "CBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/thought-record",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/thought-record",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/thought-record",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/thought-record.pdf",
+      "one_liner": "A structured worksheet for capturing a distressing situation and its automatic thoughts, then weighing the evidence to reach a more balanced response.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "low-self-esteem",
+          "name": "Low Self-Esteem"
+        },
+        {
+          "slug": "adhd",
+          "name": "ADHD"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Reviewed client's thought records on [situation], identifying the hot thought, weighing the evidence and developing a balanced response.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Thought Records (CBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/thought-record"
+    },
+    {
+      "slug": "cognitive-restructuring",
+      "name": "Cognitive Restructuring",
+      "modality": "Cognitive Restructuring",
+      "modality_abbrev": "CBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/cognitive-restructuring",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/cognitive-restructuring",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-restructuring",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-restructuring.pdf",
+      "one_liner": "The core CBT process of catching automatic negative thoughts, testing them against the evidence, and replacing them with more accurate, balanced alternatives.",
+      "evidence_grade": "A",
+      "evidence_label": "Extensive research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "low-self-esteem",
+          "name": "Low Self-Esteem"
+        },
+        {
+          "slug": "health-anxiety",
+          "name": "Health Anxiety"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Used cognitive restructuring to help client identify automatic thoughts about [situation], test them against the evidence and develop balanced alternatives.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Cognitive Restructuring (CBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/cognitive-restructuring"
+    },
+    {
+      "slug": "behavioral-experiment",
+      "name": "Behavioral Experiments",
+      "modality": "Cognitive Behavioral Therapy",
+      "modality_abbrev": "CBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/behavioral-experiment",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/behavioral-experiment",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/behavioral-experiment",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/behavioral-experiment.pdf",
+      "one_liner": "Planned, real-world tests in which a person acts to check whether a feared belief actually holds, turning predictions into first-hand evidence.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "health-anxiety",
+          "name": "Health Anxiety"
+        },
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Planned behavioral experiments with client to test the prediction that [prediction], dropping safety behaviors and comparing the outcome with the prediction.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Behavioral Experiments (CBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/behavioral-experiment"
+    },
+    {
+      "slug": "cbt-case-formulation",
+      "name": "CBT Case Formulation",
+      "modality": "Cognitive Behavioral Therapy",
+      "modality_abbrev": "CBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/cbt-case-formulation",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/cbt-case-formulation",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/cbt-case-formulation",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cbt-case-formulation.pdf",
+      "one_liner": "A shared, individualized map linking a person's history, beliefs, triggers, thoughts, feelings, and behaviors to explain what keeps a problem going.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "ptsd",
+          "name": "Post-Traumatic Stress Disorder"
+        },
+        {
+          "slug": "ocd",
+          "name": "Obsessive-Compulsive Disorder"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Developed a CBT case formulation with client, linking history, core beliefs, triggers, automatic thoughts, emotions and behaviors that maintain [problem].",
+      "citation": "BehavioralTherapyTechniques.com. (2027). CBT Case Formulation (CBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/cbt-case-formulation"
+    },
+    {
+      "slug": "socratic-questioning",
+      "name": "Socratic Questioning",
+      "modality": "Cognitive Behavioral Therapy",
+      "modality_abbrev": "CBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/socratic-questioning",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/socratic-questioning",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/socratic-questioning",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/socratic-questioning.pdf",
+      "one_liner": "A style of curious, open-ended questioning that helps a person examine their own thinking and reach new conclusions rather than being told what to think.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "health-anxiety",
+          "name": "Health Anxiety"
+        },
+        {
+          "slug": "low-self-esteem",
+          "name": "Low Self-Esteem"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Applied Socratic questioning to help client examine the evidence and alternatives for the belief that [belief] and reach a balanced conclusion.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Socratic Questioning (CBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/socratic-questioning"
+    },
+    {
+      "slug": "worry-postponement",
+      "name": "Worry Postponement",
+      "modality": "Cognitive Behavioral Therapy",
+      "modality_abbrev": "CBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/worry-postponement",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/worry-postponement",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/worry-postponement",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/worry-postponement.pdf",
+      "one_liner": "Deliberately delaying worry to a set daily worry period instead of engaging it whenever it appears, which loosens worry's grip on the rest of the day.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "health-anxiety",
+          "name": "Health Anxiety"
+        },
+        {
+          "slug": "insomnia",
+          "name": "Insomnia"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Introduced worry postponement, setting a fixed daily worry period and having client note and postpone worries that arise outside it.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Worry Postponement (CBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/worry-postponement"
+    },
+    {
+      "slug": "safety-behavior-fading",
+      "name": "Fading Safety Behaviors",
+      "modality": "Cognitive Behavioral Therapy",
+      "modality_abbrev": "CBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/safety-behavior-fading",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/safety-behavior-fading",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/safety-behavior-fading",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/safety-behavior-fading.pdf",
+      "one_liner": "Systematically identifying and dropping the subtle precautions a person uses to feel safe, so they can learn the feared outcome does not actually depend on them.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "health-anxiety",
+          "name": "Health Anxiety"
+        },
+        {
+          "slug": "agoraphobia",
+          "name": "Agoraphobia"
+        },
+        {
+          "slug": "ocd",
+          "name": "Obsessive-Compulsive Disorder"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Identified client's safety behaviors in [situation] and planned dropping safety behaviors in graded steps during exposure to test the feared outcome.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Fading Safety Behaviors (CBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/safety-behavior-fading"
+    },
+    {
+      "slug": "relapse-prevention",
+      "name": "Relapse Prevention",
+      "modality": "Cognitive Behavioral Therapy",
+      "modality_abbrev": "CBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/relapse-prevention",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/relapse-prevention",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/relapse-prevention",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/relapse-prevention.pdf",
+      "one_liner": "Consolidating a person's gains near the end of therapy into a written plan that anticipates high-risk situations and early warning signs so progress is maintained.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "substance-use",
+          "name": "Substance Use Disorders"
+        },
+        {
+          "slug": "alcohol-use",
+          "name": "Alcohol Use Disorder"
+        },
+        {
+          "slug": "bipolar-disorder",
+          "name": "Bipolar Disorder"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Developed a written relapse prevention plan with client, listing helpful skills, high-risk situations, early warning signs and responses to a lapse.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Relapse Prevention (CBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/relapse-prevention"
+    },
+    {
+      "slug": "stop-skill",
+      "name": "STOP Skill",
+      "modality": "Dialectical Behavior Therapy",
+      "modality_abbrev": "DBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/stop-skill",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/stop-skill",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/stop-skill",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/stop-skill.pdf",
+      "one_liner": "A four-step brake (stop, take a step back, observe, proceed mindfully) that prevents impulsive action when emotion spikes.",
+      "evidence_grade": "C",
+      "evidence_label": "Moderate research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "self-harm",
+          "name": "Self-Harm and Suicidality"
+        },
+        {
+          "slug": "borderline-personality",
+          "name": "Borderline Personality Disorder"
+        },
+        {
+          "slug": "anger",
+          "name": "Anger and Aggression"
+        },
+        {
+          "slug": "substance-use",
+          "name": "Substance Use Disorders"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Taught the DBT STOP skill (stop, take a step back, observe, proceed mindfully) and rehearsed it with client for urges in [situation].",
+      "citation": "BehavioralTherapyTechniques.com. (2027). STOP Skill (DBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/stop-skill"
+    },
+    {
+      "slug": "tipp-skills",
+      "name": "TIPP Skills",
+      "modality": "Dialectical Behavior Therapy",
+      "modality_abbrev": "DBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/tipp-skills",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/tipp-skills",
+      "worksheet_url": "https://behavioraltherapytechniques.comnull",
+      "pdf_url": "https://behavioraltherapytechniques.comnull",
+      "one_liner": "Fast body-based tools (temperature, intense exercise, paced breathing, paired muscle relaxation) that lower extreme arousal within minutes.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "self-harm",
+          "name": "Self-Harm and Suicidality"
+        },
+        {
+          "slug": "borderline-personality",
+          "name": "Borderline Personality Disorder"
+        },
+        {
+          "slug": "anger",
+          "name": "Anger and Aggression"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        }
+      ],
+      "cpt_context": "Outpatient individual psychotherapy: CPT 90834 (38-52 min) or CPT 90837 (53+ min with documented medical necessity for extended exposure/processing); telehealth POS 10 / Mod 95 where clinically appropriate.",
+      "ehr_intervention_line": "Taught TIPP skills (temperature, intense exercise, paced breathing, paired muscle relaxation) for crisis-level arousal after reviewing medical precautions.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). TIPP Skills (DBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/tipp-skills"
+    },
+    {
+      "slug": "dear-man",
+      "name": "DEAR MAN",
+      "modality": "Dialectical Behavior Therapy",
+      "modality_abbrev": "DBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/dear-man",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/dear-man",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/dear-man",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/dear-man.pdf",
+      "one_liner": "A structured way to ask for what you want or say no clearly and confidently while keeping the request effective and respectful.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "relationship-conflict",
+          "name": "Relationship and Interpersonal Conflict"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "borderline-personality",
+          "name": "Borderline Personality Disorder"
+        },
+        {
+          "slug": "low-self-esteem",
+          "name": "Low Self-Esteem"
+        },
+        {
+          "slug": "anger",
+          "name": "Anger and Aggression"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Taught DEAR MAN and role-played client making a request of, or saying no to, [person], with feedback on each step of the skill.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). DEAR MAN (DBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/dear-man"
+    },
+    {
+      "slug": "radical-acceptance",
+      "name": "Radical Acceptance",
+      "modality": "Dialectical Behavior Therapy",
+      "modality_abbrev": "DBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/radical-acceptance",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/radical-acceptance",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/radical-acceptance",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/radical-acceptance.pdf",
+      "one_liner": "Fully accepting reality as it is, without approving of it, so that fighting the unchangeable stops adding suffering on top of pain.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "borderline-personality",
+          "name": "Borderline Personality Disorder"
+        },
+        {
+          "slug": "self-harm",
+          "name": "Self-Harm and Suicidality"
+        },
+        {
+          "slug": "chronic-pain",
+          "name": "Chronic Pain"
+        },
+        {
+          "slug": "grief",
+          "name": "Grief"
+        },
+        {
+          "slug": "ptsd",
+          "name": "Post-Traumatic Stress Disorder"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Taught radical acceptance and explored with client the facts of [situation] that cannot be changed now, separating acceptance from approval.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Radical Acceptance (DBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/radical-acceptance"
+    },
+    {
+      "slug": "wise-mind",
+      "name": "Wise Mind",
+      "modality": "Dialectical Behavior Therapy",
+      "modality_abbrev": "DBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/wise-mind",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/wise-mind",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/wise-mind",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/wise-mind.pdf",
+      "one_liner": "The balanced inner state that integrates reason and emotion so you can act from calm, grounded knowing rather than from either alone.",
+      "evidence_grade": "C",
+      "evidence_label": "Moderate research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "borderline-personality",
+          "name": "Borderline Personality Disorder"
+        },
+        {
+          "slug": "self-harm",
+          "name": "Self-Harm and Suicidality"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        },
+        {
+          "slug": "anger",
+          "name": "Anger and Aggression"
+        },
+        {
+          "slug": "substance-use",
+          "name": "Substance Use Disorders"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Practiced wise mind with client, distinguishing reasonable mind from emotion mind and accessing wise mind to decide on [decision].",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Wise Mind (DBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/wise-mind"
+    },
+    {
+      "slug": "accepts-distraction",
+      "name": "ACCEPTS Distraction",
+      "modality": "Dialectical Behavior Therapy",
+      "modality_abbrev": "DBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/accepts-distraction",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/accepts-distraction",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/accepts-distraction",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/accepts-distraction.pdf",
+      "one_liner": "A menu of seven healthy distractions that get you through a crisis moment without making it worse by acting on harmful urges.",
+      "evidence_grade": "C",
+      "evidence_label": "Moderate research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "self-harm",
+          "name": "Self-Harm and Suicidality"
+        },
+        {
+          "slug": "borderline-personality",
+          "name": "Borderline Personality Disorder"
+        },
+        {
+          "slug": "substance-use",
+          "name": "Substance Use Disorders"
+        },
+        {
+          "slug": "anger",
+          "name": "Anger and Aggression"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Taught ACCEPTS distraction skills and helped client build a personal menu of distractions to get through crisis urges without acting on them.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). ACCEPTS Distraction (DBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/accepts-distraction"
+    },
+    {
+      "slug": "pros-and-cons",
+      "name": "Pros and Cons (Distress Tolerance)",
+      "modality": "Dialectical Behavior Therapy",
+      "modality_abbrev": "DBT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/pros-and-cons",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/pros-and-cons",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/pros-and-cons",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/pros-and-cons.pdf",
+      "one_liner": "Weighing the pros and cons of tolerating a crisis versus acting on the urge, so a calmer, wiser choice is made in advance.",
+      "evidence_grade": "C",
+      "evidence_label": "Moderate research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "substance-use",
+          "name": "Substance Use Disorders"
+        },
+        {
+          "slug": "alcohol-use",
+          "name": "Alcohol Use Disorder"
+        },
+        {
+          "slug": "self-harm",
+          "name": "Self-Harm and Suicidality"
+        },
+        {
+          "slug": "borderline-personality",
+          "name": "Borderline Personality Disorder"
+        },
+        {
+          "slug": "anger",
+          "name": "Anger and Aggression"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Completed distress tolerance pros and cons with client on acting on versus resisting the urge to [urge], emphasizing long-term consequences.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Pros and Cons (Distress Tolerance) (DBT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/pros-and-cons"
+    },
+    {
+      "slug": "act-matrix",
+      "name": "The ACT Matrix",
+      "modality": "Acceptance and Commitment Therapy",
+      "modality_abbrev": "ACT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/act-matrix",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/act-matrix",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/act-matrix",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/act-matrix.pdf",
+      "one_liner": "A two-axis diagram that sorts experience by sensory-versus-mental and toward-versus-away, building flexible perspective-taking and values-guided action.",
+      "evidence_grade": "C",
+      "evidence_label": "Moderate research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "substance-use",
+          "name": "Substance Use Disorders"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        },
+        {
+          "slug": "chronic-pain",
+          "name": "Chronic Pain"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Completed the ACT matrix with client, sorting inner experiences and behaviors into toward and away moves in relation to [value].",
+      "citation": "BehavioralTherapyTechniques.com. (2027). The ACT Matrix (ACT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/act-matrix"
+    },
+    {
+      "slug": "values-clarification",
+      "name": "Values Clarification",
+      "modality": "Acceptance and Commitment Therapy",
+      "modality_abbrev": "ACT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/values-clarification",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/values-clarification",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/values-clarification",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/values-clarification.pdf",
+      "one_liner": "Identifying what genuinely matters to a person across life domains, so those chosen directions can guide behavior even in the presence of discomfort.",
+      "evidence_grade": "C",
+      "evidence_label": "Moderate research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "substance-use",
+          "name": "Substance Use Disorders"
+        },
+        {
+          "slug": "chronic-pain",
+          "name": "Chronic Pain"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        },
+        {
+          "slug": "low-self-esteem",
+          "name": "Low Self-Esteem"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Facilitated values clarification across life domains, helping client describe the person they want to be in [domain] and the qualities to bring.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Values Clarification (ACT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/values-clarification"
+    },
+    {
+      "slug": "cognitive-defusion",
+      "name": "Cognitive Defusion",
+      "modality": "Acceptance and Commitment Therapy",
+      "modality_abbrev": "ACT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/cognitive-defusion",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/cognitive-defusion",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-defusion",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-defusion.pdf",
+      "one_liner": "A set of techniques that change how a person relates to thoughts, seeing them as passing mental events rather than literal truths or commands to obey.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "ocd",
+          "name": "Obsessive-Compulsive Disorder"
+        },
+        {
+          "slug": "chronic-pain",
+          "name": "Chronic Pain"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Introduced cognitive defusion exercises to help client relate to [thought] as a passing mental event rather than a literal truth or command.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Cognitive Defusion (ACT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/cognitive-defusion"
+    },
+    {
+      "slug": "choice-point",
+      "name": "The Choice Point",
+      "modality": "Acceptance and Commitment Therapy",
+      "modality_abbrev": "ACT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/choice-point",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/choice-point",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/choice-point",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/choice-point.pdf",
+      "one_liner": "A simple diagram that maps moments of difficulty into moves toward your values or away into avoidance, turning the ACT model into an everyday decision tool.",
+      "evidence_grade": "C",
+      "evidence_label": "Moderate research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "substance-use",
+          "name": "Substance Use Disorders"
+        },
+        {
+          "slug": "procrastination",
+          "name": "Procrastination"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Mapped the choice point with client for [situation], identifying hooks, away moves and toward moves linked to client's values.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). The Choice Point (ACT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/choice-point"
+    },
+    {
+      "slug": "committed-action",
+      "name": "Committed Action",
+      "modality": "Acceptance and Commitment Therapy",
+      "modality_abbrev": "ACT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/committed-action",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/committed-action",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/committed-action",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/committed-action.pdf",
+      "one_liner": "Translating chosen values into concrete, achievable patterns of behavior, and persisting with them flexibly even when difficult thoughts and feelings arise.",
+      "evidence_grade": "C",
+      "evidence_label": "Moderate research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "substance-use",
+          "name": "Substance Use Disorders"
+        },
+        {
+          "slug": "procrastination",
+          "name": "Procrastination"
+        },
+        {
+          "slug": "chronic-pain",
+          "name": "Chronic Pain"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Translated client's value of [value] into committed action, setting a specific goal and the smallest concrete next step, and anticipating barriers.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Committed Action (ACT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/committed-action"
+    },
+    {
+      "slug": "leaves-on-a-stream",
+      "name": "Leaves on a Stream",
+      "modality": "Acceptance and Commitment Therapy",
+      "modality_abbrev": "ACT",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/leaves-on-a-stream",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/leaves-on-a-stream",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/leaves-on-a-stream",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/leaves-on-a-stream.pdf",
+      "one_liner": "A guided defusion exercise in which thoughts are placed on imagined leaves floating down a stream, practicing watching them arrive and pass without holding on.",
+      "evidence_grade": "C",
+      "evidence_label": "Moderate research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "ocd",
+          "name": "Obsessive-Compulsive Disorder"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Guided client through the leaves on a stream exercise, placing each thought on an imagined leaf and watching it float by without holding on.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Leaves on a Stream (ACT): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/leaves-on-a-stream"
+    },
+    {
+      "slug": "exposure-and-response-prevention",
+      "name": "Exposure and Response Prevention (ERP)",
+      "modality": "Exposure Therapy",
+      "modality_abbrev": "ERP / Exposure",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/exposure-and-response-prevention",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/exposure-and-response-prevention",
+      "worksheet_url": "https://behavioraltherapytechniques.comnull",
+      "pdf_url": "https://behavioraltherapytechniques.comnull",
+      "one_liner": "Facing obsessional triggers while deliberately not performing the compulsion or ritual, so the urge weakens and the feared outcome is disconfirmed.",
+      "evidence_grade": "A",
+      "evidence_label": "Extensive research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [
+        {
+          "body": "NICE",
+          "bodyFull": "National Institute for Health and Care Excellence, OCD and body dysmorphic disorder guideline CG31 (exposure and response prevention within CBT)",
+          "conditionName": "Obsessive-Compulsive Disorder",
+          "recommendation": "first-line",
+          "year": 2005,
+          "url": "https://www.nice.org.uk/guidance/cg31"
+        }
+      ],
+      "indications": [
+        {
+          "slug": "ocd",
+          "name": "Obsessive-Compulsive Disorder"
+        },
+        {
+          "slug": "health-anxiety",
+          "name": "Health Anxiety"
+        }
+      ],
+      "cpt_context": "Outpatient individual psychotherapy: CPT 90834 (38-52 min) or CPT 90837 (53+ min with documented medical necessity for extended exposure/processing); telehealth POS 10 / Mod 95 where clinically appropriate.",
+      "ehr_intervention_line": "Conducted ERP in session with exposure to [trigger] from the hierarchy while client refrained from rituals and reassurance seeking.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Exposure and Response Prevention (ERP) (ERP / Exposure): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/exposure-and-response-prevention"
+    },
+    {
+      "slug": "fear-hierarchy",
+      "name": "Fear Hierarchy (SUDs)",
+      "modality": "Exposure Therapy",
+      "modality_abbrev": "ERP / Exposure",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/fear-hierarchy",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/fear-hierarchy",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/fear-hierarchy",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/fear-hierarchy.pdf",
+      "one_liner": "A ranked list of feared situations, each rated 0 to 100 on a distress scale (SUDs), used to plan and pace exposure from easiest to hardest.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "specific-phobia",
+          "name": "Specific Phobias"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "agoraphobia",
+          "name": "Agoraphobia"
+        },
+        {
+          "slug": "ocd",
+          "name": "Obsessive-Compulsive Disorder"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Constructed an exposure hierarchy with client for [fear], rating each situation from 0 to 100 on the Subjective Units of Distress Scale (SUDs).",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Fear Hierarchy (SUDs) (ERP / Exposure): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/fear-hierarchy"
+    },
+    {
+      "slug": "graded-exposure",
+      "name": "Graded Exposure",
+      "modality": "Exposure Therapy",
+      "modality_abbrev": "ERP / Exposure",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/graded-exposure",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/graded-exposure",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/graded-exposure",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/graded-exposure.pdf",
+      "one_liner": "Confronting feared situations one step at a time, from least to most anxiety-provoking, so avoidance fades and new safety learning takes hold.",
+      "evidence_grade": "A",
+      "evidence_label": "Extensive research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "specific-phobia",
+          "name": "Specific Phobias"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "agoraphobia",
+          "name": "Agoraphobia"
+        },
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "ocd",
+          "name": "Obsessive-Compulsive Disorder"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Conducted graded exposure to [hierarchy step] with client, remaining in the situation without avoidance and recording SUDs before, during and after.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Graded Exposure (ERP / Exposure): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/graded-exposure"
+    },
+    {
+      "slug": "in-vivo-exposure",
+      "name": "In Vivo Exposure",
+      "modality": "Exposure Therapy",
+      "modality_abbrev": "ERP / Exposure",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/in-vivo-exposure",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/in-vivo-exposure",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/in-vivo-exposure",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/in-vivo-exposure.pdf",
+      "one_liner": "Confronting the actual feared object, place, or situation in real life, staying in contact until anxiety decreases and avoidance drops.",
+      "evidence_grade": "A",
+      "evidence_label": "Extensive research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "specific-phobia",
+          "name": "Specific Phobias"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "agoraphobia",
+          "name": "Agoraphobia"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "ocd",
+          "name": "Obsessive-Compulsive Disorder"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Conducted in vivo exposure to [situation] with client at a moderate hierarchy step, remaining in contact without avoidance and recording SUDs.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). In Vivo Exposure (ERP / Exposure): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/in-vivo-exposure"
+    },
+    {
+      "slug": "interoceptive-exposure",
+      "name": "Interoceptive Exposure",
+      "modality": "Exposure Therapy",
+      "modality_abbrev": "ERP / Exposure",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/interoceptive-exposure",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/interoceptive-exposure",
+      "worksheet_url": "https://behavioraltherapytechniques.comnull",
+      "pdf_url": "https://behavioraltherapytechniques.comnull",
+      "one_liner": "Deliberately bringing on feared bodily sensations (racing heart, dizziness, breathlessness) so they lose their power to trigger panic.",
+      "evidence_grade": "A",
+      "evidence_label": "Extensive research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "agoraphobia",
+          "name": "Agoraphobia"
+        },
+        {
+          "slug": "health-anxiety",
+          "name": "Health Anxiety"
+        }
+      ],
+      "cpt_context": "Outpatient individual psychotherapy: CPT 90834 (38-52 min) or CPT 90837 (53+ min with documented medical necessity for extended exposure/processing); telehealth POS 10 / Mod 95 where clinically appropriate.",
+      "ehr_intervention_line": "Conducted interoceptive exposure in session with [exercise], inducing feared body sensations and rating their intensity, fear and similarity to panic.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Interoceptive Exposure (ERP / Exposure): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/interoceptive-exposure"
+    },
+    {
+      "slug": "systematic-desensitization",
+      "name": "Systematic Desensitization",
+      "modality": "Exposure Therapy",
+      "modality_abbrev": "ERP / Exposure",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/systematic-desensitization",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/systematic-desensitization",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/systematic-desensitization",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/systematic-desensitization.pdf",
+      "one_liner": "Pairing deep relaxation with a graded hierarchy of feared images or situations so the feared cue comes to signal calm instead of threat.",
+      "evidence_grade": "A",
+      "evidence_label": "Extensive research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "specific-phobia",
+          "name": "Specific Phobias"
+        },
+        {
+          "slug": "social-anxiety",
+          "name": "Social Anxiety Disorder"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "agoraphobia",
+          "name": "Agoraphobia"
+        },
+        {
+          "slug": "phobia-of-medical",
+          "name": "Medical and Dental Fears"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Conducted systematic desensitization, presenting items from client's fear hierarchy for [fear] in imagery while client maintained a relaxed state.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Systematic Desensitization (ERP / Exposure): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/systematic-desensitization"
+    },
+    {
+      "slug": "activity-scheduling",
+      "name": "Activity Scheduling",
+      "modality": "Behavioral Activation",
+      "modality_abbrev": "BA / Trauma / Sleep",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/activity-scheduling",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/activity-scheduling",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/activity-scheduling",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/activity-scheduling.pdf",
+      "one_liner": "Planning specific rewarding and meaningful activities into set times, and doing them regardless of motivation, to lift mood from the outside in.",
+      "evidence_grade": "A",
+      "evidence_label": "Extensive research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "persistent-depression",
+          "name": "Persistent Depressive Disorder"
+        },
+        {
+          "slug": "grief",
+          "name": "Grief"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        },
+        {
+          "slug": "low-self-esteem",
+          "name": "Low Self-Esteem"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Used activity scheduling to plan specific rewarding and valued activities into set days and times for the coming week, starting with [activity].",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Activity Scheduling (BA / Trauma / Sleep): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/activity-scheduling"
+    },
+    {
+      "slug": "mastery-and-pleasure",
+      "name": "Mastery and Pleasure Rating",
+      "modality": "Behavioral Activation",
+      "modality_abbrev": "BA / Trauma / Sleep",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/mastery-and-pleasure",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/mastery-and-pleasure",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/mastery-and-pleasure",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mastery-and-pleasure.pdf",
+      "one_liner": "Rating each activity for how much accomplishment (mastery) and enjoyment (pleasure) it brings, to guide which activities to schedule more of.",
+      "evidence_grade": "B",
+      "evidence_label": "Substantial research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "persistent-depression",
+          "name": "Persistent Depressive Disorder"
+        },
+        {
+          "slug": "low-self-esteem",
+          "name": "Low Self-Esteem"
+        },
+        {
+          "slug": "grief",
+          "name": "Grief"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Reviewed client's mastery and pleasure ratings for the week's activities to identify which ones to schedule more of in the activity plan.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Mastery and Pleasure Rating (BA / Trauma / Sleep): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/mastery-and-pleasure"
+    },
+    {
+      "slug": "grounding-54321",
+      "name": "5-4-3-2-1 Grounding",
+      "modality": "Relaxation and Arousal Regulation",
+      "modality_abbrev": "BA / Trauma / Sleep",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/grounding-54321",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/grounding-54321",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/grounding-54321",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/grounding-54321.pdf",
+      "one_liner": "A sensory exercise that names five things you can see, four you can hear, and so on down to one you can taste, to anchor attention in the present.",
+      "evidence_grade": "D",
+      "evidence_label": "Limited research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [],
+      "indications": [
+        {
+          "slug": "ptsd",
+          "name": "Post-Traumatic Stress Disorder"
+        },
+        {
+          "slug": "panic-disorder",
+          "name": "Panic Disorder"
+        },
+        {
+          "slug": "generalized-anxiety",
+          "name": "Generalized Anxiety Disorder"
+        },
+        {
+          "slug": "borderline-personality",
+          "name": "Borderline Personality Disorder"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Guided client through 5-4-3-2-1 grounding, naming five things seen down to one tasted, to return attention to the present when [trigger] occurs.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). 5-4-3-2-1 Grounding (BA / Trauma / Sleep): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/grounding-54321"
+    },
+    {
+      "slug": "cognitive-processing-therapy",
+      "name": "Cognitive Processing Therapy",
+      "modality": "Trauma-Focused Techniques",
+      "modality_abbrev": "BA / Trauma / Sleep",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/cognitive-processing-therapy",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/cognitive-processing-therapy",
+      "worksheet_url": "https://behavioraltherapytechniques.comnull",
+      "pdf_url": "https://behavioraltherapytechniques.comnull",
+      "one_liner": "A structured PTSD therapy that targets the stuck beliefs a trauma creates about safety, trust, power, esteem, and intimacy through guided questioning and worksheets.",
+      "evidence_grade": "A",
+      "evidence_label": "Extensive research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [
+        {
+          "body": "NICE",
+          "bodyFull": "National Institute for Health and Care Excellence, PTSD guideline NG116",
+          "conditionName": "Post-Traumatic Stress Disorder",
+          "recommendation": "first-line",
+          "year": 2018,
+          "url": "https://www.nice.org.uk/guidance/ng116/chapter/recommendations"
+        },
+        {
+          "body": "VA/DoD",
+          "bodyFull": "U.S. Department of Veterans Affairs / Department of Defense Clinical Practice Guideline for the Management of PTSD and Acute Stress Disorder",
+          "conditionName": "Post-Traumatic Stress Disorder",
+          "recommendation": "strongly recommended",
+          "year": 2023,
+          "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/ptsd/VA-DoD-CPG-PTSD-Full-CPG-Edited-111624-V5-81825.pdf"
+        },
+        {
+          "body": "APA",
+          "bodyFull": "American Psychological Association Clinical Practice Guideline for the Treatment of PTSD in Adults",
+          "conditionName": "Post-Traumatic Stress Disorder",
+          "recommendation": "strongly recommended",
+          "year": 2025,
+          "url": "https://www.apa.org/ptsd-guideline/ptsd.pdf"
+        }
+      ],
+      "indications": [
+        {
+          "slug": "ptsd",
+          "name": "Post-Traumatic Stress Disorder"
+        }
+      ],
+      "cpt_context": "Outpatient individual psychotherapy: CPT 90834 (38-52 min) or CPT 90837 (53+ min with documented medical necessity for extended exposure/processing); telehealth POS 10 / Mod 95 where clinically appropriate.",
+      "ehr_intervention_line": "Conducted cognitive processing therapy, using Socratic dialogue and worksheets to examine stuck points about [theme] arising from the index trauma.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Cognitive Processing Therapy (BA / Trauma / Sleep): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/cognitive-processing-therapy"
+    },
+    {
+      "slug": "sleep-restriction-therapy",
+      "name": "Sleep Restriction Therapy",
+      "modality": "Sleep and CBT-I",
+      "modality_abbrev": "CBT-I",
+      "url": "https://behavioraltherapytechniques.com/reference-briefs/sleep-restriction-therapy",
+      "technique_url": "https://behavioraltherapytechniques.com/techniques/sleep-restriction-therapy",
+      "worksheet_url": "https://behavioraltherapytechniques.com/worksheets/sleep-restriction-therapy",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/sleep-restriction-therapy.pdf",
+      "one_liner": "Deliberately shortening time in bed to match actual sleep, building strong sleep drive so sleep becomes deeper, faster, and more consolidated.",
+      "evidence_grade": "A",
+      "evidence_label": "Extensive research base",
+      "europe_pmc_studies": 0,
+      "meta_analyses_count": 0,
+      "rcts_count": 0,
+      "guidelines": [
+        {
+          "body": "AASM",
+          "bodyFull": "American Academy of Sleep Medicine 2021 Clinical Practice Guideline: behavioral and psychological treatments for chronic insomnia disorder in adults",
+          "conditionName": "Insomnia",
+          "recommendation": "conditionally recommended",
+          "year": 2021,
+          "url": "https://aasm.org/new-guideline-supports-behavioral-psychological-treatments-for-insomnia/"
+        }
+      ],
+      "indications": [
+        {
+          "slug": "insomnia",
+          "name": "Insomnia"
+        },
+        {
+          "slug": "depression",
+          "name": "Major Depressive Disorder"
+        },
+        {
+          "slug": "chronic-pain",
+          "name": "Chronic Pain"
+        },
+        {
+          "slug": "stress",
+          "name": "Stress"
+        },
+        {
+          "slug": "menopause-symptoms",
+          "name": "Menopause Symptoms"
+        }
+      ],
+      "cpt_context": "Outpatient individual or group psychotherapy: CPT 90832 (16-37 min), CPT 90834 (38-52 min), CPT 90837 (53+ min when clinically justified), or CPT 90853 (skills group); telehealth POS 10 / Mod 95.",
+      "ehr_intervention_line": "Set a prescribed time-in-bed window of [hours] within sleep restriction therapy, based on sleep diary data, with a fixed wake time and no naps.",
+      "citation": "BehavioralTherapyTechniques.com. (2027). Sleep Restriction Therapy (CBT-I): Clinical Technique Reference Brief. Retrieved from https://behavioraltherapytechniques.com/reference-briefs/sleep-restriction-therapy"
+    }
+  ]
+}
