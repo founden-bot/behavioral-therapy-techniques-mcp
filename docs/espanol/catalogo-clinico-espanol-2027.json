@@ -1,0 +1,2636 @@
+{
+  "name": "Catálogo Clínico en Español 2027: Cuadernos, Hojas de Trabajo, Formularios y Escalas de TCC, DBT y ACT",
+  "publisher": "BehavioralTherapyTechniques.com (O-mega Enterprise, Inc.)",
+  "language": "es",
+  "updated": "2026-12-26",
+  "license": "CC BY 4.0 (metadata catalog)",
+  "counts": {
+    "cuadernos": 40,
+    "formularios": 50,
+    "escalas": 12,
+    "hojas": 159,
+    "total": 261
+  },
+  "key_hubs": {
+    "hojas_espanol": "https://behavioraltherapytechniques.com/worksheets/in-spanish",
+    "formularios_espanol": "https://behavioraltherapytechniques.com/therapy-forms-in-spanish",
+    "evaluador_bilingue_phq9_gad7": "https://behavioraltherapytechniques.com/tools/spanish-phq9-gad7-scorer",
+    "biblioteca_editable_12": "https://behavioraltherapytechniques.com/library",
+    "edicion_clinica_y_escuelas": "https://behavioraltherapytechniques.com/practice-edition?offer=groups-2026",
+    "paquetes_para_clinicas": "https://behavioraltherapytechniques.com/for-practices",
+    "fechas_ceu_2027": "https://behavioraltherapytechniques.com/ceu-deadlines",
+    "comparativa_ehr_2027": "https://behavioraltherapytechniques.com/best-ehr-for-therapists"
+  },
+  "items": [
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "act-in-spanish",
+      "titulo": "ACT (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/act-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/act-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "adhd-in-spanish",
+      "titulo": "TDAH/ADHD (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/adhd-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/adhd-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "anger-management-in-spanish",
+      "titulo": "Anger Management (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/anger-management-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/anger-management-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "anxiety-in-spanish",
+      "titulo": "Anxiety (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/anxiety-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/anxiety-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "assertiveness-in-spanish",
+      "titulo": "Assertiveness (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/assertiveness-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/assertiveness-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "behavioral-activation-in-spanish",
+      "titulo": "Behavioral Activation (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/behavioral-activation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/behavioral-activation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "boundaries-in-spanish",
+      "titulo": "Boundaries (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/boundaries-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/boundaries-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "cbt-in-spanish",
+      "titulo": "CBT/TCC (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/cbt-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/cbt-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "chronic-pain-in-spanish",
+      "titulo": "Chronic Pain (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/chronic-pain-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/chronic-pain-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "cognitive-restructuring-in-spanish",
+      "titulo": "Cognitive Restructuring (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/cognitive-restructuring-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/cognitive-restructuring-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "conflict-resolution-in-spanish",
+      "titulo": "Conflict Resolution (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/conflict-resolution-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/conflict-resolution-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "coping-skills-in-spanish",
+      "titulo": "Coping Skills (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/coping-skills-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/coping-skills-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "dbt-in-spanish",
+      "titulo": "DBT (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/dbt-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/dbt-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "depression-in-spanish",
+      "titulo": "Depression (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/depression-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/depression-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "distress-tolerance-in-spanish",
+      "titulo": "Distress Tolerance (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/distress-tolerance-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/distress-tolerance-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "emotion-regulation-in-spanish",
+      "titulo": "Emotion Regulation (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/emotion-regulation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/emotion-regulation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "exposure-therapy-in-spanish",
+      "titulo": "Exposure Therapy (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/exposure-therapy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/exposure-therapy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "goal-setting-in-spanish",
+      "titulo": "Goal Setting (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/goal-setting-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/goal-setting-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "grief-in-spanish",
+      "titulo": "Grief (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/grief-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/grief-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "habit-change-in-spanish",
+      "titulo": "Habit Change (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/habit-change-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/habit-change-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "health-anxiety-in-spanish",
+      "titulo": "Health Anxiety (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/health-anxiety-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/health-anxiety-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "insomnia-in-spanish",
+      "titulo": "Insomnia (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/insomnia-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/insomnia-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "interpersonal-effectiveness-in-spanish",
+      "titulo": "Interpersonal Effectiveness (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/interpersonal-effectiveness-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/interpersonal-effectiveness-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "mindfulness-in-spanish",
+      "titulo": "Mindfulness (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/mindfulness-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/mindfulness-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "ocd-in-spanish",
+      "titulo": "TOC/OCD (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/ocd-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/ocd-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "panic-attacks-in-spanish",
+      "titulo": "Panic Attacks (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/panic-attacks-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/panic-attacks-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "perfectionism-in-spanish",
+      "titulo": "Perfectionism (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/perfectionism-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/perfectionism-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "positive-psychology-in-spanish",
+      "titulo": "Positive Psychology (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/positive-psychology-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/positive-psychology-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "problem-solving-in-spanish",
+      "titulo": "Problem Solving (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/problem-solving-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/problem-solving-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "procrastination-in-spanish",
+      "titulo": "Procrastination (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/procrastination-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/procrastination-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "rebt-in-spanish",
+      "titulo": "TREC/REBT (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/rebt-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/rebt-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "relapse-prevention-in-spanish",
+      "titulo": "Relapse Prevention (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/relapse-prevention-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/relapse-prevention-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "relaxation-in-spanish",
+      "titulo": "Relaxation (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/relaxation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/relaxation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "self-care-in-spanish",
+      "titulo": "Self Care (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/self-care-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/self-care-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "self-compassion-in-spanish",
+      "titulo": "Self Compassion (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/self-compassion-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/self-compassion-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "self-control-in-spanish",
+      "titulo": "Self Control (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/self-control-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/self-control-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "self-esteem-in-spanish",
+      "titulo": "Self Esteem (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/self-esteem-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/self-esteem-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "social-anxiety-in-spanish",
+      "titulo": "Social Anxiety (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/social-anxiety-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/social-anxiety-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "social-skills-in-spanish",
+      "titulo": "Social Skills (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/social-skills-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/social-skills-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Cuaderno (Workbook)",
+      "categoria": "cuaderno",
+      "slug": "stress-management-in-spanish",
+      "titulo": "Stress Management (Cuaderno en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/workbooks/stress-management-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/workbooks/stress-management-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "adolescent-assent-form-in-spanish",
+      "titulo": "Adolescent Assent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/adolescent-assent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/adolescent-assent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "ai-consent-form-in-spanish",
+      "titulo": "IA Consent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/ai-consent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/ai-consent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "annual-client-update-form-in-spanish",
+      "titulo": "Annual Client Update Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/annual-client-update-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/annual-client-update-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "cancellation-policy-in-spanish",
+      "titulo": "Cancellation Policy (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/cancellation-policy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/cancellation-policy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "child-intake-form-in-spanish",
+      "titulo": "Child Intake Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/child-intake-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/child-intake-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "client-demographics-insurance-form-in-spanish",
+      "titulo": "Client Demographics Insurance Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/client-demographics-insurance-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/client-demographics-insurance-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "client-medication-log-form-in-spanish",
+      "titulo": "Client Medication Log Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/client-medication-log-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/client-medication-log-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "client-session-feedback-form-in-spanish",
+      "titulo": "Client Session Feedback Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/client-session-feedback-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/client-session-feedback-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "collateral-consent-form-in-spanish",
+      "titulo": "Collateral Consent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/collateral-consent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/collateral-consent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "couples-intake-form-in-spanish",
+      "titulo": "Couples Intake Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/couples-intake-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/couples-intake-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "couples-therapy-consent-form-in-spanish",
+      "titulo": "Couples Therapy Consent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/couples-therapy-consent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/couples-therapy-consent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "couples-weekly-checkin-form-in-spanish",
+      "titulo": "Couples Weekly Checkin Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/couples-weekly-checkin-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/couples-weekly-checkin-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "credit-card-authorization-form-in-spanish",
+      "titulo": "Credit Card Authorization Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/credit-card-authorization-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/credit-card-authorization-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "divorced-parents-consent-form-in-spanish",
+      "titulo": "Divorced Parents Consent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/divorced-parents-consent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/divorced-parents-consent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "electronic-communication-policy-in-spanish",
+      "titulo": "Electronic Communication Policy (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/electronic-communication-policy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/electronic-communication-policy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "family-therapy-consent-form-in-spanish",
+      "titulo": "Family Therapy Consent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/family-therapy-consent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/family-therapy-consent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "family-therapy-intake-form-in-spanish",
+      "titulo": "Family Therapy Intake Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/family-therapy-intake-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/family-therapy-intake-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "fee-increase-letter-in-spanish",
+      "titulo": "Fee Increase Letter (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/fee-increase-letter-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/fee-increase-letter-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "financial-agreement-fee-policy-in-spanish",
+      "titulo": "Financial Agreement Fee Policy (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/financial-agreement-fee-policy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/financial-agreement-fee-policy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "good-faith-estimate-in-spanish",
+      "titulo": "Good Faith Estimate (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/good-faith-estimate-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/good-faith-estimate-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "good-faith-estimate-notice-in-spanish",
+      "titulo": "Good Faith Estimate Notice (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/good-faith-estimate-notice-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/good-faith-estimate-notice-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "group-therapy-consent-in-spanish",
+      "titulo": "Group Therapy Consent (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/group-therapy-consent-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/group-therapy-consent-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "hipaa-release-form-in-spanish",
+      "titulo": "HIPAA Release Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/hipaa-release-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/hipaa-release-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "informed-consent-in-spanish",
+      "titulo": "Informed Consent (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/informed-consent-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/informed-consent-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "intake-form-in-spanish",
+      "titulo": "Intake Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/intake-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/intake-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "minor-consent-form-in-spanish",
+      "titulo": "Minor Consent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/minor-consent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/minor-consent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "missed-appointment-letter-in-spanish",
+      "titulo": "Missed Appointment Letter (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/missed-appointment-letter-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/missed-appointment-letter-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "no-secrets-policy-in-spanish",
+      "titulo": "No Secrets Policy (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/no-secrets-policy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/no-secrets-policy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "notice-of-nondiscrimination-in-spanish",
+      "titulo": "Notice Of Nondiscrimination (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/notice-of-nondiscrimination-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/notice-of-nondiscrimination-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "notice-of-privacy-practices-2027-in-spanish",
+      "titulo": "Notice Of Privacy Practices 2027 (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/notice-of-privacy-practices-2027-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/notice-of-privacy-practices-2027-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "out-of-network-benefits-worksheet-in-spanish",
+      "titulo": "Out Of Network Benefits Worksheet (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/out-of-network-benefits-worksheet-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/out-of-network-benefits-worksheet-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "overdose-safety-naloxone-plan-in-spanish",
+      "titulo": "Overdose Safety Naloxone Plan (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/overdose-safety-naloxone-plan-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/overdose-safety-naloxone-plan-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "parent-confidentiality-agreement-in-spanish",
+      "titulo": "Parent Confidentiality Agreement (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/parent-confidentiality-agreement-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/parent-confidentiality-agreement-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "parent-progress-update-form-in-spanish",
+      "titulo": "Parent Progress Update Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/parent-progress-update-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/parent-progress-update-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "records-request-form-in-spanish",
+      "titulo": "Records Request Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/records-request-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/records-request-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "release-of-information-in-spanish",
+      "titulo": "Release Of Information (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/release-of-information-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/release-of-information-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "revocation-of-release-of-information-in-spanish",
+      "titulo": "Revocation Of Release Of Information (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/revocation-of-release-of-information-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/revocation-of-release-of-information-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "school-counseling-consent-form-in-spanish",
+      "titulo": "School Counseling Consent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/school-counseling-consent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/school-counseling-consent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "session-recording-consent-form-in-spanish",
+      "titulo": "Session Recording Consent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/session-recording-consent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/session-recording-consent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "sliding-scale-fee-agreement-in-spanish",
+      "titulo": "Sliding Scale Fee Agreement (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/sliding-scale-fee-agreement-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/sliding-scale-fee-agreement-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "social-media-policy-form-in-spanish",
+      "titulo": "Social Media Policy Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/social-media-policy-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/social-media-policy-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "student-self-referral-form-in-spanish",
+      "titulo": "Student Self Referral Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/student-self-referral-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/student-self-referral-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "substance-use-aftercare-plan-in-spanish",
+      "titulo": "Substance Use Aftercare Plan (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/substance-use-aftercare-plan-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/substance-use-aftercare-plan-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "teacher-feedback-form-in-spanish",
+      "titulo": "Teacher Feedback Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/teacher-feedback-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/teacher-feedback-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "teen-intake-form-in-spanish",
+      "titulo": "Teen Intake Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/teen-intake-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/teen-intake-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "telehealth-consent-in-spanish",
+      "titulo": "Telehealth Consent (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/telehealth-consent-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/telehealth-consent-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "telehealth-emergency-plan-in-spanish",
+      "titulo": "Telehealth Emergency Plan (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/telehealth-emergency-plan-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/telehealth-emergency-plan-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "trauma-history-timeline-form-in-spanish",
+      "titulo": "Trauma History Timeline Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/trauma-history-timeline-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/trauma-history-timeline-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "trauma-therapy-consent-form-in-spanish",
+      "titulo": "Trauma Therapy Consent Form (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/trauma-therapy-consent-form-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/trauma-therapy-consent-form-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Formulario Clínico (Therapy Form)",
+      "categoria": "formulario",
+      "slug": "year-end-payment-statement-in-spanish",
+      "titulo": "Year End Payment Statement (Formulario en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/therapy-forms/year-end-payment-statement-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/therapy-forms/year-end-payment-statement-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "ace-questionnaire-in-spanish",
+      "titulo": "ACE Questionnaire (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/ace-questionnaire-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/ace-questionnaire-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "gad-2-in-spanish",
+      "titulo": "GAD 2 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/gad-2-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/gad-2-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "gad-7-in-spanish",
+      "titulo": "GAD 7 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/gad-7-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/gad-7-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "pc-ptsd-5-in-spanish",
+      "titulo": "PC TEPT/PTSD 5 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/pc-ptsd-5-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/pc-ptsd-5-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "pcl-5-in-spanish",
+      "titulo": "PCL 5 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/pcl-5-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/pcl-5-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "phq-15-in-spanish",
+      "titulo": "PHQ 15 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/phq-15-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-15-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "phq-2-in-spanish",
+      "titulo": "PHQ 2 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/phq-2-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-2-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "phq-4-in-spanish",
+      "titulo": "PHQ 4 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/phq-4-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-4-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "phq-8-in-spanish",
+      "titulo": "PHQ 8 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/phq-8-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-8-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "phq-9-in-spanish",
+      "titulo": "PHQ 9 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/phq-9-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-9-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "phq-a-in-spanish",
+      "titulo": "PHQ A (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/phq-a-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/phq-a-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Escala Clínica Validada (Screener)",
+      "categoria": "escala",
+      "slug": "taps-1-in-spanish",
+      "titulo": "TAPS 1 (Escala en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/screening-tools/taps-1-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/screening-tools/taps-1-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "abc-model-in-spanish",
+      "titulo": "ABC Model (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/abc-model-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/abc-model-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "acceptance-willingness-in-spanish",
+      "titulo": "Acceptance Willingness (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/acceptance-willingness-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/acceptance-willingness-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "accepts-distraction-in-spanish",
+      "titulo": "ACCEPTS Distraction (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/accepts-distraction-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/accepts-distraction-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "accumulating-positive-emotions-in-spanish",
+      "titulo": "Accumulating Positive Emotions (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/accumulating-positive-emotions-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/accumulating-positive-emotions-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "act-matrix-in-spanish",
+      "titulo": "ACT Matrix (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/act-matrix-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/act-matrix-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "activity-hierarchy-in-spanish",
+      "titulo": "Activity Hierarchy (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/activity-hierarchy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/activity-hierarchy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "activity-monitoring-in-spanish",
+      "titulo": "Activity Monitoring (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/activity-monitoring-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/activity-monitoring-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "activity-scheduling-in-spanish",
+      "titulo": "Activity Scheduling (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/activity-scheduling-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/activity-scheduling-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "acts-of-kindness-in-spanish",
+      "titulo": "Acts Of Kindness (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/acts-of-kindness-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/acts-of-kindness-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "affect-labeling-in-spanish",
+      "titulo": "Affect Labeling (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/affect-labeling-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/affect-labeling-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "agenda-setting-in-spanish",
+      "titulo": "Agenda Setting (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/agenda-setting-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/agenda-setting-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "alternate-nostril-breathing-in-spanish",
+      "titulo": "Alternate Nostril Breathing (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/alternate-nostril-breathing-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/alternate-nostril-breathing-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "applied-relaxation-in-spanish",
+      "titulo": "Applied Relaxation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/applied-relaxation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/applied-relaxation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "applied-tension-in-spanish",
+      "titulo": "Applied Tension (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/applied-tension-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/applied-tension-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "assertiveness-training-in-spanish",
+      "titulo": "Assertiveness Training (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/assertiveness-training-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/assertiveness-training-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "attention-to-experience-in-spanish",
+      "titulo": "Attention To Experience (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/attention-to-experience-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/attention-to-experience-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "attention-training-technique-in-spanish",
+      "titulo": "Attention Training Technique (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/attention-training-technique-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/attention-training-technique-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "autogenic-training-in-spanish",
+      "titulo": "Autogenic Training (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/autogenic-training-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/autogenic-training-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "avoidance-pattern-replacement-in-spanish",
+      "titulo": "Avoidance Pattern Replacement (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/avoidance-pattern-replacement-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/avoidance-pattern-replacement-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "awareness-training-in-spanish",
+      "titulo": "Awareness Training (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/awareness-training-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/awareness-training-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "behavioral-contract-in-spanish",
+      "titulo": "Behavioral Contract (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/behavioral-contract-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/behavioral-contract-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "behavioral-experiment-in-spanish",
+      "titulo": "Behavioral Experiment (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/behavioral-experiment-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/behavioral-experiment-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "behavioral-rehearsal-in-spanish",
+      "titulo": "Behavioral Rehearsal (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/behavioral-rehearsal-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/behavioral-rehearsal-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "best-possible-self-in-spanish",
+      "titulo": "Best Possible Self (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/best-possible-self-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/best-possible-self-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "body-scan-in-spanish",
+      "titulo": "Body Scan (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/body-scan-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/body-scan-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "box-breathing-in-spanish",
+      "titulo": "Box Breathing (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/box-breathing-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/box-breathing-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "build-mastery-in-spanish",
+      "titulo": "Build Mastery (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/build-mastery-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/build-mastery-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cbt-case-formulation-in-spanish",
+      "titulo": "CBT/TCC Case Formulation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cbt-case-formulation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cbt-case-formulation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "check-the-facts-in-spanish",
+      "titulo": "Check The Facts (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/check-the-facts-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/check-the-facts-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "choice-point-in-spanish",
+      "titulo": "Choice Point (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/choice-point-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/choice-point-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "clarifying-priorities-in-spanish",
+      "titulo": "Clarifying Priorities (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/clarifying-priorities-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/clarifying-priorities-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cognitive-defusion-in-spanish",
+      "titulo": "Cognitive Defusion (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-defusion-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-defusion-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cognitive-reappraisal-in-spanish",
+      "titulo": "Cognitive Reappraisal (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-reappraisal-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-reappraisal-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cognitive-restructuring-in-spanish",
+      "titulo": "Cognitive Restructuring (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-restructuring-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-restructuring-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cognitive-therapy-insomnia-in-spanish",
+      "titulo": "Cognitive Therapy Insomnia (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-therapy-insomnia-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-therapy-insomnia-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cognitive-triangle-in-spanish",
+      "titulo": "Cognitive Triangle (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-triangle-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cognitive-triangle-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "commitment-device-in-spanish",
+      "titulo": "Commitment Device (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/commitment-device-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/commitment-device-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "committed-action-in-spanish",
+      "titulo": "Committed Action (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/committed-action-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/committed-action-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "communication-skills-training-in-spanish",
+      "titulo": "Communication Skills Training (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/communication-skills-training-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/communication-skills-training-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "compassion-focused-therapy-in-spanish",
+      "titulo": "Compassion Focused Therapy (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/compassion-focused-therapy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/compassion-focused-therapy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "competing-response-in-spanish",
+      "titulo": "Competing Response (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/competing-response-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/competing-response-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "constructive-worry-in-spanish",
+      "titulo": "Constructive Worry (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/constructive-worry-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/constructive-worry-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "continuum-technique-in-spanish",
+      "titulo": "Continuum Technique (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/continuum-technique-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/continuum-technique-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cope-ahead-in-spanish",
+      "titulo": "Cope Ahead (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cope-ahead-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cope-ahead-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "coping-cards-in-spanish",
+      "titulo": "Coping Cards (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/coping-cards-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/coping-cards-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "core-beliefs-in-spanish",
+      "titulo": "Core Beliefs (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/core-beliefs-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/core-beliefs-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "corrective-feedback-in-spanish",
+      "titulo": "Corrective Feedback (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/corrective-feedback-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/corrective-feedback-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cost-benefit-analysis-in-spanish",
+      "titulo": "Cost Benefit Analysis (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cost-benefit-analysis-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cost-benefit-analysis-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cue-controlled-relaxation-in-spanish",
+      "titulo": "Cue Controlled Relaxation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cue-controlled-relaxation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cue-controlled-relaxation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "cyclic-sighing-in-spanish",
+      "titulo": "Cyclic Sighing (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/cyclic-sighing-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/cyclic-sighing-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "dbt-problem-solving-in-spanish",
+      "titulo": "DBT Problem Solving (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/dbt-problem-solving-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/dbt-problem-solving-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "dear-man-in-spanish",
+      "titulo": "DEAR MAN (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/dear-man-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/dear-man-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "decatastrophizing-in-spanish",
+      "titulo": "Decatastrophizing (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/decatastrophizing-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/decatastrophizing-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "decoupling-in-spanish",
+      "titulo": "Decoupling (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/decoupling-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/decoupling-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "detached-mindfulness-in-spanish",
+      "titulo": "Detached Mindfulness (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/detached-mindfulness-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/detached-mindfulness-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "diaphragmatic-breathing-in-spanish",
+      "titulo": "Diaphragmatic Breathing (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/diaphragmatic-breathing-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/diaphragmatic-breathing-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "dime-game-in-spanish",
+      "titulo": "Dime Game (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/dime-game-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/dime-game-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "disputing-irrational-beliefs-in-spanish",
+      "titulo": "Disputing Irrational Beliefs (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/disputing-irrational-beliefs-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/disputing-irrational-beliefs-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "double-standard-technique-in-spanish",
+      "titulo": "Double Standard Technique (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/double-standard-technique-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/double-standard-technique-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "downward-arrow-in-spanish",
+      "titulo": "Downward Arrow (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/downward-arrow-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/downward-arrow-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "examining-the-evidence-in-spanish",
+      "titulo": "Examining The Evidence (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/examining-the-evidence-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/examining-the-evidence-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "expressive-writing-in-spanish",
+      "titulo": "Expressive Writing (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/expressive-writing-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/expressive-writing-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "fast-skills-in-spanish",
+      "titulo": "FAST Skills (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/fast-skills-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/fast-skills-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "fear-hierarchy-in-spanish",
+      "titulo": "Fear Hierarchy (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/fear-hierarchy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/fear-hierarchy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "frustration-tolerance-in-spanish",
+      "titulo": "Frustration Tolerance (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/frustration-tolerance-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/frustration-tolerance-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "functional-analysis-in-spanish",
+      "titulo": "Functional Analysis (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/functional-analysis-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/functional-analysis-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "give-skills-in-spanish",
+      "titulo": "GIVE Skills (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/give-skills-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/give-skills-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "graded-exposure-in-spanish",
+      "titulo": "Graded Exposure (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/graded-exposure-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/graded-exposure-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "graded-task-assignment-in-spanish",
+      "titulo": "Graded Task Assignment (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/graded-task-assignment-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/graded-task-assignment-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "gratitude-letter-in-spanish",
+      "titulo": "Gratitude Letter (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/gratitude-letter-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/gratitude-letter-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "grounding-54321-in-spanish",
+      "titulo": "Grounding 54321 (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/grounding-54321-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/grounding-54321-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "guided-discovery-in-spanish",
+      "titulo": "Guided Discovery (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/guided-discovery-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/guided-discovery-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "guided-imagery-in-spanish",
+      "titulo": "Guided Imagery (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/guided-imagery-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/guided-imagery-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "habit-stacking-in-spanish",
+      "titulo": "Habit Stacking (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/habit-stacking-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/habit-stacking-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "half-smiling-in-spanish",
+      "titulo": "Half Smiling (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/half-smiling-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/half-smiling-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "homework-assignments-in-spanish",
+      "titulo": "Homework Assignments (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/homework-assignments-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/homework-assignments-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "identifying-cognitive-distortions-in-spanish",
+      "titulo": "Identifying Cognitive Distortions (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/identifying-cognitive-distortions-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/identifying-cognitive-distortions-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "imagery-distraction-in-spanish",
+      "titulo": "Imagery Distraction (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/imagery-distraction-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/imagery-distraction-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "implementation-intentions-in-spanish",
+      "titulo": "Implementation Intentions (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/implementation-intentions-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/implementation-intentions-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "improve-the-moment-in-spanish",
+      "titulo": "IMPROVE The Moment (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/improve-the-moment-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/improve-the-moment-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "in-vivo-exposure-in-spanish",
+      "titulo": "In Vivo Exposure (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/in-vivo-exposure-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/in-vivo-exposure-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "leaves-on-a-stream-in-spanish",
+      "titulo": "Leaves On A Stream (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/leaves-on-a-stream-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/leaves-on-a-stream-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "loving-kindness-meditation-in-spanish",
+      "titulo": "Loving Kindness Meditation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/loving-kindness-meditation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/loving-kindness-meditation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "mastery-and-pleasure-in-spanish",
+      "titulo": "Mastery And Pleasure (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/mastery-and-pleasure-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mastery-and-pleasure-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "mental-contrasting-in-spanish",
+      "titulo": "Mental Contrasting (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/mental-contrasting-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mental-contrasting-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "mindful-breathing-in-spanish",
+      "titulo": "Mindful Breathing (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/mindful-breathing-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mindful-breathing-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "mindful-eating-in-spanish",
+      "titulo": "Mindful Eating (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/mindful-eating-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mindful-eating-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "mindful-walking-in-spanish",
+      "titulo": "Mindful Walking (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/mindful-walking-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mindful-walking-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "mindfulness-how-skills-in-spanish",
+      "titulo": "Mindfulness How Skills (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/mindfulness-how-skills-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mindfulness-how-skills-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "mindfulness-of-current-thoughts-in-spanish",
+      "titulo": "Mindfulness Of Current Thoughts (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/mindfulness-of-current-thoughts-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mindfulness-of-current-thoughts-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "mindfulness-of-emotions-in-spanish",
+      "titulo": "Mindfulness Of Emotions (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/mindfulness-of-emotions-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mindfulness-of-emotions-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "mindfulness-of-others-in-spanish",
+      "titulo": "Mindfulness Of Others (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/mindfulness-of-others-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/mindfulness-of-others-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "model-of-emotions-in-spanish",
+      "titulo": "Model Of Emotions (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/model-of-emotions-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/model-of-emotions-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "modeling-in-spanish",
+      "titulo": "Modeling (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/modeling-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/modeling-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "myths-about-emotions-in-spanish",
+      "titulo": "Myths About Emotions (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/myths-about-emotions-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/myths-about-emotions-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "noting-practice-in-spanish",
+      "titulo": "Noting Practice (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/noting-practice-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/noting-practice-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "observe-describe-participate-in-spanish",
+      "titulo": "Observe Describe Participate (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/observe-describe-participate-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/observe-describe-participate-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "open-awareness-meditation-in-spanish",
+      "titulo": "Open Awareness Meditation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/open-awareness-meditation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/open-awareness-meditation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "opposite-action-in-spanish",
+      "titulo": "Opposite Action (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/opposite-action-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/opposite-action-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "paradoxical-intention-in-spanish",
+      "titulo": "Paradoxical Intention (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/paradoxical-intention-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/paradoxical-intention-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "participant-modeling-in-spanish",
+      "titulo": "Participant Modeling (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/participant-modeling-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/participant-modeling-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "passengers-on-the-bus-in-spanish",
+      "titulo": "Passengers On The Bus (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/passengers-on-the-bus-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/passengers-on-the-bus-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "pleasant-events-scheduling-in-spanish",
+      "titulo": "Pleasant Events Scheduling (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/pleasant-events-scheduling-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/pleasant-events-scheduling-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "please-skills-in-spanish",
+      "titulo": "PLEASE Skills (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/please-skills-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/please-skills-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "positive-data-log-in-spanish",
+      "titulo": "Positive Data Log (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/positive-data-log-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/positive-data-log-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "premack-principle-in-spanish",
+      "titulo": "Premack Principle (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/premack-principle-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/premack-principle-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "present-moment-contact-in-spanish",
+      "titulo": "Present Moment Contact (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/present-moment-contact-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/present-moment-contact-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "problem-solving-therapy-in-spanish",
+      "titulo": "Problem Solving Therapy (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/problem-solving-therapy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/problem-solving-therapy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "progressive-muscle-relaxation-in-spanish",
+      "titulo": "Progressive Muscle Relaxation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/progressive-muscle-relaxation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/progressive-muscle-relaxation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "pros-and-cons-in-spanish",
+      "titulo": "Pros And Cons (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/pros-and-cons-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/pros-and-cons-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "psychoeducation-in-spanish",
+      "titulo": "Psychoeducation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/psychoeducation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/psychoeducation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "radical-acceptance-in-spanish",
+      "titulo": "Radical Acceptance (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/radical-acceptance-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/radical-acceptance-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "rain-technique-in-spanish",
+      "titulo": "Rain Technique (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/rain-technique-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/rain-technique-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "rational-coping-statements-in-spanish",
+      "titulo": "Rational Coping Statements (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/rational-coping-statements-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/rational-coping-statements-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "rational-emotive-imagery-in-spanish",
+      "titulo": "Rational Emotive Imagery (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/rational-emotive-imagery-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/rational-emotive-imagery-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "reattribution-in-spanish",
+      "titulo": "Reattribution (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/reattribution-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/reattribution-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "refusal-skills-training-in-spanish",
+      "titulo": "Refusal Skills Training (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/refusal-skills-training-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/refusal-skills-training-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "relapse-prevention-in-spanish",
+      "titulo": "Relapse Prevention (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/relapse-prevention-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/relapse-prevention-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "resonant-breathing-in-spanish",
+      "titulo": "Resonant Breathing (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/resonant-breathing-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/resonant-breathing-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "responsibility-pie-in-spanish",
+      "titulo": "Responsibility Pie (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/responsibility-pie-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/responsibility-pie-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "routine-regulation-in-spanish",
+      "titulo": "Routine Regulation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/routine-regulation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/routine-regulation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "safety-behavior-fading-in-spanish",
+      "titulo": "Safety Behavior Fading (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/safety-behavior-fading-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/safety-behavior-fading-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "savoring-in-spanish",
+      "titulo": "Savoring (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/savoring-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/savoring-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "self-as-context-in-spanish",
+      "titulo": "Self As Context (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/self-as-context-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/self-as-context-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "self-compassion-break-in-spanish",
+      "titulo": "Self Compassion Break (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/self-compassion-break-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/self-compassion-break-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "self-distancing-in-spanish",
+      "titulo": "Self Distancing (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/self-distancing-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/self-distancing-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "self-monitoring-in-spanish",
+      "titulo": "Self Monitoring (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/self-monitoring-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/self-monitoring-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "self-soothe-in-spanish",
+      "titulo": "Self Soothe (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/self-soothe-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/self-soothe-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "self-validation-in-spanish",
+      "titulo": "Self Validation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/self-validation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/self-validation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "shame-attacking-exercises-in-spanish",
+      "titulo": "Shame Attacking Exercises (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/shame-attacking-exercises-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/shame-attacking-exercises-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "signature-strengths-in-spanish",
+      "titulo": "Signature Strengths (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/signature-strengths-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/signature-strengths-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "sleep-compression-therapy-in-spanish",
+      "titulo": "Sleep Compression Therapy (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/sleep-compression-therapy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/sleep-compression-therapy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "sleep-diary-in-spanish",
+      "titulo": "Sleep Diary (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/sleep-diary-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/sleep-diary-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "sleep-hygiene-in-spanish",
+      "titulo": "Sleep Hygiene (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/sleep-hygiene-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/sleep-hygiene-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "sleep-restriction-therapy-in-spanish",
+      "titulo": "Sleep Restriction Therapy (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/sleep-restriction-therapy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/sleep-restriction-therapy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "smart-goal-setting-in-spanish",
+      "titulo": "Smart Goal Setting (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/smart-goal-setting-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/smart-goal-setting-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "social-perception-training-in-spanish",
+      "titulo": "Social Perception Training (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/social-perception-training-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/social-perception-training-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "social-skills-coaching-in-spanish",
+      "titulo": "Social Skills Coaching (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/social-skills-coaching-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/social-skills-coaching-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "social-skills-training-in-spanish",
+      "titulo": "Social Skills Training (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/social-skills-training-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/social-skills-training-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "socratic-questioning-in-spanish",
+      "titulo": "Socratic Questioning (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/socratic-questioning-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/socratic-questioning-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "stimulus-control-in-spanish",
+      "titulo": "Stimulus Control (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/stimulus-control-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/stimulus-control-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "stimulus-control-therapy-in-spanish",
+      "titulo": "Stimulus Control Therapy (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/stimulus-control-therapy-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/stimulus-control-therapy-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "stop-practice-in-spanish",
+      "titulo": "STOP Practice (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/stop-practice-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/stop-practice-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "stop-skill-in-spanish",
+      "titulo": "STOP Skill (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/stop-skill-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/stop-skill-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "systematic-desensitization-in-spanish",
+      "titulo": "Systematic Desensitization (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/systematic-desensitization-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/systematic-desensitization-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "temptation-bundling-in-spanish",
+      "titulo": "Temptation Bundling (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/temptation-bundling-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/temptation-bundling-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "thought-record-in-spanish",
+      "titulo": "Thought Record (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/thought-record-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/thought-record-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "three-good-things-in-spanish",
+      "titulo": "Three Good Things (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/three-good-things-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/three-good-things-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "three-minute-breathing-space-in-spanish",
+      "titulo": "Three Minute Breathing Space (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/three-minute-breathing-space-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/three-minute-breathing-space-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "turning-the-mind-in-spanish",
+      "titulo": "Turning The Mind (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/turning-the-mind-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/turning-the-mind-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "unconditional-self-acceptance-in-spanish",
+      "titulo": "Unconditional Self Acceptance (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/unconditional-self-acceptance-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/unconditional-self-acceptance-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "validating-others-in-spanish",
+      "titulo": "Validating Others (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/validating-others-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/validating-others-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "values-based-activation-in-spanish",
+      "titulo": "Values Based Activation (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/values-based-activation-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/values-based-activation-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "values-clarification-in-spanish",
+      "titulo": "Values Clarification (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/values-clarification-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/values-clarification-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "video-feedback-in-spanish",
+      "titulo": "Video Feedback (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/video-feedback-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/video-feedback-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "walking-the-middle-path-in-spanish",
+      "titulo": "Walking The Middle Path (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/walking-the-middle-path-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/walking-the-middle-path-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "willingness-vs-willfulness-in-spanish",
+      "titulo": "Willingness Vs Willfulness (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/willingness-vs-willfulness-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/willingness-vs-willfulness-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "wise-mind-in-spanish",
+      "titulo": "Wise Mind (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/wise-mind-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/wise-mind-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    },
+    {
+      "tipo": "Hoja de Trabajo (Worksheet)",
+      "categoria": "hoja",
+      "slug": "worry-postponement-in-spanish",
+      "titulo": "Worry Postponement (Hoja de Trabajo en Español)",
+      "pagina_url": "https://behavioraltherapytechniques.com/worksheets/worry-postponement-in-spanish",
+      "pdf_url": "https://behavioraltherapytechniques.com/worksheets/worry-postponement-in-spanish.pdf",
+      "idioma": "es",
+      "licencia": "Acceso gratuito para uso clínico y educativo"
+    }
+  ]
+}
