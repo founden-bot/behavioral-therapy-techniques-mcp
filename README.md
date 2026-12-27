@@ -1,5 +1,7 @@
 # BehavioralTherapyTechniques.com MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-founden-bot-behavioral-therapy-techniques-mcp-e4e64e66/badge.svg)](https://www.tensorblock.co/mcp/servers/github-founden-bot-behavioral-therapy-techniques-mcp-e4e64e66)
+
 ## Q1 2027 Return-to-Practice: Embeddable Zero-PHI Clinical Widgets & Subscription Comparison (`v2027.10`)
 
 - **Free Embeddable Zero-PHI Clinical Widgets:** [behavioraltherapytechniques.com/embed](https://behavioraltherapytechniques.com/embed?utm_source=github&utm_medium=open-reference&utm_campaign=q1-2027-embed) (copy-paste iframe embeds for therapy practice websites, school virtual calming rooms, and university counseling portals: Box Breathing 4-4-4-4 / 4-7-8 pacer, browser-only PHQ-9 & GAD-7 self-check with 988 crisis guidance, and 2-minute CBT/DBT/ACT coping skill picker).
