@@ -1,5 +1,13 @@
 # BehavioralTherapyTechniques.com MCP Server
 
+## 2027 New Year Clinical Reset & Therapy Worksheet Kit (`v2027.11`)
+
+- **Interactive 30-Resource Finder (GitHub Pages):** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/new-year-2027/
+- **Permanent DataCite DOI (CERN Zenodo, CC BY 4.0):** [10.5281/zenodo.25676525](https://zenodo.org/records/25676525) (3-page house-styled PDF, CSV, JSON)
+- **Remote Streamable HTTP MCP (`v1.5.0`, 8 read-only tools, no auth):** `https://behavioraltherapytechniques.com/api/mcp` ([Agent Card](https://behavioraltherapytechniques.com/.well-known/agent-card.json) | [MCP Discovery](https://behavioraltherapytechniques.com/.well-known/mcp.json) | [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=behavioraltherapytechniques))
+- **Behavior Technician (RBT) Exam Prep & Bound Paperback:** [behavioraltherapytechniques.com/rbt-practice/book](https://behavioraltherapytechniques.com/rbt-practice/book?utm_source=github&utm_medium=open-reference&utm_campaign=2027-new-year-reset) (Amazon ASIN `B0HXXQPCNZ`)
+
+
 ## Q1 2027 Return-to-Practice: Embeddable Zero-PHI Clinical Widgets & Subscription Comparison (`v2027.10`)
 
 - **Free Embeddable Zero-PHI Clinical Widgets:** [behavioraltherapytechniques.com/embed](https://behavioraltherapytechniques.com/embed?utm_source=github&utm_medium=open-reference&utm_campaign=q1-2027-embed) (copy-paste iframe embeds for therapy practice websites, school virtual calming rooms, and university counseling portals: Box Breathing 4-4-4-4 / 4-7-8 pacer, browser-only PHQ-9 & GAD-7 self-check with 988 crisis guidance, and 2-minute CBT/DBT/ACT coping skill picker).
