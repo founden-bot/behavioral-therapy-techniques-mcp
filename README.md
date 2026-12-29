@@ -257,7 +257,7 @@ Import 6 open-licensed (CC BY 4.0) IMS Common Cartridge 1.1 (`.imscc`) modules d
 New free resources for January 2-5 clinical, ABA, and K-12 school counseling teams:
 - [2027 ABA CPT Codes Guide, Cheat Sheet & 10 Session Notes](https://behavioraltherapytechniques.com/aba-cpt-codes) (effective January 1, 2027: new codes 97173, 97180, 97148, 97149, 97159, 97160; retired 0362T/0373T; updated 97155)
 - [Section 504 Plan Accommodations by Condition (128 Supports)](https://behavioraltherapytechniques.com/504-plan-accommodations) and [IEP Counseling Goals](https://behavioraltherapytechniques.com/iep-counseling-goals)
-- [Rolling-Admission IOP Group Therapy Curriculum](https://behavioraltherapytechniques.com/iop-group-therapy-curriculum) and [12 Free Fillable Completion Certificates](https://behavioraltherapytechniques.com/certificate-of-completion-templates)
+- [Rolling-Admission IOP Group Therapy Curriculum](https://behavioraltherapytechniques.com/iop-curriculum) and [12 Free Fillable Completion Certificates](https://behavioraltherapytechniques.com/certificate-of-completion-templates)
 - [12 Free Written Practice Policies in Word](https://behavioraltherapytechniques.com/practice-policies)
 - [Interactive Open Reference Page (GitHub Pages)](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/2027-aba-cpt-and-school-504-toolkit.html)
 
