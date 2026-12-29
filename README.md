@@ -251,3 +251,18 @@ Import 6 open-licensed (CC BY 4.0) IMS Common Cartridge 1.1 (`.imscc`) modules d
 ## Q1 2027 Group Practice & Clinical Director Kit
 
 - **Q1 2027 Group Practice & Clinical Director Kit (PDF, CSV, JSON):** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/group-practice/ (paired with [Practice & Team Licensing](https://behavioraltherapytechniques.com/for-practices) and [2027 Client Paperwork Checklist](https://behavioraltherapytechniques.com/new-year-client-paperwork))
+
+## January 2027 Return-to-Practice Toolkit & Guarded Annual Membership (7-Day Free Trial)
+
+New free resources for January 2-5 clinical, ABA, and K-12 school counseling teams:
+- [2027 ABA CPT Codes Guide, Cheat Sheet & 10 Session Notes](https://behavioraltherapytechniques.com/aba-cpt-codes) (effective January 1, 2027: new codes 97173, 97180, 97148, 97149, 97159, 97160; retired 0362T/0373T; updated 97155)
+- [Section 504 Plan Accommodations by Condition (128 Supports)](https://behavioraltherapytechniques.com/504-plan-accommodations) and [IEP Counseling Goals](https://behavioraltherapytechniques.com/iep-counseling-goals)
+- [Rolling-Admission IOP Group Therapy Curriculum](https://behavioraltherapytechniques.com/iop-group-therapy-curriculum) and [12 Free Fillable Completion Certificates](https://behavioraltherapytechniques.com/certificate-of-completion-templates)
+- [12 Free Written Practice Policies in Word](https://behavioraltherapytechniques.com/practice-policies)
+- [Interactive Open Reference Page (GitHub Pages)](https://founden-bot.github.io/behavioral-therapy-techniques-mcp/2027-aba-cpt-and-school-504-toolkit.html)
+
+Start a 7-day free trial ($0 today) for clinic-branded fillable PDFs, unlimited zero-PHI client links, and AI SOAP/DAP/BIRP progress note drafting:
+- [Solo Clinician Pro](https://behavioraltherapytechniques.com/membership?tier=solo#solo-plan): $69 first-year intro through January 31, 2027 (renews at $99/yr)
+- [Clinic Team, 5 Seats](https://behavioraltherapytechniques.com/membership?tier=team_5#solo-plan): $249/yr ($4.15/clinician/mo)
+- [Practice Network & School, 20 Seats](https://behavioraltherapytechniques.com/membership?tier=network_20#solo-plan): $499/yr ($2.08/clinician/mo)
+- [Group Practices & Schools Purchasing Hub](https://behavioraltherapytechniques.com/for-practices): instant PDF quotes, signed Form W-9, and Net-30 PO invoicing
