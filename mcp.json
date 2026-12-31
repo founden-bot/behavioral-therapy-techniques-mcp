@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "behavioral-therapy-techniques": {
+      "type": "http",
+      "url": "https://behavioraltherapytechniques.com/api/mcp/connect"
+    }
+  }
+}
