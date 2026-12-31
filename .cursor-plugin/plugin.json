@@ -1,0 +1,31 @@
+{
+  "name": "behavioral-therapy-techniques",
+  "displayName": "BehavioralTherapyTechniques.com",
+  "version": "1.5.0",
+  "description": "Free clinical worksheet, workbook, CPT/SMART plan, screening tool, and evidence-brief finder for therapists, counselors, and educators via OAuth 2.1 Streamable HTTP MCP.",
+  "author": {
+    "name": "BehavioralTherapyTechniques.com (O-mega Enterprise, Inc.)",
+    "email": "hello@behavioraltherapytechniques.com"
+  },
+  "homepage": "https://behavioraltherapytechniques.com",
+  "repository": "https://github.com/founden-bot/behavioral-therapy-techniques-mcp",
+  "license": "MIT",
+  "keywords": [
+    "therapy",
+    "cbt",
+    "dbt",
+    "act",
+    "erp",
+    "clinical-worksheets",
+    "mental-health",
+    "psychotherapy",
+    "treatment-plans",
+    "progress-notes",
+    "mcp",
+    "oauth",
+    "grok",
+    "cursor"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
