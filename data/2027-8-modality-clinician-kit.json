@@ -1,0 +1,235 @@
+{
+  "schema_version": "2027.1",
+  "title": "2027 Outpatient Clinician 8-Modality Documentation & Session Activity Reference Kit",
+  "publisher": "BehavioralTherapyTechniques.com (O-mega Enterprise, Inc.)",
+  "published_at": "2027-01-02",
+  "license": "CC BY 4.0",
+  "total_modalities": 8,
+  "total_exercises": 124,
+  "total_finished_notes": 24,
+  "packs_and_licenses": {
+    "single_word_template": {
+      "price_usd": 9,
+      "billing": "one-time",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms"
+    },
+    "complete_fillable_library": {
+      "price_usd": 12,
+      "billing": "one-time",
+      "url": "https://behavioraltherapytechniques.com/library"
+    },
+    "practice_kit_solo": {
+      "price_usd": 39,
+      "billing": "one-time",
+      "includes": "All fillable PDFs + editable Word (.docx) clinical templates with practice header",
+      "url": "https://behavioraltherapytechniques.com/practice-kit"
+    },
+    "clinic_5_seat_license": {
+      "price_usd": 149,
+      "billing": "one-time",
+      "includes": "Practice-wide commercial rights for up to 5 clinicians (card or Net-30 PO)",
+      "url": "https://behavioraltherapytechniques.com/for-practices"
+    },
+    "practice_unlimited_license": {
+      "price_usd": 349,
+      "billing": "one-time",
+      "includes": "Unlimited clinician commercial license across one organization (card or Net-30 PO)",
+      "url": "https://behavioraltherapytechniques.com/for-practices"
+    },
+    "solo_pro_membership": {
+      "price_usd_year": 99,
+      "trial_days": 7,
+      "url": "https://behavioraltherapytechniques.com/membership?tier=solo"
+    },
+    "clinic_team_5_membership": {
+      "price_usd_year": 249,
+      "trial_days": 7,
+      "url": "https://behavioraltherapytechniques.com/membership?tier=team_5"
+    },
+    "practice_network_20_membership": {
+      "price_usd_year": 499,
+      "trial_days": 7,
+      "url": "https://behavioraltherapytechniques.com/membership?tier=network_20"
+    }
+  },
+  "modalities": [
+    {
+      "slug": "ifs",
+      "name": "Internal Family Systems (IFS) Parts Mapping",
+      "exercises": 15,
+      "protocol": "6 Fs Protocol & 8 Cs of Self",
+      "hub": "/ifs-parts-mapping",
+      "pdf": "/ifs-parts-mapping.pdf",
+      "plan": "/treatment-plans/ifs-therapy",
+      "forms": [
+        "/therapy-forms/ifs-intake-form",
+        "/therapy-forms/ifs-progress-note"
+      ],
+      "audience": "Trauma-informed outpatient therapists, LCSWs, LPCs, LMFTs, clinical supervisors",
+      "highlights": "15 parts mapping and unblending exercises across Managers, Firefighters, Exiles, and Self-Energy; 3 audit-ready clinical progress note examples.",
+      "hub_url": "https://behavioraltherapytechniques.com/ifs-parts-mapping",
+      "pdf_url": "https://behavioraltherapytechniques.com/ifs-parts-mapping.pdf",
+      "treatment_plan_url": "https://behavioraltherapytechniques.com/treatment-plans/ifs-therapy",
+      "form_urls": [
+        "https://behavioraltherapytechniques.com/therapy-forms/ifs-intake-form",
+        "https://behavioraltherapytechniques.com/therapy-forms/ifs-progress-note"
+      ]
+    },
+    {
+      "slug": "somatic",
+      "name": "Somatic & Polyvagal Therapy Activities",
+      "exercises": 16,
+      "protocol": "Autonomic Ladder (Ventral, Sympathetic, Dorsal)",
+      "hub": "/somatic-therapy-activities",
+      "pdf": "/somatic-therapy-activities.pdf",
+      "plan": "/treatment-plans/somatic-therapy",
+      "forms": [
+        "/therapy-forms/somatic-therapy-intake-form",
+        "/therapy-forms/somatic-therapy-progress-note"
+      ],
+      "audience": "Trauma clinicians, telehealth therapists, group-practice clinicians",
+      "highlights": "16 non-touch somatic regulation exercises sorted by autonomic state and setting; Autonomic Ladder map; 3 audit-ready clinical notes.",
+      "hub_url": "https://behavioraltherapytechniques.com/somatic-therapy-activities",
+      "pdf_url": "https://behavioraltherapytechniques.com/somatic-therapy-activities.pdf",
+      "treatment_plan_url": "https://behavioraltherapytechniques.com/treatment-plans/somatic-therapy",
+      "form_urls": [
+        "https://behavioraltherapytechniques.com/therapy-forms/somatic-therapy-intake-form",
+        "https://behavioraltherapytechniques.com/therapy-forms/somatic-therapy-progress-note"
+      ]
+    },
+    {
+      "slug": "motivational-interviewing",
+      "name": "Motivational Interviewing (MI) Activities",
+      "exercises": 16,
+      "protocol": "OARS & DARN-CAT Change Talk",
+      "hub": "/motivational-interviewing-activities",
+      "pdf": "/motivational-interviewing-activities.pdf",
+      "plan": "/treatment-plans/motivational-interviewing",
+      "forms": [
+        "/therapy-forms/motivational-interviewing-intake-form",
+        "/therapy-forms/motivational-interviewing-progress-note"
+      ],
+      "audience": "SUD/IOP counselors, behavioral health clinics, outpatient therapists",
+      "highlights": "16 exercises across Engaging, Focusing, Evoking, and Planning; OARS & DARN-CAT guide; 3 audit-ready clinical progress notes.",
+      "hub_url": "https://behavioraltherapytechniques.com/motivational-interviewing-activities",
+      "pdf_url": "https://behavioraltherapytechniques.com/motivational-interviewing-activities.pdf",
+      "treatment_plan_url": "https://behavioraltherapytechniques.com/treatment-plans/motivational-interviewing",
+      "form_urls": [
+        "https://behavioraltherapytechniques.com/therapy-forms/motivational-interviewing-intake-form",
+        "https://behavioraltherapytechniques.com/therapy-forms/motivational-interviewing-progress-note"
+      ]
+    },
+    {
+      "slug": "solution-focused",
+      "name": "Solution-Focused Brief Therapy (SFBT)",
+      "exercises": 15,
+      "protocol": "Miracle Question, Exceptions, Scaling & EARS",
+      "hub": "/solution-focused-therapy-activities",
+      "pdf": "/solution-focused-therapy-activities.pdf",
+      "plan": "/treatment-plans/solution-focused-therapy",
+      "forms": [
+        "/therapy-forms/sfbt-intake-form",
+        "/therapy-forms/sfbt-progress-note"
+      ],
+      "audience": "School counselors, brief-therapy clinics, EAP clinicians, social workers",
+      "highlights": "15 SFBT exercises across Miracle Question, Exceptions, Scaling, and Coping questions; EARS protocol; 3 audit-ready clinical notes.",
+      "hub_url": "https://behavioraltherapytechniques.com/solution-focused-therapy-activities",
+      "pdf_url": "https://behavioraltherapytechniques.com/solution-focused-therapy-activities.pdf",
+      "treatment_plan_url": "https://behavioraltherapytechniques.com/treatment-plans/solution-focused-therapy",
+      "form_urls": [
+        "https://behavioraltherapytechniques.com/therapy-forms/sfbt-intake-form",
+        "https://behavioraltherapytechniques.com/therapy-forms/sfbt-progress-note"
+      ]
+    },
+    {
+      "slug": "narrative",
+      "name": "Narrative Therapy Activities & Maps",
+      "exercises": 15,
+      "protocol": "Externalizing, Unique Outcomes & Tree of Life",
+      "hub": "/narrative-therapy-activities",
+      "pdf": "/narrative-therapy-activities.pdf",
+      "plan": "/treatment-plans/narrative-therapy",
+      "forms": [
+        "/therapy-forms/narrative-therapy-intake-form",
+        "/therapy-forms/narrative-therapy-progress-note"
+      ],
+      "audience": "Outpatient therapists, youth/family counselors, community mental health",
+      "highlights": "15 Narrative Therapy exercises covering Externalizing, Unique Outcomes, Tree of Life, and Therapeutic Letters; 4 clinical maps; 3 notes.",
+      "hub_url": "https://behavioraltherapytechniques.com/narrative-therapy-activities",
+      "pdf_url": "https://behavioraltherapytechniques.com/narrative-therapy-activities.pdf",
+      "treatment_plan_url": "https://behavioraltherapytechniques.com/treatment-plans/narrative-therapy",
+      "form_urls": [
+        "https://behavioraltherapytechniques.com/therapy-forms/narrative-therapy-intake-form",
+        "https://behavioraltherapytechniques.com/therapy-forms/narrative-therapy-progress-note"
+      ]
+    },
+    {
+      "slug": "couples",
+      "name": "Couples Therapy (Gottman & EFT)",
+      "exercises": 16,
+      "protocol": "Four Horsemen Antidotes & EFT Cycle Mapping",
+      "hub": "/couples-therapy-activities",
+      "pdf": "/couples-therapy-activities.pdf",
+      "plan": "/treatment-plans/couples-therapy",
+      "forms": [
+        "/therapy-forms/couples-relationship-assessment",
+        "/therapy-forms/couples-conflict-repair-plan",
+        "/therapy-forms/couples-family-progress-note"
+      ],
+      "audience": "LMFTs, couples therapists, private-practice clinicians billing CPT 90847",
+      "highlights": "16 Gottman and EFT couples exercises; Relationship Assessment; Conflict Time-Out & Repair Plan; 3 finished CPT 90847 clinical notes.",
+      "hub_url": "https://behavioraltherapytechniques.com/couples-therapy-activities",
+      "pdf_url": "https://behavioraltherapytechniques.com/couples-therapy-activities.pdf",
+      "treatment_plan_url": "https://behavioraltherapytechniques.com/treatment-plans/couples-therapy",
+      "form_urls": [
+        "https://behavioraltherapytechniques.com/therapy-forms/couples-relationship-assessment",
+        "https://behavioraltherapytechniques.com/therapy-forms/couples-conflict-repair-plan",
+        "https://behavioraltherapytechniques.com/therapy-forms/couples-family-progress-note"
+      ]
+    },
+    {
+      "slug": "grief",
+      "name": "Grief & Bereavement Counseling",
+      "exercises": 15,
+      "protocol": "Dual Process Model & Continuing Bonds",
+      "hub": "/grief-therapy-activities",
+      "pdf": "/grief-therapy-activities.pdf",
+      "plan": "/treatment-plans/grief-and-loss",
+      "forms": [
+        "/therapy-forms/grief-counseling-intake-form",
+        "/therapy-forms/grief-counseling-progress-note"
+      ],
+      "audience": "Hospice/bereavement counselors, outpatient therapists, medical social workers",
+      "highlights": "15 grief and bereavement exercises grounded in the Dual Process Model; fillable Grief Intake & Progress Note; 3 audit-ready clinical notes.",
+      "hub_url": "https://behavioraltherapytechniques.com/grief-therapy-activities",
+      "pdf_url": "https://behavioraltherapytechniques.com/grief-therapy-activities.pdf",
+      "treatment_plan_url": "https://behavioraltherapytechniques.com/treatment-plans/grief-and-loss",
+      "form_urls": [
+        "https://behavioraltherapytechniques.com/therapy-forms/grief-counseling-intake-form",
+        "https://behavioraltherapytechniques.com/therapy-forms/grief-counseling-progress-note"
+      ]
+    },
+    {
+      "slug": "adult-adhd-ef",
+      "name": "Adult Executive Functioning & ADHD",
+      "exercises": 16,
+      "protocol": "CBT-ADHD & 6 Daily Executive Scaffolds",
+      "hub": "/executive-functioning-activities-for-adults",
+      "pdf": "/executive-functioning-activities-for-adults.pdf",
+      "plan": "/treatment-plans/adhd",
+      "forms": [
+        "/therapy-forms/adult-adhd-executive-functioning-intake-form",
+        "/therapy-forms/adult-adhd-progress-note"
+      ],
+      "audience": "Adult ADHD therapists, college counseling centers, outpatient clinics",
+      "highlights": "16 CBT-ADHD executive functioning exercises and 6 daily scaffolds; Adult ADHD Intake & Progress Note; 3 audit-ready clinical notes.",
+      "hub_url": "https://behavioraltherapytechniques.com/executive-functioning-activities-for-adults",
+      "pdf_url": "https://behavioraltherapytechniques.com/executive-functioning-activities-for-adults.pdf",
+      "treatment_plan_url": "https://behavioraltherapytechniques.com/treatment-plans/adhd",
+      "form_urls": [
+        "https://behavioraltherapytechniques.com/therapy-forms/adult-adhd-executive-functioning-intake-form",
+        "https://behavioraltherapytechniques.com/therapy-forms/adult-adhd-progress-note"
+      ]
+    }
+  ]
+}
