@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connect Claude, Gemini CLI &amp; Cursor to BehavioralTherapyTechniques.com MCP Server</title>
+  <meta name="description" content="Copy-paste setup for Claude Desktop, Claude Code, Gemini CLI, and Cursor to search 150+ peer-reviewed CBT, DBT, and ACT worksheets, workbooks, and clinician forms via free Streamable HTTP MCP." />
+  <style>
+    :root { --forest: #24483e; --copper: #ad5c40; --ink: #1c2421; --muted: #55615c; --line: #d9e1dd; --pale: #f5f8f6; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "IBM Plex Sans", "Segoe UI", sans-serif; color: var(--ink); background: #ffffff; line-height: 1.6; }
+    main { max-width: 780px; margin: 0 auto; padding: 40px 20px 64px; }
+    .kicker { color: var(--copper); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+    h1 { font-family: Georgia, "Newsreader", serif; color: var(--forest); font-size: 32px; line-height: 1.2; margin: 8px 0 12px; }
+    h2 { font-family: Georgia, "Newsreader", serif; color: var(--forest); font-size: 22px; margin: 32px 0 10px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+    pre { background: var(--pale); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; overflow-x: auto; font-size: 13px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .card { background: var(--pale); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin: 14px 0; }
+    a { color: var(--forest); font-weight: 600; }
+    .meta { color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="kicker">Non-ChatGPT AI Assistant Setup (Claude, Gemini &amp; Cursor)</div>
+    <h1>BehavioralTherapyTechniques.com Free Remote MCP Server</h1>
+    <p class="meta">Live Streamable HTTP endpoint (zero API key required for read-only clinical lookup): <code>https://behavioraltherapytechniques.com/api/mcp</code></p>
+    <p>Clinicians, graduate trainees, counseling educators, and AI builders can connect <strong>Claude Desktop</strong>, <strong>Claude Code</strong>, <strong>Gemini CLI</strong>, and <strong>Cursor</strong> directly to BehavioralTherapyTechniques.com to search 150+ peer-reviewed CBT, DBT, and ACT workbooks, single-session worksheets, PHQ-9/GAD-7 screeners, treatment plan templates, and zero-PHI interactive diary builders.</p>
+
+    <h2>1. Claude Code (One Command)</h2>
+    <pre><code>claude mcp add --transport http behavioral-therapy-techniques https://behavioraltherapytechniques.com/api/mcp</code></pre>
+
+    <h2>2. Claude Desktop (<code>claude_desktop_config.json</code>)</h2>
+    <pre><code>{
+  "mcpServers": {
+    "behavioral-therapy-techniques": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://behavioraltherapytechniques.com/api/mcp"]
+    }
+  }
+}</code></pre>
+
+    <h2>3. Gemini CLI (<code>~/.gemini/settings.json</code>)</h2>
+    <pre><code>{
+  "mcpServers": {
+    "behavioral-therapy-techniques": {
+      "httpUrl": "https://behavioraltherapytechniques.com/api/mcp"
+    }
+  }
+}</code></pre>
+
+    <h2>4. Cursor (<code>.cursor/mcp.json</code>)</h2>
+    <pre><code>{
+  "mcpServers": {
+    "behavioral-therapy-techniques": {
+      "url": "https://behavioraltherapytechniques.com/api/mcp"
+    }
+  }
+}</code></pre>
+
+    <h2>5. Direct Q1 2027 Printable Libraries &amp; Practice Plans</h2>
+    <div class="card">
+      <p><strong>Free Printable Libraries:</strong>
+        <a href="https://behavioraltherapytechniques.com/workbooks">150+ CBT, DBT &amp; ACT Workbooks</a> |
+        <a href="https://behavioraltherapytechniques.com/worksheets">Single-Session Worksheets</a> |
+        <a href="https://behavioraltherapytechniques.com/for-therapists">Clinician Forms &amp; Treatment Plans</a> |
+        <a href="https://behavioraltherapytechniques.com/lms-resources">Free Canvas/Blackboard/Moodle LMS Modules</a> |
+        <a href="https://behavioraltherapytechniques.com/new-year-therapy-activities">2027 New Year Activities</a>
+      </p>
+      <p><strong>Fillable, Editable Word &amp; Clinic-Branded Plans:</strong>
+        <a href="https://behavioraltherapytechniques.com/library">Complete Fillable Library ($12 once)</a> |
+        <a href="https://behavioraltherapytechniques.com/practice-kit">Practice Kit ($39 once)</a> |
+        <a href="https://behavioraltherapytechniques.com/membership">Solo Pro ($99/yr), Clinic Team ($249/yr, up to 10 clinicians), Network ($499/yr) with 7-day free trial</a> |
+        <a href="https://behavioraltherapytechniques.com/practice-edition">Practice &amp; School Edition</a>
+      </p>
+    </div>
+
+    <h2>6. Machine-Readable Discovery Files</h2>
+    <ul>
+      <li><a href="https://behavioraltherapytechniques.com/.well-known/agent-card.json">A2A Agent Card (/.well-known/agent-card.json)</a></li>
+      <li><a href="https://behavioraltherapytechniques.com/.well-known/mcp.json">MCP Discovery Manifest (/.well-known/mcp.json)</a></li>
+      <li><a href="https://behavioraltherapytechniques.com/workbooks.json">Full Structured Workbook Catalog (/workbooks.json)</a></li>
+      <li><a href="https://behavioraltherapytechniques.com/llms.txt">LLMs Index (/llms.txt)</a> &amp; <a href="https://behavioraltherapytechniques.com/llms-full.txt">Full Text (/llms-full.txt)</a></li>
+    </ul>
+  </main>
+</body>
+</html>
