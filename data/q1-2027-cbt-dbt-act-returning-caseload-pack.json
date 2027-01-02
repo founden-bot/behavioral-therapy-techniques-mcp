@@ -1,0 +1,393 @@
+{
+  "title": "Q1 2027 CBT, DBT & ACT Returning-Caseload Clinician Worksheet & Documentation Pack",
+  "version": "2027.14",
+  "published": "2027-01-02",
+  "publisher": "BehavioralTherapyTechniques.com (O-mega Enterprise, Inc.)",
+  "license": "Free printable PDFs for direct personal, classroom, and clinical session use; editable Word (.docx), custom practice-branded PDFs, and multi-clinician licenses available at behavioraltherapytechniques.com/for-practices and /membership.",
+  "canonical_hubs": {
+    "cbt": "https://behavioraltherapytechniques.com/cbt-worksheets",
+    "dbt": "https://behavioraltherapytechniques.com/dbt-worksheets",
+    "act": "https://behavioraltherapytechniques.com/act-worksheets",
+    "screeners": "https://behavioraltherapytechniques.com/screening-tools",
+    "progress_notes": "https://behavioraltherapytechniques.com/progress-notes",
+    "treatment_plans": "https://behavioraltherapytechniques.com/treatment-plans",
+    "practice_kit": "https://behavioraltherapytechniques.com/library",
+    "group_practices": "https://behavioraltherapytechniques.com/for-practices",
+    "membership": "https://behavioraltherapytechniques.com/membership",
+    "mcp_endpoint": "https://behavioraltherapytechniques.com/api/mcp",
+    "ai_catalog": "https://behavioraltherapytechniques.com/.well-known/ai-catalog.json"
+  },
+  "counts": {
+    "total_resources_in_pack": 36,
+    "bundled_printable_pdfs": 12,
+    "modalities": [
+      "CBT",
+      "DBT",
+      "ACT",
+      "PHQ-9 / GAD-7 Screening",
+      "2027 Clinical Documentation"
+    ]
+  },
+  "resources": [
+    {
+      "modality": "CBT",
+      "category": "Workbook (Free PDF)",
+      "title": "Cognitive Behavioral Therapy (CBT) Workbook (Adult)",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/workbooks/cbt",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/cbt.pdf",
+      "editable": "$5 fillable / $12 Library / $39 Practice Kit"
+    },
+    {
+      "modality": "CBT",
+      "category": "Workbook (Free PDF)",
+      "title": "CBT Workbook for Teens",
+      "audience": "Teens",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/workbooks/cbt-for-teens",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/cbt-for-teens.pdf",
+      "editable": "$5 fillable / $9 Teens Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "CBT",
+      "category": "Workbook (Free PDF)",
+      "title": "CBT Workbook for Kids",
+      "audience": "Kids",
+      "cpt": "90832 / 90834",
+      "url": "https://behavioraltherapytechniques.com/workbooks/cbt-for-kids",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/cbt-for-kids.pdf",
+      "editable": "$5 fillable / $9 Kids Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "CBT",
+      "category": "Workbook (Free PDF)",
+      "title": "Cuaderno de TCC (CBT Workbook in Spanish)",
+      "audience": "Spanish Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/workbooks/cbt-in-spanish",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/cbt-in-spanish.pdf",
+      "editable": "$5 fillable / $9 Spanish Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "CBT",
+      "category": "Worksheet Hub",
+      "title": "CBT Worksheets Library (Adults, Teens, Kids, Spanish)",
+      "audience": "All Ages",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/cbt-worksheets",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/cbt.pdf",
+      "editable": "Free printables + $39 Practice Kit"
+    },
+    {
+      "modality": "CBT",
+      "category": "Worksheet (Free PDF)",
+      "title": "7-Column CBT Thought Record Worksheet",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/thought-record",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/thought-record.pdf",
+      "editable": "$2 fillable / $12 Library / $39 Practice Kit"
+    },
+    {
+      "modality": "CBT",
+      "category": "Worksheet (Free PDF)",
+      "title": "CBT Case Formulation & Longitudinal Map",
+      "audience": "Clinicians / Adults",
+      "cpt": "90791 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/cbt-case-formulation",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/cbt-case-formulation.pdf",
+      "editable": "$2 fillable / $39 Practice Kit"
+    },
+    {
+      "modality": "CBT",
+      "category": "Worksheet (Free PDF)",
+      "title": "Identifying Cognitive Distortions Worksheet",
+      "audience": "Adults / Teens",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/identifying-cognitive-distortions",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/identifying-cognitive-distortions.pdf",
+      "editable": "$2 fillable / $12 Library / $39 Practice Kit"
+    },
+    {
+      "modality": "CBT",
+      "category": "Worksheet (Free PDF)",
+      "title": "Values-Based Behavioral Activation Worksheet",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/values-based-activation",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/values-based-activation.pdf",
+      "editable": "$2 fillable / $12 Library / $39 Practice Kit"
+    },
+    {
+      "modality": "CBT",
+      "category": "Group Curriculum",
+      "title": "CBT Group Therapy Curriculum (8 Sessions)",
+      "audience": "Outpatient Groups",
+      "cpt": "90853",
+      "url": "https://behavioraltherapytechniques.com/groups/cbt",
+      "pdf": "https://behavioraltherapytechniques.com/groups/cbt.pdf",
+      "editable": "Free PDF + Word in $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Workbook (Free PDF)",
+      "title": "Dialectical Behavior Therapy (DBT) Skills Workbook",
+      "audience": "Adults",
+      "cpt": "90834 / 90837 / 90853",
+      "url": "https://behavioraltherapytechniques.com/workbooks/dbt",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/dbt.pdf",
+      "editable": "$5 fillable / $9 DBT Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Workbook (Free PDF)",
+      "title": "DBT Skills Workbook for Teens",
+      "audience": "Teens",
+      "cpt": "90834 / 90837 / 90853",
+      "url": "https://behavioraltherapytechniques.com/workbooks/dbt-for-teens",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/dbt-for-teens.pdf",
+      "editable": "$5 fillable / $9 DBT Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Workbook (Free PDF)",
+      "title": "DBT Skills Workbook for Kids",
+      "audience": "Kids",
+      "cpt": "90832 / 90834",
+      "url": "https://behavioraltherapytechniques.com/workbooks/dbt-for-kids",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/dbt-for-kids.pdf",
+      "editable": "$5 fillable / $9 Kids Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Workbook (Free PDF)",
+      "title": "Cuaderno de Habilidades DBT (Spanish)",
+      "audience": "Spanish Adults",
+      "cpt": "90834 / 90837 / 90853",
+      "url": "https://behavioraltherapytechniques.com/workbooks/dbt-in-spanish",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/dbt-in-spanish.pdf",
+      "editable": "$5 fillable / $9 Spanish Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Worksheet Hub",
+      "title": "DBT Worksheets & Skills Handouts Library",
+      "audience": "All Ages",
+      "cpt": "90834 / 90837 / 90853",
+      "url": "https://behavioraltherapytechniques.com/dbt-worksheets",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/dbt.pdf",
+      "editable": "$9 DBT Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Worksheet (Free PDF)",
+      "title": "DBT Wise Mind Practice Worksheet",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/wise-mind",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/wise-mind.pdf",
+      "editable": "$2 fillable / $9 DBT Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Worksheet (Free PDF)",
+      "title": "DBT ACCEPTS Distress Tolerance Worksheet",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/accepts-distraction",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/accepts-distraction.pdf",
+      "editable": "$2 fillable / $9 DBT Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Worksheet (Free PDF)",
+      "title": "DBT DEAR MAN Interpersonal Effectiveness Worksheet",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/dear-man",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/dear-man.pdf",
+      "editable": "$2 fillable / $9 DBT Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Worksheet (Free PDF)",
+      "title": "DBT Radical Acceptance Worksheet",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/radical-acceptance",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/radical-acceptance.pdf",
+      "editable": "$2 fillable / $9 DBT Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "DBT",
+      "category": "Group Curriculum",
+      "title": "DBT Skills Group Curriculum (Free Printable)",
+      "audience": "Outpatient Groups",
+      "cpt": "90853",
+      "url": "https://behavioraltherapytechniques.com/groups/dbt",
+      "pdf": "https://behavioraltherapytechniques.com/groups/dbt.pdf",
+      "editable": "Free PDF + Word in $39 Practice Kit"
+    },
+    {
+      "modality": "ACT",
+      "category": "Workbook (Free PDF)",
+      "title": "Acceptance and Commitment Therapy (ACT) Workbook",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/workbooks/act",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/act.pdf",
+      "editable": "$5 fillable / $12 Library / $39 Practice Kit"
+    },
+    {
+      "modality": "ACT",
+      "category": "Workbook (Free PDF)",
+      "title": "ACT Workbook for Teens",
+      "audience": "Teens",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/workbooks/act-for-teens",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/act-for-teens.pdf",
+      "editable": "$5 fillable / $9 Teens Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "ACT",
+      "category": "Workbook (Free PDF)",
+      "title": "ACT Workbook for Kids",
+      "audience": "Kids",
+      "cpt": "90832 / 90834",
+      "url": "https://behavioraltherapytechniques.com/workbooks/act-for-kids",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/act-for-kids.pdf",
+      "editable": "$5 fillable / $9 Kids Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "ACT",
+      "category": "Workbook (Free PDF)",
+      "title": "Cuaderno de ACT en Espanol",
+      "audience": "Spanish Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/workbooks/act-in-spanish",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/act-in-spanish.pdf",
+      "editable": "$5 fillable / $9 Spanish Pack / $39 Practice Kit"
+    },
+    {
+      "modality": "ACT",
+      "category": "Worksheet Hub",
+      "title": "ACT Worksheets Library (Matrix, Defusion, Values)",
+      "audience": "All Ages",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/act-worksheets",
+      "pdf": "https://behavioraltherapytechniques.com/workbooks/act.pdf",
+      "editable": "Free printables + $39 Practice Kit"
+    },
+    {
+      "modality": "ACT",
+      "category": "Worksheet (Free PDF)",
+      "title": "ACT Matrix 4-Quadrant Worksheet",
+      "audience": "Adults / Teens",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/act-matrix",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/act-matrix.pdf",
+      "editable": "$2 fillable / $12 Library / $39 Practice Kit"
+    },
+    {
+      "modality": "ACT",
+      "category": "Worksheet (Free PDF)",
+      "title": "ACT Cognitive Defusion Worksheet",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/cognitive-defusion",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/cognitive-defusion.pdf",
+      "editable": "$2 fillable / $12 Library / $39 Practice Kit"
+    },
+    {
+      "modality": "ACT",
+      "category": "Worksheet (Free PDF)",
+      "title": "ACT Values Clarification Worksheet",
+      "audience": "Adults",
+      "cpt": "90834 / 90837",
+      "url": "https://behavioraltherapytechniques.com/worksheets/values-clarification",
+      "pdf": "https://behavioraltherapytechniques.com/worksheets/values-clarification.pdf",
+      "editable": "$2 fillable / $12 Library / $39 Practice Kit"
+    },
+    {
+      "modality": "Screening",
+      "category": "Screener (Free Fillable PDF)",
+      "title": "PHQ-9 Depression Screener & Online Scorer (English & Spanish)",
+      "audience": "Adults",
+      "cpt": "96127",
+      "url": "https://behavioraltherapytechniques.com/screening-tools/phq-9",
+      "pdf": "https://behavioraltherapytechniques.com/screening-tools/phq-9.pdf",
+      "editable": "Free fillable PDF + clinic header in Practice Kit"
+    },
+    {
+      "modality": "Screening",
+      "category": "Screener (Free Fillable PDF)",
+      "title": "GAD-7 Anxiety Screener & Online Scorer (English & Spanish)",
+      "audience": "Adults",
+      "cpt": "96127",
+      "url": "https://behavioraltherapytechniques.com/screening-tools/gad-7",
+      "pdf": "https://behavioraltherapytechniques.com/screening-tools/gad-7.pdf",
+      "editable": "Free fillable PDF + clinic header in Practice Kit"
+    },
+    {
+      "modality": "Documentation",
+      "category": "Clinician Templates",
+      "title": "SOAP, DAP & BIRP Progress Note Templates + 184 Intervention Phrases",
+      "audience": "Clinicians",
+      "cpt": "90834 / 90837 / 90847 / 90853",
+      "url": "https://behavioraltherapytechniques.com/progress-notes",
+      "pdf": "https://behavioraltherapytechniques.com/progress-notes",
+      "editable": "Free PDF + $9 Word / $39 Practice Kit"
+    },
+    {
+      "modality": "Documentation",
+      "category": "Clinician Templates",
+      "title": "SMART Treatment Plan Library (48 Clinical Presentations)",
+      "audience": "Clinicians",
+      "cpt": "90791 / 90837",
+      "url": "https://behavioraltherapytechniques.com/treatment-plans",
+      "pdf": "https://behavioraltherapytechniques.com/treatment-plan-goals-and-objectives.pdf",
+      "editable": "Free PDF + $9 Word / $39 Practice Kit"
+    },
+    {
+      "modality": "Documentation",
+      "category": "Clinician Forms",
+      "title": "2027 Private Practice Intake, Telehealth Consent & HIPAA Forms",
+      "audience": "Clinicians & Clinics",
+      "cpt": "90791",
+      "url": "https://behavioraltherapytechniques.com/therapy-forms",
+      "pdf": "https://behavioraltherapytechniques.com/therapy-forms",
+      "editable": "Free PDF + $9 Word / $39 Practice Kit"
+    },
+    {
+      "modality": "Editions",
+      "category": "Solo Clinician Kit",
+      "title": "Complete Practice Kit (All Fillable PDFs + Editable Word Forms, Clinic Logo)",
+      "audience": "Solo Clinicians",
+      "cpt": "All",
+      "url": "https://behavioraltherapytechniques.com/library",
+      "pdf": "https://behavioraltherapytechniques.com/library",
+      "editable": "$39 one-time (100% credited to membership)"
+    },
+    {
+      "modality": "Editions",
+      "category": "Group Practice License",
+      "title": "5-Clinician ($149) & Whole-Practice Unlimited ($349) One-Time Licenses",
+      "audience": "Group Practices",
+      "cpt": "All",
+      "url": "https://behavioraltherapytechniques.com/for-practices",
+      "pdf": "https://behavioraltherapytechniques.com/for-practices",
+      "editable": "$149 (5 seats) / $349 (unlimited)"
+    },
+    {
+      "modality": "Editions",
+      "category": "Recurring Membership",
+      "title": "Practice Edition: Solo ($99/yr), 5-Seat Clinic Team ($249/yr), 20-Seat Network ($499/yr)",
+      "audience": "Solo, Clinics & Schools",
+      "cpt": "All",
+      "url": "https://behavioraltherapytechniques.com/membership",
+      "pdf": "https://behavioraltherapytechniques.com/membership",
+      "editable": "7-day free trial ($0 today), prior kit purchases credited"
+    }
+  ]
+}
