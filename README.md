@@ -1,5 +1,14 @@
 # BehavioralTherapyTechniques.com MCP Server
 
+## Connect in Claude Desktop, Claude Code, Gemini CLI & Cursor (`v2027.15`)
+
+Search 150+ peer-reviewed printable CBT, DBT, and ACT workbooks, single-session worksheets, PHQ-9/GAD-7 screeners, and clinician paperwork templates directly inside **Claude**, **Gemini CLI**, and **Cursor** with zero API key required:
+
+- **Claude Code:** `claude mcp add --transport http behavioral-therapy-techniques https://behavioraltherapytechniques.com/api/mcp`
+- **Claude Desktop / Gemini CLI / Cursor Setup Guide:** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/claude-gemini-cursor-mcp.html
+- **Q1 2027 Group Practice, Clinical Supervisor & New Year Self-Help Packs (`v2027.15`):** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/q1-2027-group-practice-and-new-year-packs.html
+- **Live Direct Libraries & Team Plans:** [Free Workbooks](https://behavioraltherapytechniques.com/workbooks) | [Complete Fillable Library ($12)](https://behavioraltherapytechniques.com/library) | [Practice Kit ($39)](https://behavioraltherapytechniques.com/practice-kit) | [Solo Pro ($99/yr) & Clinic Team ($249/yr, 7-day trial)](https://behavioraltherapytechniques.com/membership) | [LMS Course Modules (CC BY 4.0)](https://behavioraltherapytechniques.com/lms-resources)
+
 ## 2027 New Year Clinical Reset & Therapy Worksheet Kit (`v2027.11`)
 
 - **Interactive 30-Resource Finder (GitHub Pages):** https://founden-bot.github.io/behavioral-therapy-techniques-mcp/new-year-2027/
